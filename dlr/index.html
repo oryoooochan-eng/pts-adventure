@@ -197,6 +197,13 @@ footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .nav .links{gap:14px}.nav .links a{font-size:12px}.top5{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}#fdp{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}.stepbox .steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
 @media(max-width:500px){.hero h1{font-size:36px}}
+.say{font:inherit;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left;display:inline-flex;gap:8px;align-items:flex-start;line-height:1.5}
+.say::before{content:"";flex:none;width:26px;height:26px;margin-top:-1px;border-radius:50%;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7'/%3E%3C/svg%3E") center/15px no-repeat}
+.say:hover{color:var(--pink)}.say.on{color:var(--pink)}.say.on::before{background-color:var(--ink)}
+.say:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.say.sm{font-weight:500;font-size:14.5px}
+.nosay .say::before{display:none}.nosay .say{cursor:text}
+.ph-list{list-style:none;padding:0;margin:0}.ph-list li{padding:12px 0;border-bottom:1px solid #f0f0f3}.ph-list li:last-child{border-bottom:0}.ph-list li span{display:block;color:var(--ink2);font-size:14px;margin:3px 0 0 34px}
 .olist{margin:0;padding-left:1.3em;font-size:15.5px;color:var(--ink2)}.olist li{margin:.5em 0}.olist b{color:var(--ink)}.olist ul{margin:.3em 0;padding-left:1.1em}
 </style>
 </head>
@@ -204,7 +211,7 @@ footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 
 <nav class="nav" aria-label="目次"><div class="wrap">
 <a class="logo" href="#top">DLR ご旅行準備ガイド</a>
-<div class="links"><a href="#flow">スケジュール</a><a href="#app">アプリ</a><a href="#park">パーク予約</a><a href="#ll">ライトニングレーン</a><a href="#attr">アトラクション</a><a href="#dining">レストラン</a><a href="#mo">モバイルオーダー</a><a href="#fantasmic">ファンタズミック</a><a href="#chara">キャラクター</a><a href="#hotel">ホテル</a><a href="#entry">ESTA・入国</a><a href="#pack">チェックリスト</a><a href="#local">現地のコツ</a><a href="#faq">よくある質問</a></div>
+<div class="links"><a href="#flow">スケジュール</a><a href="#app">アプリ</a><a href="#park">パーク予約</a><a href="#ll">ライトニングレーン</a><a href="#attr">アトラクション</a><a href="#dining">レストラン</a><a href="#mo">モバイルオーダー</a><a href="#fantasmic">ファンタズミック</a><a href="#chara">キャラクター</a><a href="#hotel">ホテル</a><a href="#entry">ESTA・入国</a><a href="#english">英会話</a><a href="#pack">チェックリスト</a><a href="#local">現地のコツ</a><a href="#faq">よくある質問</a></div>
 </div></nav>
 
 <header class="hero" id="top">
@@ -505,13 +512,23 @@ footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 </ul></div>
 </div>
 <div class="card" style="margin-top:20px"><h3>入国審査でよく聞かれること</h3>
-<div class="tw"><table class="stack"><thead><tr><th>質問（英語）</th><th>意味</th><th>答え方の例</th></tr></thead><tbody id="imm"></tbody></table></div>
-<p class="mute" style="margin:12px 0 0">簡潔に、正直に答えれば大丈夫です。帰りの航空券（eチケットの控え）とホテル名は、すぐ見せられるようにしておきましょう。</p>
+<div class="tw"><table class="stack"><thead><tr><th>聞かれること（タップで音声）</th><th>答え方の例（タップで音声）</th></tr></thead><tbody id="imm"></tbody></table></div>
+<p class="mute" style="margin:12px 0 0"><b>英語の文をタップすると、音声で読み上げます</b>（もう一度タップで停止）。音が出ないときは、スマホのマナーモードを解除してください。簡潔に、正直に答えれば大丈夫です。帰りの航空券（eチケットの控え）とホテル名は、すぐ見せられるようにしておきましょう。</p>
 </div>
 <div class="note info"><div>そのほか：公共の場での飲酒・喫煙は、地域によって禁止されています。体調不良や緊急時に備え、海外旅行保険への加入を強くおすすめします。</div></div>
 </div></section>
 
-<section id="pack"><div class="wrap">
+<section id="english"><div class="wrap">
+<p class="eye">英会話</p>
+<h2 class="big">旅行で使う、<br>かんたん英語。</h2>
+<p class="sub">場面ごとに、よく使う英語をまとめました。<b>英語の文をタップすると、音声で読み上げます</b>（もう一度タップで停止）。お名前やホテル名は、ご自分のものに置き換えてお使いください。</p>
+<label class="saynote" style="display:inline-flex;gap:8px;align-items:center;font-size:15px;margin-bottom:6px;cursor:pointer"><input type="checkbox" id="slow"> ゆっくり読み上げる</label>
+<div class="tabs" role="tablist" id="phtabs"></div>
+<div class="card" id="phpanel"></div>
+<p class="mute" style="margin-top:14px">音声はお使いのスマホ・パソコンの読み上げ機能を使っています。音が出ないときは、マナーモードや音量を確認してください。</p>
+</div></section>
+
+<section class="gray" id="pack"><div class="wrap">
 <div class="photo wide"><img src="img/avengers-campus.jpg" alt="アベンジャーズ・キャンパス" loading="lazy"><span class="cap">©Disney</span></div>
 <p class="eye">チェックリスト</p>
 <h2 class="big">出発前に、<br>これで抜けなし。</h2>
@@ -523,7 +540,7 @@ footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 <div class="note info"><div><b>南カリフォルニアの気候：</b>一年を通して雨が少なく、日差しがとても強いです。日中は暖かくても、<b>朝晩と屋内はかなり冷えます</b>。冬（12〜2月）の夜は10℃を下回ることもあるので、季節を問わず持ち運べる上着を。</div></div>
 </div></section>
 
-<section class="gray" id="local"><div class="wrap">
+<section id="local"><div class="wrap">
 <div class="photo wide"><img src="img/world-of-color.jpg" alt="ワールド・オブ・カラー" loading="lazy"><span class="cap">©Disney</span></div>
 <p class="eye">現地のコツ</p>
 <h2 class="big">知っておくと、<br>ぐっとラクに。</h2>
@@ -543,14 +560,14 @@ footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 </div>
 </div></section>
 
-<section id="faq"><div class="wrap">
+<section class="gray" id="faq"><div class="wrap">
 <p class="eye">よくある質問</p>
 <h2 class="big">気になることは、<br>ここで解決。</h2>
 <div id="faqs"></div>
 <p><a class="btn" href="https://park-tour.com/qanda/">そのほかのよくあるご質問</a></p>
 </div></section>
 
-<section class="gray" id="support"><div class="wrap">
+<section id="support"><div class="wrap">
 <p class="eye">サポート</p>
 <h2 class="big">わからないことは、<br>いつでも。</h2>
 <p class="sub">アプリの操作、パークの予約、航空券のことなど、どうぞお気軽にご連絡ください。</p>
@@ -677,8 +694,39 @@ const ch=[
 tabs('ctabs','cpanel',ch,c=>`<figure class="shot" style="margin-bottom:18px"><a href="img/${c.map}.jpg" target="_blank"><img src="img/${c.map}.jpg" alt="${esc(c.n)}のキャラクターの場所" loading="lazy" style="max-width:560px;margin:0 auto"></a><figcaption style="text-align:center">赤い番号が、下の一覧の番号です</figcaption></figure><div class="tier">${c.a.map(x=>`<div class="card"><span class="tag">${esc(x[0])}</span><h3>${esc(x[1])}</h3><p class="mute" style="margin:0">${esc(x[2])}</p></div>`).join('')}</div>`);
 
 /* ---- immigration ---- */
-const imm=[['What is the purpose of your visit?','訪問の目的は？','“Sightseeing.”（観光です）'],['How long will you be staying?','滞在期間は？','“For 5 days.”（5日間です）※帰りの航空券の日数に合わせる'],['Where will you be staying?','どこに滞在しますか？','“At the ○○ Hotel in Anaheim.”（アナハイムの○○ホテルです）'],['Who are you traveling with?','誰と旅行していますか？','“With my family.”（家族と一緒です）'],['What is your occupation?','職業は？','“I\'m an office worker.”（会社員です）など'],['Do you have a return ticket?','帰りの航空券はありますか？','“Yes, here it is.”（はい、こちらです）→ eチケットの控えを見せる'],['Is this your first time in the US?','アメリカは初めてですか？','“Yes.” / “No.”（事実どおりに）']];
-$('imm').innerHTML=imm.map(r=>`<tr><td data-l="質問"><b>${esc(r[0])}</b></td><td data-l="意味">${esc(r[1])}</td><td data-l="答え方">${esc(r[2])}</td></tr>`).join('');
+const imm=[
+['What is the purpose of your visit?','訪問の目的は何ですか？','Sightseeing.','観光です。'],
+['How long will you be staying?','滞在期間はどのくらいですか？','For five days.','5日間です。（帰りの航空券の日数に合わせる）'],
+['Where will you be staying?','どこに滞在しますか？','At the Disneyland Hotel in Anaheim.','アナハイムのディズニーランド・ホテルです。（ご自分のホテル名に）'],
+['Who are you traveling with?','誰と旅行していますか？','With my family.','家族と一緒です。'],
+['What is your occupation?','職業は何ですか？','I am an office worker.','会社員です。'],
+['Do you have a return ticket?','帰りの航空券はありますか？','Yes, here it is.','はい、こちらです。（eチケットの控えを見せる）'],
+['Is this your first time in the US?','アメリカは初めてですか？','Yes, it is.','はい、初めてです。（事実どおりに）'],
+['How much cash do you have?','現金はいくら持っていますか？','About three hundred dollars.','300ドルくらいです。（おおよその金額で）'],
+['Do you have any food with you?','食べ物を持っていますか？','Only some snacks.','お菓子だけです。（肉製品・果物などは持ち込めないものがあります）']];
+const sayB=(t,cls='')=>`<button type="button" class="say ${cls}" data-t="${esc(t)}" lang="en">${esc(t)}</button>`;
+$('imm').innerHTML=imm.map(r=>`<tr><td data-l="質問">${sayB(r[0])}<div class="mute" style="margin:4px 0 0 34px">${esc(r[1])}</div></td><td data-l="答え方">${sayB(r[2],'sm')}<div class="mute" style="margin:4px 0 0 34px">${esc(r[3])}</div></td></tr>`).join('');
+
+/* ---- useful phrases ---- */
+const ph=[
+{n:'ホテル',r:[['I have a reservation under the name Tanaka.','田中の名前で予約しています。'],['Can I check in early?','早めにチェックインできますか？'],['Could you keep our luggage, please?','荷物を預かってもらえますか？'],['What time is check-out?','チェックアウトは何時ですか？'],['Could I have some more towels, please?','タオルをもう少しいただけますか？'],['The air conditioner is not working.','エアコンが動きません。'],['What is the Wi-Fi password?','Wi-Fiのパスワードは何ですか？']]},
+{n:'レストラン',r:[['I have a reservation at six p.m. under Tanaka.','夜6時に田中の名前で予約しています。'],['A table for two, please.','2人です。（席をお願いします）'],['Could we have the menu, please?','メニューをいただけますか？'],['I will have this one, please.','これをお願いします。（メニューを指さして）'],['I am allergic to nuts.','ナッツのアレルギーがあります。'],['Could I have some ice water, please?','お水をいただけますか？'],['Could we have the check, please?','お会計をお願いします。'],['To go, please.','持ち帰りでお願いします。']]},
+{n:'パーク',r:[['Where is the restroom?','トイレはどこですか？'],['How long is the wait?','待ち時間はどのくらいですか？'],['Where is the Lightning Lane entrance?','ライトニングレーンの入口はどこですか？'],['Could you take a picture of us, please?','写真を撮っていただけますか？'],['Where is Guest Relations?','ゲストリレーションはどこですか？'],['It is my birthday. Could I have a button?','誕生日なんです。缶バッジをいただけますか？'],['We are on our honeymoon.','ハネムーン中です。'],['What time does the parade start?','パレードは何時に始まりますか？']]},
+{n:'お買い物',r:[['How much is this?','これはいくらですか？'],['Can I pay by credit card?','クレジットカードで払えますか？'],['Do you have this in a different size?','これの別のサイズはありますか？'],['I am just looking, thank you.','見ているだけです、ありがとう。'],['Could I have a bag, please?','袋をいただけますか？']]},
+{n:'移動',r:[['To the Disneyland Hotel, please.','ディズニーランド・ホテルまでお願いします。'],['Where is the shuttle stop?','シャトルの乗り場はどこですか？'],['Where can I get a taxi?','タクシーはどこで乗れますか？'],['How long does it take to the airport?','空港までどのくらいかかりますか？']]},
+{n:'困ったとき',r:[['Could you say that again, please?','もう一度言っていただけますか？'],['Could you speak more slowly, please?','もう少しゆっくり話していただけますか？'],['I do not understand.','わかりません。'],['I lost my phone.','スマートフォンをなくしました。'],['My child is lost.','子どもが迷子になりました。'],['I do not feel well. Could you help me?','具合が悪いです。助けていただけますか？'],['Please call an ambulance.','救急車を呼んでください。']]}];
+tabs('phtabs','phpanel',ph,c=>`<ul class="ph-list">${c.r.map(x=>`<li>${sayB(x[0])}<span>${esc(x[1])}</span></li>`).join('')}</ul>`);
+
+/* ---- speech ---- */
+{const ok='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+ if(!ok){document.body.classList.add('nosay');document.querySelectorAll('.saynote').forEach(e=>e.hidden=true)}
+ let cur=null,voice=null;
+ const pick=()=>{const v=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));voice=v.find(x=>/Samantha|Google US|Aria|Jenny|Zira/i.test(x.name))||v[0]||null};
+ if(ok){pick();speechSynthesis.onvoiceschanged=pick}
+ document.addEventListener('click',e=>{const b=e.target.closest('.say');if(!b||!ok)return;
+  const same=cur===b;speechSynthesis.cancel();document.querySelectorAll('.say.on').forEach(x=>x.classList.remove('on'));cur=null;if(same)return;
+  const u=new SpeechSynthesisUtterance(b.dataset.t);u.lang='en-US';u.rate=$('slow')&&$('slow').checked?0.65:0.9;if(voice)u.voice=voice;
+  u.onend=u.onerror=()=>{b.classList.remove('on');if(cur===b)cur=null};b.classList.add('on');cur=b;speechSynthesis.speak(u)});}
 
 /* ---- checklists ---- */
 let saved={};try{saved=JSON.parse(localStorage.getItem('pts-dlr-ck')||'{}')}catch(e){}
