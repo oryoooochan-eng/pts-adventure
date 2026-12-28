@@ -6,420 +6,378 @@
 <meta name="robots" content="noindex">
 <title>ウォルト・ディズニー・ワールド ご旅行準備ガイド</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0}img{max-width:100%}
-:root{--bg:#fff;--ink:#16232c;--mute:#5b6b74;--sea:#1d5a80;--sea2:#eaf2f7;--line:#d8e3ea;--acc:#e0644c;--sand:#f7f1e8;--card:#fff;color-scheme:light}
+html,body{margin:0}img{max-width:100%;display:block}
+:root{--bg:#fbfbfd;--bg2:#f5f5f7;--card:#fff;--ink:#1d1d1f;--ink2:#6e6e73;--ink3:#86868b;--line:#d2d2d7;--pink:#e0457b;--blue:#0071e3;--dusk1:#ff7a59;--dusk2:#e0457b;--dusk3:#8a4bd6;--r:28px;--rs:18px;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;line-height:1.3;margin:0}
-h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:.45em}
-h3{font-size:20px;margin:1.4em 0 .4em}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 Inter,"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
 p{margin:.4em 0 .9em}
-a{color:var(--sea)}
-mark{background:none;color:var(--acc);font-weight:700}
-.band{padding-block:clamp(40px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1080px;margin:0 auto}
-.lead{font-size:17px;max-width:46em}
-.mute{color:var(--mute);font-size:14px}
-.alt{background:var(--sea2)}.sand{background:var(--sand)}
+b{font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(72px,10vw,128px)}
+.eye{color:var(--pink);font-weight:700;font-size:17px;margin:0 0 6px}
+.big{font-weight:900;font-size:clamp(38px,7vw,80px);line-height:1.08;letter-spacing:-.02em;margin:0 0 .35em}
+.sub{color:var(--ink2);font-size:clamp(18px,2.2vw,24px);line-height:1.6;max-width:36em;margin:0 0 1.6em}
+.sub b{color:var(--ink)}
+h3{font-size:22px;font-weight:700;line-height:1.4;margin:0 0 .5em}
+.gray{background:var(--bg2)}
+.mute{color:var(--ink2);font-size:14px}
 
-.hero{position:relative;color:#fff;background:#1d5a80;overflow:hidden}
-.hero svg{display:block;width:100%;height:clamp(280px,46vw,520px)}
-.hero .txt{position:absolute;inset:0;padding-top:clamp(28px,6vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.hero .k{font-size:14px;opacity:.92;letter-spacing:.05em}
-.hero h1{font-size:clamp(30px,5.4vw,56px);margin:.25em 0 .3em;text-shadow:0 1px 18px rgba(10,30,50,.35)}
-.hero .s{font-size:clamp(14px,1.8vw,17px)}
-.nw{white-space:nowrap}
-@media(max-width:640px){.hero{display:flex;flex-direction:column-reverse}.hero .txt{position:static;background:#1d5a80;padding-bottom:6px}.hero h1{font-size:5.6vw}.hero svg{height:220px}}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(0,0,0,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:50px;max-width:1100px}
+.nav .logo{color:#fff;font-weight:700;font-size:15px;white-space:nowrap}
+.nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav .links a{color:rgba(255,255,255,.8);font-size:13px;white-space:nowrap}
+.nav .links a:hover{color:#fff;text-decoration:none}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
 
-.nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-.nav .scroll{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:none}
-.nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:10px 14px;border-radius:999px}
-.nav a:hover,.nav a:focus-visible{background:var(--sea2);outline:none}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:#000 url(img/hero.jpg) center/cover no-repeat;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.65) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:120px}
+.hero .eye{color:#ffb39e}
+.hero h1{font-weight:900;font-size:clamp(44px,9vw,104px);line-height:1.04;letter-spacing:-.02em;margin:0 0 .3em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero .lead{font-size:clamp(18px,2.4vw,26px);font-weight:700;max-width:28em;margin:0}
+.hero .pill{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px;padding:10px 18px 10px 10px;color:#fff;font-weight:700;font-size:15px}
+.hero .pill span{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:3px 12px;font-size:12px}
+.hero .credit{position:absolute;right:14px;bottom:10px;font-size:11px;opacity:.65}
 
-/* top 5 */
-.top5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-top:22px;counter-reset:t}
-.top5 div{counter-increment:t;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 12px;position:relative}
-.top5 div::before{content:counter(t);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;margin-bottom:8px}
-.top5 b{display:block;font-size:17px;line-height:1.45}
-.top5 span{font-size:14px;color:var(--mute)}
+/* cards */
+.card{background:var(--card);border-radius:var(--r);padding:clamp(24px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--bg2);color:var(--ink2);margin-bottom:12px}
+.tag.hot{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));color:#fff}
+.price{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,48px);letter-spacing:-.02em;line-height:1.1;margin:6px 0}
+.price small{font-size:15px;font-weight:600;color:var(--ink2);margin-left:4px}
+.card ul{padding-left:1.15em;margin:.4em 0 0;color:var(--ink2);font-size:15.5px}
+.card li{margin:.3em 0}
+.card li b{color:var(--ink)}
+.photo{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#ddd;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .cap{position:absolute;left:14px;bottom:10px;color:#fff;font-size:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.photo.wide{aspect-ratio:21/9;margin-bottom:28px}
 
-/* date tool */
-.tool{background:var(--sea);color:#fff;border-radius:18px;padding:22px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:22px 0 30px}
-.tool label{font-weight:700}
-.tool input{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:0;min-height:44px;color:var(--ink)}
-.tool input:focus-visible{outline:3px solid var(--acc)}
-.tool .h{font-size:14px;opacity:.9;flex-basis:100%}
+/* top5 */
+.top5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}
+.top5 .card{padding:24px}
+.top5 .n{font-family:Inter,sans-serif;font-weight:800;font-size:44px;line-height:1;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.top5 b{display:block;font-size:18px;line-height:1.4;margin-bottom:6px}
+.top5 span{color:var(--ink2);font-size:14.5px;line-height:1.6;display:block}
 
 /* timeline */
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:27px;top:8px;bottom:8px;width:3px;background:var(--line);border-radius:2px}
-.tl>li{position:relative;padding:0 0 30px 76px}
-.tl .dot{position:absolute;left:0;top:0;width:57px;height:57px;border-radius:50%;background:var(--sea);color:#fff;display:grid;place-items:center;text-align:center;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:15px;line-height:1.05}
-.tl .dot small{display:block;font-size:10px;font-weight:600;font-family:"Zen Kaku Gothic New",sans-serif}
-.tl li.hot .dot{background:var(--acc)}
-.tl .when{font-family:"Shippori Mincho B1",serif;font-size:22px;font-weight:800}
-.tl .date{display:inline-block;margin-left:8px;font-size:14px;background:var(--sand);color:var(--ink);padding:1px 10px;border-radius:999px;vertical-align:3px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700}
-.tl .date:empty{display:none}
-.tl ul{margin:.4em 0 0;padding-left:1.2em}
-.tl li li{margin:.3em 0}
-.tl .jp{display:block;font-size:13px;color:var(--acc);font-weight:700}
+.tl{background:var(--card);border-radius:var(--r);padding:8px clamp(20px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.row{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid #ececf0}
+.row:last-child{border-bottom:0}
+.row .d{font-family:Inter,"Noto Sans JP",sans-serif;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+.row .d small{display:block;font-size:13px;font-weight:700;color:var(--ink3);margin-top:4px}
+.row.hot .d{color:var(--pink)}
+.row h3{font-size:19px;margin:0 0 4px}
+.row p{margin:0;color:var(--ink2);font-size:15.5px}
+.row p b{color:var(--ink)}
+.row .jp{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--pink);background:#fdeef3;border-radius:999px;padding:3px 12px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:6px}}
 
-ul,ol{padding-left:1.3em;margin:.3em 0 1em}
-li{margin:.25em 0}
-.warn{background:var(--sand);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px}
-.info{background:var(--sea2);border-left:3px solid var(--sea);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:15px}
-
-/* app steps */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:18px 0;counter-reset:s}
-.step{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-.step::before{content:"STEP " counter(s);font-size:12px;font-weight:700;color:var(--acc);letter-spacing:.06em}
-.step b{display:block;font-size:17px;margin:2px 0 6px}
-.step p{font-size:14.5px;margin:0}
-.phone{display:flex;justify-content:center;margin:12px 0 4px}
-.phone svg{width:150px;height:auto}
-.kbd{display:inline-block;border:1px solid var(--line);background:var(--sand);border-radius:6px;padding:0 7px;font-size:13.5px;font-family:inherit;white-space:nowrap}
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-bottom:20px}
+.steps .card{padding:24px;counter-increment:s}
+.steps .card::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-family:Inter,sans-serif;margin-bottom:14px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps p{margin:0;color:var(--ink2);font-size:14.5px}
+.kbd{display:inline-block;border:1px solid var(--line);background:var(--bg2);border-radius:7px;padding:0 7px;font-size:13px;white-space:nowrap;color:var(--ink)}
 
 /* tables */
-.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+.tw{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-thead th{background:var(--sea);color:#fff;font-weight:500}
+th,td{padding:13px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #ececf0}
+thead th{font-size:13px;color:var(--ink3);font-weight:700}
 tbody tr:last-child td{border-bottom:0}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:12px}}
+td b{color:var(--ink)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid #ececf0}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--ink3);font-size:12px}}
 
-/* LL cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{margin-top:0}
-.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;background:var(--sea2);color:var(--sea);font-weight:700;margin-bottom:6px}
-.tag.o{background:#fdece8;color:#b8442e}
-.price{font-family:"Shippori Mincho B1",serif;font-size:24px;font-weight:800;color:var(--acc)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 12px}
-.tabs button{font:inherit;font-size:15px;padding:10px 16px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--sea);border-color:var(--sea);color:#fff}
-.tabs button:focus-visible{outline:3px solid var(--acc)}
-.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.tier .card ul{padding-left:1.1em;font-size:15px}
-.tier .card li span{color:var(--mute);font-size:13px;display:block;line-height:1.4}
+/* notes */
+.note{border-radius:var(--rs);padding:18px 20px;font-size:15px;margin:18px 0;display:flex;gap:14px}
+.note::before{content:"!";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#fff;font-weight:800}
+.note.warn{background:#fbf3e0}.note.warn::before{color:#b07d12}
+.note.info{background:#eef4fd}.note.info::before{content:"i";color:var(--blue)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+.tabs button{font:inherit;font-size:15px;font-weight:700;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.tier .card{padding:26px}
+.tier h3{font-size:18px}
+.tier ul{list-style:none;padding:0}
+.tier li{padding:7px 0;border-bottom:1px solid #f0f0f3;color:var(--ink);font-size:15px}
+.tier li:last-child{border-bottom:0}
+.tier li span{display:block;color:var(--ink3);font-size:12.5px;line-height:1.4}
 
 /* restaurants */
-.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:12px}
-.r{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
-.r b{display:block;font-size:16px;line-height:1.4}
-.r .where{font-size:12px;color:var(--sea);font-weight:700}
-.r p{font-size:14px;margin:.3em 0 0;color:#33434c}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.r{background:#fff;border-radius:var(--rs);padding:22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.r .where{font-size:12px;color:var(--pink);font-weight:700}
+.r b{display:block;font-size:17px;line-height:1.45;margin:2px 0 6px}
+.r p{font-size:14.5px;margin:0;color:var(--ink2)}
+
+/* banner */
+.banner{display:block;border-radius:var(--r);padding:clamp(28px,4vw,44px);color:#fff;background:linear-gradient(110deg,#141a3a 0%,#3a2a6e 55%,#b8467a 100%);box-shadow:0 20px 50px rgba(224,69,123,.22);margin-top:24px}
+.banner .s{font-size:13px;font-weight:700;opacity:.85}
+.banner h3{font-size:clamp(24px,3vw,32px);font-weight:900;margin:4px 0 8px}
+.banner p{margin:0;opacity:.9;font-size:15.5px}
+.banner .price{color:#fff}
+.banner .price small{color:rgba(255,255,255,.75)}
 
 /* checklist */
-.cols{columns:3 250px;column-gap:28px}
-.grp{break-inside:avoid;margin-bottom:22px}
-.grp h3{font-size:17px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:0}
-.chk{list-style:none;padding:0;margin:8px 0 0}
-.chk label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer;font-size:15px;min-height:36px}
-.chk input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--acc);flex:none}
-.chk input:checked+span{color:var(--mute);text-decoration:line-through}
-.chk small{display:block;color:var(--mute);font-size:12.5px}
+.cols{columns:3 250px;column-gap:20px}
+.grp{break-inside:avoid;margin-bottom:20px;background:#fff;border-radius:var(--rs);padding:20px 22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.grp h3{font-size:16px;margin:0 0 6px}
+.chk{list-style:none;padding:0;margin:0}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:15px;min-height:40px}
+.chk input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:2px solid var(--line);border-radius:50%;margin:2px 0 0;flex:none;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--pink);border-color:var(--pink)}
+.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chk input:checked+span{color:var(--ink3);text-decoration:line-through}
+.chk small{display:block;color:var(--ink3);font-size:12.5px}
 
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
-.box{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
-.receipt{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:#fff;border:1px dashed #b9c7cf;border-radius:8px;padding:14px 16px;max-width:300px;line-height:1.9}
-.receipt .hl{background:#fdece8;color:#b8442e;font-weight:700;padding:0 4px;border-radius:4px}
+.receipt{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg2);border-radius:14px;padding:16px 18px;line-height:1.95;max-width:340px}
+.receipt .hl{color:var(--pink);font-weight:700}
 
-details{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:10px}
-summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;min-height:44px}
+details{background:#fff;border-radius:var(--rs);margin-bottom:12px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+summary{cursor:pointer;padding:20px 24px;font-weight:700;list-style:none;font-size:16.5px;display:flex;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"＋";float:right;color:var(--acc)}
+summary::after{content:"＋";color:var(--pink);flex:none}
 details[open] summary::after{content:"－"}
-details>div{padding:0 18px 12px}
+details>div{padding:0 24px 16px;color:var(--ink2);font-size:15.5px}
 
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;min-height:44px}
-.btn.s{background:var(--sea)}
-footer{background:var(--sea);color:#fff;text-align:center}
-footer .n{font-family:"Shippori Mincho B1",serif;font-size:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--blue);font-size:15px}
+.btn::after{content:" ›";margin-left:4px}
+
+footer{background:#000;color:#f5f5f7;padding-block:56px 110px;text-align:center}
+footer .n{font-weight:800;font-size:20px}
+footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
+
+/* bottom tab bar (mobile) */
+.tabbar{display:none}
+@media(max-width:760px){
+  .nav .links{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(245,245,247,.92);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;color:var(--pink);font-size:11px;font-weight:700;text-decoration:none}
+  .tabbar svg{width:22px;height:22px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header class="hero">
-<svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5a80"/><stop offset=".55" stop-color="#e79a7c"/><stop offset="1" stop-color="#f8d7ae"/></linearGradient>
-<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f7f9e"/><stop offset="1" stop-color="#173f5a"/></linearGradient>
-</defs>
-<rect width="1200" height="520" fill="url(#sky)"/>
-<circle cx="820" cy="350" r="78" fill="#fbe2c4" opacity=".85"/>
-<!-- fireworks -->
-<g stroke-linecap="round" opacity=".9">
-<g transform="translate(1060 110)" stroke="#ffe3c2" stroke-width="3"><path d="M0-48V-20M0 20V48M-48 0H-20M20 0H48M-34-34L-15-15M15 15L34 34M-34 34L-15 15M15-15L34-34"/><circle r="4" fill="#ffe3c2"/></g>
-<g transform="translate(1140 210)" stroke="#f6b7a6" stroke-width="2.5"><path d="M0-34V-14M0 14V34M-34 0H-14M14 0H34M-24-24L-10-10M10 10L24 24M-24 24L-10 10M10-10L24-24"/></g>
-<g transform="translate(980 70)" stroke="#fff" stroke-width="2"><path d="M0-24V-10M0 10V24M-24 0H-10M10 0H24M-17-17L-7-7M7 7L17 17M-17 17L-7 7M7-7L17-17"/></g>
-</g>
-<!-- far shore -->
-<path d="M0 372 Q160 350 330 362 T700 356 T1200 360 V390 H0Z" fill="#a9787a" opacity=".55"/>
-<g fill="#93686c" opacity=".6"><rect x="560" y="318" width="22" height="46"/><rect x="590" y="300" width="14" height="64"/><rect x="612" y="326" width="30" height="38"/><path d="M586 300 L597 270 L608 300Z"/></g>
-<!-- lake -->
-<rect y="384" width="1200" height="136" fill="url(#lake)"/>
-<g stroke="#fbe2c4" stroke-width="2" opacity=".55"><line x1="760" y1="400" x2="880" y2="400"/><line x1="780" y1="418" x2="860" y2="418"/><line x1="800" y1="436" x2="840" y2="436"/></g>
-<!-- palms -->
-<g fill="#123a52">
-<path d="M150 520 C160 440 170 380 196 300 L204 302 C182 380 176 440 172 520Z"/>
-<path d="M200 300 C160 270 110 272 70 300 C120 288 160 292 200 306Z"/>
-<path d="M200 300 C230 262 280 252 330 268 C284 270 244 284 204 308Z"/>
-<path d="M200 300 C186 252 150 222 108 214 C148 236 178 266 196 306Z"/>
-<path d="M200 300 C228 260 262 238 300 234 C262 256 230 282 206 308Z"/>
-<path d="M200 300 C160 300 124 330 106 364 C138 334 170 316 202 308Z"/>
-<path d="M60 520 C62 470 66 430 80 380 L86 381 C74 430 72 470 72 520Z"/>
-<path d="M82 380 C56 362 26 364 0 380 C30 372 56 374 82 386Z"/>
-<path d="M82 380 C100 356 130 350 160 360 C132 362 108 372 86 388Z"/>
-<path d="M82 380 C76 350 54 332 30 328 C54 342 70 360 80 386Z"/>
-<path d="M1100 520 C1094 450 1086 400 1066 330 L1060 332 C1076 400 1084 450 1088 520Z"/>
-<path d="M1064 330 C1100 302 1146 300 1190 322 C1144 316 1104 322 1066 338Z"/>
-<path d="M1064 330 C1036 296 990 288 950 300 C990 300 1030 312 1060 338Z"/>
-<path d="M1064 330 C1074 286 1104 258 1140 250 C1106 272 1082 300 1068 336Z"/>
-</g>
-</svg>
-<div class="txt"><div class="in" style="width:100%">
-<div class="k">フロリダ・オーランド｜ご予約後から帰国まで</div>
-<h1><span class="nw">ウォルト・ディズニー・ワールド</span><br><span class="nw">ご旅行準備ガイド</span></h1>
-<div class="s">いつ・何をすればいいかが、ひと目でわかるガイドです</div>
-</div></div>
-</header>
-
-<nav class="nav" aria-label="目次"><div class="scroll">
-<a href="#top5">まずはここ</a><a href="#countdown">カウントダウン</a><a href="#app">アプリ設定</a><a href="#ll">ライトニングレーン</a><a href="#dining">レストラン</a><a href="#entry">ESTA・入国</a><a href="#pack">持ち物</a><a href="#local">現地で役立つこと</a><a href="#faq">よくある質問</a><a href="#support">サポート・規定</a>
+<nav class="nav" aria-label="目次"><div class="wrap">
+<a class="logo" href="#top">WDW ご旅行準備ガイド</a>
+<div class="links"><a href="#first">まずはここ</a><a href="#flow">スケジュール</a><a href="#app">アプリ</a><a href="#ll">ライトニングレーン</a><a href="#dining">レストラン</a><a href="#entry">ESTA・入国</a><a href="#pack">持ち物</a><a href="#local">現地のコツ</a><a href="#faq">よくある質問</a><a href="#support">サポート</a></div>
 </div></nav>
 
-<section class="band" id="top5"><div class="in">
-<h2>まずは、この5つだけ覚えてください</h2>
-<p class="lead">ウォルト・ディズニー・ワールド（WDW）は、<mark>出発前の準備で楽しさが大きく変わる</mark>リゾートです。大切な予約は「何日前から」と決まっているので、下のカウントダウンでご自分の日付を確認しておきましょう。</p>
+<header class="hero" id="top">
+<div class="wrap">
+<p class="eye">Park Tour Services｜ご予約のお客様へ</p>
+<h1>ウォルト・<br>ディズニー・<br>ワールドへ。</h1>
+<p class="lead">ご予約から帰国まで、いつ・何をすればいいかを、このページにまとめました。</p>
+<a class="pill" href="#flow"><span>まずはここ</span>何日前に何をするかを見る ›</a>
+</div>
+<div class="credit">©Disney</div>
+</header>
+
+<section id="first"><div class="wrap">
+<p class="eye">まずはここ</p>
+<h2 class="big">覚えておくのは、<br>この5つ。</h2>
+<p class="sub">ウォルト・ディズニー・ワールドは、<b>出発前の準備で楽しさが大きく変わる</b>リゾートです。大切な予約は「何日前から」と決まっています。</p>
 <div class="top5">
-<div><b>アプリに予約をつなぐ</b><span>予約番号を「My Disney Experience」アプリにリンク。すべての予約の土台です</span></div>
-<div><b>レストランは60日前</b><span>人気店は予約開始日にすぐ埋まります</span></div>
-<div><b>ESTAは1か月前までに</b><span>公式サイトから申請。ないと飛行機に乗れません</span></div>
-<div><b>ライトニングレーンは7日前</b><span>ディズニーホテル宿泊の方は、チェックイン7日前から滞在分をまとめて予約</span></div>
-<div><b>海外旅行保険に加入</b><span>アメリカの医療費はとても高額です。必ずご加入ください</span></div>
+<div class="card"><div class="n">1</div><b>アプリに予約をつなぐ</b><span>予約番号を公式アプリにリンク。すべての予約の土台です。</span></div>
+<div class="card"><div class="n">60</div><b>レストランは60日前</b><span>人気店は予約開始日にすぐ埋まります。</span></div>
+<div class="card"><div class="n">30</div><b>ESTAは1か月前までに</b><span>公式サイトから申請。ないと飛行機に乗れません。</span></div>
+<div class="card"><div class="n">7</div><b>ライトニングレーンは7日前</b><span>ディズニーホテル宿泊の方は、滞在分をまとめて予約。</span></div>
+<div class="card"><div class="n">＋</div><b>海外旅行保険に加入</b><span>アメリカの医療費はとても高額です。</span></div>
 </div>
 </div></section>
 
-<section class="band alt" id="countdown"><div class="in">
-<h2>出発までのカウントダウン</h2>
-<p class="lead">チェックイン日を入れると、それぞれの準備をする<mark>日付</mark>と、予約が始まる<mark>日本時間</mark>が表示されます。</p>
-<div class="tool">
-<label for="ci">ホテルのチェックイン日</label>
-<input type="date" id="ci">
-<span class="h">入力した日付は、この端末にだけ保存されます。日付は現地（フロリダ）の日付で計算しています。</span>
+<section class="gray" id="flow"><div class="wrap">
+<p class="eye">スケジュール</p>
+<h2 class="big">何日前に、<br>何をする。</h2>
+<p class="sub">日数は<b>ホテルのチェックイン日</b>から数えます。予約の受付時刻は、現地（フロリダ）の時間です。</p>
+<div class="tl">
+<div class="row hot"><div class="d">予約直後</div><div><h3>アプリに予約をリンク</h3><p>予約番号（Confirmation Number）が届いたら、<b>公式アプリにリンク</b>。パスポートの有効期限も確認し、航空券は<b>パスポートと同じ名前</b>で予約します。海外旅行保険もこの時期に検討を。</p></div></div>
+<div class="row hot"><div class="d">60日前</div><div><h3>レストラン予約スタート</h3><p>ディズニーホテル宿泊の方は、<b>滞在中（最大10日分）をまとめて</b>予約できます。スペシャルイベントやウォーターパークのチケットの取り忘れもチェック。</p><span class="jp">現地 朝6:00 ＝ 日本時間 夜19:00（冬は20:00）</span></div></div>
+<div class="row hot"><div class="d">32日前</div><div><h3>残金の自動引き落とし</h3><p>登録のクレジットカードから、<b>ディズニーが自動で引き落とし</b>ます。お手続きは不要です。カードの利用限度額に余裕があるか確認しておくと安心です。</p></div></div>
+<div class="row"><div class="d">30日前</div><div><h3>ESTA・送迎・持ち物</h3><p><b>ESTAはこの頃までに取得</b>。空港〜ホテルの送迎を予約（弊社でMears Connectの手配も可能です）。飛行機の時間に変更がないかも確認しましょう。eSIMや持ち物の準備もこの頃から。</p></div></div>
+<div class="row hot"><div class="d">7日前</div><div><h3>ライトニングレーン予約スタート</h3><p>ディズニーホテル宿泊の方は、<b>滞在中（最大14日分）をまとめて</b>購入・予約できます。パーク外のホテルの方は、入園日の3日前から。</p><span class="jp">現地 朝7:00 ＝ 日本時間 夜20:00（冬は21:00）</span></div></div>
+<div class="row"><div class="d">3日前</div><div><h3>メモリーメーカー・チェックイン</h3><p><b>メモリーメーカー</b>は、パーク初日の3日前までの事前購入が割安です（まだの方のみ）。アプリでホテルのオンラインチェックインを済ませ、天気予報を見て持ち物を最終確認。</p></div></div>
+<div class="row"><div class="d">出発前</div><div><h3>最終チェック</h3><p>ESTAの承認状況を公式サイトで再確認。飛行機の時間も再確認（直前に変わることがあります）。少額のドル現金、スマホの充電器とアプリのログインも確認しましょう。</p></div></div>
+<div class="row hot"><div class="d">当日</div><div><h3>いよいよフロリダへ</h3><p>入国審査では、帰りの航空券とホテル名をすぐ出せるように。現地ではアプリでルームキー（MagicMobile）、レストラン・ライトニングレーンの予約、モバイルオーダーを活用します。</p></div></div>
 </div>
-<ol class="tl" id="tl"></ol>
-<p class="mute">※予約開始の時刻は、ディズニーの規定変更により変わることがあります。</p>
+<p class="mute" style="margin-top:14px">※サマータイム（3月第2日曜〜11月第1日曜）以外の時期は、日本時間が1時間遅くなります。予約開始の時刻は、ディズニーの規定変更により変わることがあります。</p>
 </div></section>
 
-<section class="band" id="app"><div class="in">
-<h2>アプリの設定（My Disney Experience）</h2>
-<p class="lead">WDWでは、ホテル・チケット・レストラン・ライトニングレーンのすべてを公式アプリで管理します。<mark>ご予約直後に</mark>済ませておきましょう。東京ディズニーリゾートで使っているディズニーアカウントがあれば、そのままログインできます。</p>
-
+<section id="app"><div class="wrap">
+<p class="eye">アプリ設定</p>
+<h2 class="big">まずは、アプリに<br>予約をつなぐ。</h2>
+<p class="sub">ホテル・チケット・レストラン・ライトニングレーンは、すべて公式アプリ「<b>My Disney Experience</b>」で管理します。東京ディズニーリゾートのディズニーアカウントがあれば、そのままログインできます。</p>
 <div class="steps">
-<div class="step"><b>アプリをダウンロード</b><p>App Store / Google Play で「My Disney Experience」と検索してインストールします。</p></div>
-<div class="step"><b>ログイン・アカウント作成</b><p>ディズニーアカウントでログイン。お持ちでない場合は新規作成します。</p></div>
-<div class="step"><b>同行者を登録</b><p>ご家族やお連れ様がいる場合は、<b>予約をリンクする前に</b>同行者登録をします（下の図）。</p></div>
-<div class="step"><b>予約番号をリンク</b><p>右下の<span class="kbd">≡</span> →<span class="kbd">Link to Account</span>→ 上のタブを<span class="kbd">Type ID</span>に切り替えて入力します。</p></div>
+<div class="card"><b>アプリをダウンロード</b><p>App Store / Google Play で「My Disney Experience」を検索。</p></div>
+<div class="card"><b>ログイン</b><p>ディズニーアカウントでログイン。なければ新規作成します。</p></div>
+<div class="card"><b>同行者を登録</b><p>ご家族やお連れ様は、<b>予約をリンクする前に</b>登録します。</p></div>
+<div class="card"><b>予約番号をリンク</b><p>右下の<span class="kbd">≡</span>→<span class="kbd">Link to Account</span>→ 上のタブを<span class="kbd">Type ID</span>にして入力。</p></div>
 </div>
-
-<div class="two">
-<div class="box">
-<h3 style="margin-top:0">予約番号の入れる場所</h3>
-<div class="tw"><table class="stack">
-<thead><tr><th>ご予約の内容</th><th>入力する欄</th></tr></thead>
-<tbody>
-<tr><td>ホテル＋チケット（パッケージ）</td><td><b>Resort Reservation</b> の「Confirmation Number」に予約番号、「Last Name On Reservation」に代表者のローマ字の苗字</td></tr>
+<div class="grid2">
+<div class="card"><h3>予約番号を入れる場所</h3>
+<div class="tw"><table class="stack"><thead><tr><th>ご予約の内容</th><th>入力する欄</th></tr></thead><tbody>
+<tr><td>ホテル＋チケット</td><td><b>Resort Reservation</b> の「Confirmation Number」に予約番号、「Last Name On Reservation」に代表者のローマ字の苗字</td></tr>
 <tr><td>チケットのみ・メモリーメーカー</td><td><b>ID Number</b> に予約番号</td></tr>
-<tr><td>ホテルを2つ以上予約</td><td>ホテルの数だけ予約番号があります。同じ手順でそれぞれ入力</td></tr>
-<tr><td>レストラン（弊社で代行）</td><td><b>Dining Reservation</b> の「Confirmation Number」と代表者の苗字</td></tr>
+<tr><td>ホテルを2つ以上</td><td>ホテルの数だけ予約番号があるので、それぞれ入力</td></tr>
+<tr><td>レストラン（弊社で代行）</td><td><b>Dining Reservation</b> に予約番号と代表者の苗字</td></tr>
 </tbody></table></div>
-<div class="warn">リンクが終わったら、<b>すべての予約がアプリに表示されているか</b>必ず確認してください。反映されていないと、当日使えないことがあります。</div>
+<div class="note warn">リンクが終わったら、<b>すべての予約がアプリに表示されているか</b>必ず確認してください。反映されていないと、当日使えないことがあります。</div>
 </div>
-<div class="box">
-<h3 style="margin-top:0">同行者の登録（2通り）</h3>
-<p class="mute">パソコンの公式サイト（disneyworld.disney.go.com）からの登録がおすすめです。ログイン後「My Disney Experience」→「My Family &amp; Friends」→「Add a Guest」。</p>
-<div class="tw"><table class="stack">
-<thead><tr><th>同行者</th><th>手順</th></tr></thead>
-<tbody>
-<tr><td><b>18歳以上で、ご自身もアプリを使う方</b></td><td>「Add a new Guest who doesn't have a My Disney account」→ 同行者のアカウント情報を入力 → 同行者に届くメールの<span class="kbd">View Invite</span>からログインし<span class="kbd">Accept</span>で完了</td></tr>
+<div class="card"><h3>同行者の登録（2通り）</h3>
+<p class="mute">パソコンの公式サイト（disneyworld.disney.go.com）がおすすめです。ログイン後「My Disney Experience」→「My Family &amp; Friends」→「Add a Guest」。</p>
+<div class="tw"><table class="stack"><thead><tr><th>同行者</th><th>手順</th></tr></thead><tbody>
+<tr><td><b>18歳以上で、アプリを使う方</b></td><td>「Add a new Guest who doesn't have a My Disney account」→ 情報を入力 → 同行者に届くメールの<span class="kbd">View Invite</span>からログインし<span class="kbd">Accept</span></td></tr>
 <tr><td><b>17歳以下・アプリを使わない方</b></td><td>同じ画面で名前などを入力して<span class="kbd">DONE</span>。代表者様のアカウントでまとめて管理されます</td></tr>
 </tbody></table></div>
 </div>
 </div>
 </div></section>
 
-<section class="band alt" id="ll"><div class="in">
-<h2>ライトニングレーン（有料の優先レーン）</h2>
-<p class="lead">人気アトラクションの待ち時間を大きく短縮できる有料サービスです。限られた日数で効率よく回りたい方には、ぜひおすすめです。</p>
-
-<div class="info"><b>予約開始：</b>ディズニーホテル（スワン＆ドルフィン、シェイズ・オブ・グリーンなども含む）にご宿泊の方は、<b>チェックイン日の7日前</b>から、滞在中（最大14日分）をまとめて購入・予約できます。それ以外のホテルの方は、<b>入園日の3日前</b>から。<br>受付は現地時間の<b>朝7:00</b>に一斉スタート。日本時間では、サマータイム期間（3月第2日曜〜11月第1日曜）は<b>同じ日の夜20:00</b>、それ以外は<b>同じ日の夜21:00</b>です。<br><span class="mute">※ディズニーの規約上、旅行代理店では購入・予約の代行ができません。</span></div>
-
+<section class="gray" id="ll"><div class="wrap">
+<div class="photo wide"><img src="img/skyliner.jpg" alt="リゾートの上を走るスカイライナー" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">ライトニングレーン</p>
+<h2 class="big">待ち時間を、<br>ぐっと短く。</h2>
+<p class="sub">人気アトラクションの待ち時間を大きく短縮できる<b>有料の優先レーン</b>です。限られた日数で効率よく回りたい方に、ぜひおすすめです。</p>
+<div class="note info"><div><b>予約開始：</b>ディズニーホテル（スワン＆ドルフィン、シェイズ・オブ・グリーンなども含む）にご宿泊の方は、<b>チェックイン日の7日前</b>から滞在中（最大14日分）をまとめて。それ以外のホテルの方は<b>入園日の3日前</b>から。受付は現地時間の<b>朝7:00</b>、日本時間では<b>夜20:00</b>（冬は21:00）です。<br><span class="mute">※ディズニーの規約上、旅行代理店では購入・予約の代行ができません。</span></div></div>
 <div class="grid">
-<div class="card"><span class="tag">いちばん人気</span><h3>マルチパス</h3><p>対象アトラクションの中から、<b>事前に3つ</b>を時間指定で予約。1つ使ったら、空きがあれば次を追加で予約できます。</p><div class="price">1日 約$17〜</div><p class="mute">パーク・日にちによって変動（税別）。パークごとに1日単位で購入。</p></div>
-<div class="card"><span class="tag o">特に人気の乗り物に</span><h3>シングルパス</h3><p>マルチパスに含まれない超人気アトラクションを、<b>1回ずつ</b>個別に購入。1日最大2つまで（同じアトラクションは不可）。</p><div class="price">1回 約$13〜$25</div><p class="mute">マルチパスがなくても購入できます。</p></div>
-<div class="card"><span class="tag">時間を最優先したい方に</span><h3>プレミアパス</h3><p>その日1つのパークの対象アトラクションに、<b>予約なし・好きな順番で</b>1回ずつ乗れます。数に限りがあります。</p><div class="price">1日 約$129〜$449</div><p class="mute">フォトパスの写真も含まれます。入園チケットは別途必要です。</p></div>
+<div class="card"><span class="tag hot">いちばん人気</span><h3>マルチパス</h3><div class="price">$17〜<small>／1日</small></div><p class="mute">対象アトラクションから<b>事前に3つ</b>を時間指定で予約。1つ使ったら、空きがあれば次を追加で予約できます。パーク・日にちで変動（税別）。</p></div>
+<div class="card"><span class="tag">特に人気の乗り物に</span><h3>シングルパス</h3><div class="price">$13〜25<small>／1回</small></div><p class="mute">マルチパス対象外の超人気アトラクションを<b>1回ずつ</b>購入。1日最大2つまで（同じものは不可）。マルチパスなしでも買えます。</p></div>
+<div class="card"><span class="tag">時間を最優先したい方に</span><h3>プレミアパス</h3><div class="price">$129〜449<small>／1日</small></div><p class="mute">その日1つのパークの対象アトラクションに、<b>予約なし・好きな順番で</b>1回ずつ。数に限りあり。フォトパスの写真付き、入園チケットは別途。</p></div>
 </div>
-
-<h3>マルチパスの選び方（パークごと）</h3>
-<p>マジック・キングダム、エプコット、ハリウッド・スタジオでは、最初の3つを <mark>グループ1から1つ＋グループ2から2つ</mark>（またはグループ2だけで3つ）選びます。アニマル・キングダムはグループ分けがなく、好きな3つを選べます。パークホッパーをお持ちの方は、最初の1つを使ったあと、別のパークのアトラクションを予約することもできます。</p>
+<h3 style="margin-top:48px">マルチパスの選び方（パークごと）</h3>
+<p class="mute" style="font-size:15.5px">マジック・キングダム、エプコット、ハリウッド・スタジオは、最初の3つを<b>グループ1から1つ＋グループ2から2つ</b>（またはグループ2だけで3つ）。アニマル・キングダムはグループ分けなしで好きな3つ。パークホッパーをお持ちなら、最初の1つを使ったあと別のパークも予約できます。</p>
 <div class="tabs" role="tablist" id="ptabs"></div>
 <div id="ppanel"></div>
-<p class="mute">2026年12月時点の情報です。リニューアル中や休止中のアトラクションは、予約できないことがあります。</p>
+<p class="mute" style="margin-top:14px">2026年12月時点の情報です。リニューアル中・休止中のアトラクションは予約できないことがあります。</p>
 </div></section>
 
-<section class="band" id="dining"><div class="in">
-<h2>レストラン予約</h2>
-<div class="two">
-<div>
-<p class="lead">テーブルサービスのレストランは、<mark>60日前</mark>から予約できます。ディズニーホテルにご宿泊の方は、チェックイン日の60日前に<b>滞在中（最大10日分）をまとめて</b>予約できます。人気店はすぐ埋まるので、予約開始日がおすすめです。</p>
-<p>受付は現地時間の<b>朝6:00</b>から。日本時間では、サマータイム期間は<b>同じ日の夜19:00</b>、それ以外は<b>夜20:00</b>です。直前にキャンセルが出て空くこともあるので、取れなかったお店もこまめに確認してみてください。</p>
+<section id="dining"><div class="wrap">
+<div class="photo wide"><img src="img/everything-pop.jpg" alt="ポップ・センチュリー・リゾートのフードコート" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">レストラン</p>
+<h2 class="big">レストランは、<br>60日前に。</h2>
+<p class="sub">テーブルサービスのレストランは<b>60日前</b>から予約できます。ディズニーホテル宿泊の方は、チェックイン日の60日前に<b>滞在中（最大10日分）をまとめて</b>。直前にキャンセルが出ることもあるので、取れなかったお店もこまめに確認を。</p>
+<div class="grid2">
+<div class="card"><span class="tag hot">弊社で代行できます</span><h3>レストラン予約代行</h3><div class="price">$20<small>／1件（予約が取れた場合のみ）</small></div><p class="mute">代行でのキャンセル・変更は、24時間前までにご連絡ください。人気店や時間の指定が細かい場合は、お取りできないこともあります。</p></div>
+<div class="card"><span class="tag">ご注意</span><h3>キャンセル料</h3><p class="mute" style="font-size:15.5px">予約したお店に行かなかった場合や直前のキャンセルには、弊社の代行の有無に関わらずキャンセル料がかかります。</p><ul><li>多くのお店：<b>2時間前</b>までにキャンセルしないと<b>1名$10</b></li><li>ディナーショーなど一部のお店は、事前支払いや別の規定あり</li></ul></div>
 </div>
-<div class="box">
-<h3 style="margin-top:0">キャンセル料に注意</h3>
-<p>予約したレストランに行かなかった場合や、直前のキャンセルには<b>キャンセル料</b>がかかります（弊社の代行の有無に関わらず）。</p>
-<ul><li>多くのお店：予約の<b>2時間前</b>までにキャンセルしないと、<b>1名$10</b></li><li>一部のお店（ショーやディナーショーなど）は、事前支払いや別のキャンセル規定があります。予約時に必ずご確認ください</li></ul>
-<p style="margin-bottom:0"><b>レストラン予約代行：1件 $20（予約が取れた場合のみ）</b><br><span class="mute">代行でのキャンセル・変更は、24時間前までにご連絡ください。人気店や時間の指定が細かい場合は、お取りできないこともあります。</span></p>
-</div>
-</div>
-
-<h3>弊社のおすすめレストラン</h3>
+<h3 style="margin-top:48px">弊社のおすすめレストラン</h3>
 <div class="tabs" role="tablist" id="rtabs"></div>
 <div class="rgrid" id="rpanel"></div>
-<p class="mute">キャラクターダイニングに登場するキャラクターは、日によって変わることがあり、保証はありません。</p>
+<p class="mute" style="margin-top:14px">キャラクターダイニングに登場するキャラクターは日によって変わることがあり、保証はありません。</p>
 </div></section>
 
-<section class="band sand" id="entry"><div class="in">
-<h2>ESTA・パスポート・入国審査</h2>
-<div class="grid">
-<div class="card"><h3>ESTA（電子渡航認証）</h3>
-<ul>
-<li>アメリカへの観光（90日以内）に<b>必須</b>。承認がないと飛行機に乗れません</li>
-<li>申請は<b>必ず公式サイト</b>から：<a href="https://esta.cbp.dhs.gov/">esta.cbp.dhs.gov</a><br><span class="mute">非公式の代行サイトは、高額な手数料を取られることがあります</span></li>
-<li>申請料は約$40（クレジットカード払い）</li>
-<li>通常は即時〜72時間で結果が出ますが、<b>出発の1か月前まで</b>の申請がおすすめ</li>
-<li>有効期間は2年間。<b>パスポートを新しくしたら取り直し</b>が必要です</li>
+<section class="gray" id="entry"><div class="wrap">
+<p class="eye">ESTA・入国</p>
+<h2 class="big">ESTAは、<br>1か月前までに。</h2>
+<p class="sub">アメリカへの観光（90日以内）には<b>ESTA（電子渡航認証）が必須</b>です。承認がないと飛行機に乗れません。</p>
+<div class="grid2">
+<div class="card"><h3>ESTA（電子渡航認証）</h3><ul>
+<li>申請は<b>必ず公式サイト</b>から：<a href="https://esta.cbp.dhs.gov/">esta.cbp.dhs.gov</a>（非公式の代行サイトは高額な手数料を取られることがあります）</li>
+<li>申請料は<b>約$40</b>（クレジットカード払い）</li>
+<li>通常は即時〜72時間で結果が出ます</li>
+<li>有効期間は2年。<b>パスポートを新しくしたら取り直し</b></li>
 </ul></div>
-<div class="card"><h3>パスポートと航空券</h3>
-<ul>
-<li>パスポートの<b>有効期限</b>を確認（帰国日まで有効なもの。余裕があると安心です）</li>
-<li>航空券の名前は<b>パスポートと1文字でも違うと搭乗できない</b>ことがあります</li>
-<li>航空券は基本的に変更ができません。予約前にお名前を最終確認</li>
-<li>ハネムーンなどで姓が変わる場合は、どちらの姓のパスポートで行くかを決めてから航空券を予約。新姓で行く場合はパスポートの変更が必要です</li>
-<li>乗り継ぎは<b>2時間以上</b>あると安心です（アメリカ到着時の入国審査は時間がかかります）</li>
+<div class="card"><h3>パスポートと航空券</h3><ul>
+<li>パスポートの<b>有効期限</b>を確認</li>
+<li>航空券の名前が<b>パスポートと1文字でも違うと搭乗できない</b>ことがあります</li>
+<li>ハネムーンなどで姓が変わる方は、どちらの姓で行くか決めてから航空券を予約</li>
+<li>乗り継ぎは<b>2時間以上</b>あると安心（アメリカ到着時の入国審査は時間がかかります）</li>
 </ul></div>
 </div>
-
-<h3>入国審査でよく聞かれること</h3>
-<div class="tw"><table class="stack">
-<thead><tr><th>質問</th><th>意味</th><th>答え方の例</th></tr></thead>
-<tbody id="imm"></tbody></table></div>
-<p class="mute" style="margin-top:10px">簡潔に、正直に答えれば大丈夫です。帰りの航空券（eチケット控え）とホテル名は、すぐ見せられるようにしておきましょう。</p>
+<div class="card" style="margin-top:20px"><h3>入国審査でよく聞かれること</h3>
+<div class="tw"><table class="stack"><thead><tr><th>質問</th><th>意味</th><th>答え方の例</th></tr></thead><tbody id="imm"></tbody></table></div>
+<p class="mute" style="margin:12px 0 0">簡潔に、正直に答えれば大丈夫です。帰りの航空券（eチケット控え）とホテル名は、すぐ見せられるようにしておきましょう。</p>
+</div>
 </div></section>
 
-<section class="band" id="pack"><div class="in">
-<h2>持ち物チェックリスト</h2>
-<p class="mute">タップでチェックできます（この端末にだけ保存されます）。</p>
-<div class="cols" id="cl" style="margin-top:16px"></div>
-<div class="info"><b>フロリダの気候：</b>一年中日差しが強く、夏（6〜9月ごろ）は午後に激しい雷雨（スコール）がよくあります。6〜11月はハリケーンシーズンです。冬（12〜2月）は日中暖かくても、寒波で朝晩は日本並みに冷え込む日があります。どの季節も、屋内は冷房が強めです。</div>
+<section id="pack"><div class="wrap">
+<div class="photo wide"><img src="img/pop-room.jpg" alt="ポップ・センチュリー・リゾートの客室" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">持ち物</p>
+<h2 class="big">持ち物は、<br>これで抜けなし。</h2>
+<p class="sub">タップでチェックできます。チェックは<b>この端末にだけ</b>保存されます。</p>
+<div class="cols" id="cl"></div>
+<div class="note info"><div><b>フロリダの気候：</b>一年中日差しが強く、夏（6〜9月ごろ）は午後に激しい雷雨がよくあります。6〜11月はハリケーンシーズン。冬（12〜2月）は日中暖かくても、寒波で朝晩は日本並みに冷え込む日があります。どの季節も屋内は冷房が強めです。</div></div>
 </div></section>
 
-<section class="band alt" id="local"><div class="in">
-<h2>現地で役立つこと</h2>
+<section class="gray" id="local"><div class="wrap">
+<div class="photo wide"><img src="img/pop-pool.jpg" alt="ポップ・センチュリー・リゾートのプール" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">現地のコツ</p>
+<h2 class="big">知っておくと、<br>ぐっとラクに。</h2>
 <div class="grid" id="localgrid"></div>
-
-<h3>チップの目安</h3>
-<div class="two">
-<div class="tw"><table class="stack">
-<thead><tr><th>場面</th><th>目安</th></tr></thead>
-<tbody id="tip"></tbody></table></div>
-<div>
-<p><b>レストランでのチップの書き方（カード払い）</b></p>
-<div class="receipt">
-Subtotal　　　$80.00<br>
-Tax　　　　　 $5.20<br>
-<span class="hl">Tip　　　　　 $16.00</span>　←ここに記入<br>
-<span class="hl">Total　　　　 $101.20</span>　←合計を記入
+<h3 style="margin-top:48px">チップの目安</h3>
+<div class="grid2">
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>場面</th><th>目安</th></tr></thead><tbody id="tip"></tbody></table></div></div>
+<div class="card"><h3>レストランでの書き方（カード払い）</h3>
+<div class="receipt">Subtotal　　 $80.00<br>Tax　　　　　$5.20<br><span class="hl">Tip　　　　　$16.00 ←記入</span><br><span class="hl">Total　　　 $101.20 ←合計</span></div>
+<ul style="margin-top:14px"><li>伝票にカードを挟んで渡す</li><li>戻ってきたレシートの「Tip」にチップ（食事代の18〜20%）</li><li>「Total」に合計を書き、サインしてテーブルに置いて退店</li></ul>
+<p class="mute" style="margin:10px 0 0">カウンターで受け取るお店は、基本的にチップ不要です。</p></div>
 </div>
-<ol style="margin-top:12px;font-size:15px"><li>お会計で伝票を受け取り、カードを挟んで渡す</li><li>戻ってきたレシートの「Tip」欄にチップを書く（食事代の18〜20%が基本）</li><li>「Total」に合計を書き、サインしてテーブルに置いて退店</li></ol>
-<p class="mute">カウンターで注文して受け取るお店では、基本的にチップは不要です。</p>
-</div>
-</div>
-
-<h3>スマートフォン（eSIM）</h3>
-<div class="two">
-<div class="box"><b>Jethro Mobile（ジェスロモバイル）</b><p>日本語で対応してもらえるのでおすすめです。いくつかプランがありますが、「トラベルプラン」がよいかと思います。</p><a class="btn s" href="https://www.jethromobile-jp.com/?ref=oryo">Jethro Mobileのお申し込みはこちら</a></div>
-<div class="box"><b>JetSIM（ジェットシム）</b><p>短期の渡航で、データ通信だけ使いたい方に最適です。</p><a class="btn s" href="https://www.myjetsim.co.jp/?ref=oryo">JetSIMのお申し込みはこちら</a></div>
+<h3 style="margin-top:48px">スマートフォン（eSIM）</h3>
+<div class="grid2">
+<div class="card"><h3>Jethro Mobile</h3><p class="mute" style="font-size:15.5px">日本語で対応してもらえるのでおすすめです。「トラベルプラン」がよいかと思います。</p><a class="btn" href="https://www.jethromobile-jp.com/?ref=oryo">Jethro Mobileのお申し込み</a></div>
+<div class="card"><h3>JetSIM</h3><p class="mute" style="font-size:15.5px">短期の渡航で、データ通信だけ使いたい方に最適です。</p><a class="btn" href="https://www.myjetsim.co.jp/?ref=oryo">JetSIMのお申し込み</a></div>
 </div>
 </div></section>
 
-<section class="band" id="faq"><div class="in">
-<h2>よくあるご質問</h2>
+<section id="faq"><div class="wrap">
+<div class="photo wide"><img src="img/pop-sign.jpg" alt="ポップ・センチュリー・リゾートの看板" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">よくある質問</p>
+<h2 class="big">気になることは、<br>ここで解決。</h2>
 <div id="faqs"></div>
-<p style="margin-top:18px"><a href="https://park-tour.com/qanda/">そのほかのよくあるご質問はこちら</a></p>
+<p><a class="btn" href="https://park-tour.com/qanda/">そのほかのよくあるご質問</a></p>
 </div></section>
 
-<section class="band sand" id="support"><div class="in">
-<h2>サポートと大切な規定</h2>
-<div class="grid">
-<div class="card"><h3>オンラインカウンセリング</h3><div class="price">50分 $70</div><p>出発前に、Google Meet などのオンライン通話で、パークや旅行の疑問を直接解決するサービスです。最新情報、効率のよい回り方、服装のアドバイスなど、何でもご相談ください。</p></div>
-<div class="card"><h3>残金のお支払い</h3><p>残金は<b>チェックインの32日前</b>（ロサンゼルス時間）に、ご登録のクレジットカードから自動で引き落とされます。お客様のお手続きは不要です。</p><p class="mute">上のカウントダウンにチェックイン日を入れると、日付が表示されます。</p></div>
-<div class="card"><h3>キャンセル・変更</h3>
-<ul style="font-size:15px">
+<section class="gray" id="support"><div class="wrap">
+<p class="eye">サポート・規定</p>
+<h2 class="big">わからないことは、<br>いつでも。</h2>
+<p class="sub">アプリの操作、パークの予約、航空券のことなど、どうぞお気軽にご連絡ください。</p>
+<div class="grid2">
+<div class="card"><h3>残金のお支払い</h3><p class="mute" style="font-size:15.5px">残金は<b>チェックインの32日前</b>（ロサンゼルス時間）に、ご登録のクレジットカードから自動で引き落とされます。お客様のお手続きは不要です。</p></div>
+<div class="card"><h3>キャンセル・変更</h3><ul>
 <li><b>35日前まで</b>：お申込金を返金（変更は無料）</li>
 <li><b>34〜11日前</b>：お申込金を差し引いて返金</li>
 <li><b>10日前以降</b>：全額返金不可</li>
 <li>お客様のご都合によるキャンセルは、35日前まででも手続き手数料 $30</li>
-</ul>
-<p class="mute">日数はご旅行日を基準にしたロサンゼルス時間です。ご予約時の案内メールの規定が優先されます。</p></div>
+</ul><p class="mute" style="margin:10px 0 0">日数はご旅行日を基準にしたロサンゼルス時間です。ご予約時の案内メールの規定が優先されます。</p></div>
 </div>
-<p style="margin-top:24px">アプリの操作、パークの予約、航空券のことなど、わからないことがあれば、どうぞお気軽にご連絡ください。</p>
+<div class="banner"><div class="s">出発前に、直接ご相談</div><h3>オンラインカウンセリング</h3><div class="price">$70<small>／50分</small></div><p>Google Meet などで、パークや旅行の疑問を直接解決します。最新情報、効率のよい回り方、服装のアドバイスなど、何でもご相談ください。</p></div>
 </div></section>
 
-<footer class="band"><div class="in">
+<footer><div class="wrap">
 <div class="n">Park Tour Services Inc.</div>
-<p style="opacity:.85;font-size:14px;margin-top:8px">米国ディズニー公認旅行会社｜日本語サポート</p>
-<p style="opacity:.7;font-size:13px">内容は2026年12月時点の情報です。パークの運営は変更になることがあります。</p>
+<p>米国ディズニー公認旅行会社｜日本語サポート</p>
+<p>内容は2026年12月時点の情報です。パークの運営は変更になることがあります。写真 ©Disney</p>
 </div></footer>
+
+<nav class="tabbar" aria-label="クイックメニュー">
+<a href="#flow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>スケジュール</a>
+<a href="#ll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>ライトニング</a>
+<a href="#dining"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 2c-2 2-3 5-3 8h3v12"/></svg>レストラン</a>
+<a href="#pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>持ち物</a>
+</nav>
 
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-/* ---- countdown ---- */
-// d: days before check-in, t: ET open hour (for JST note), hot: important
-const steps=[
-{d:null,w:'ご予約直後',hot:1,items:['予約番号（Confirmation Number）が届いたら、<b>アプリに予約をリンク</b>','パスポートの有効期限を確認。航空券を予約する場合は、<b>パスポートと同じ名前</b>で','海外旅行保険を検討（必ずご加入ください）']},
-{d:60,w:'60日前',hot:1,t:6,label:'レストラン予約',items:['<b>レストラン予約</b>がスタート（ディズニーホテル宿泊の方は、滞在中最大10日分をまとめて）','スペシャルイベントやウォーターパークのチケットに取り忘れがないか確認','ESTAの申請（早めが安心）']},
-{d:32,w:'32日前',hot:1,items:['<b>残金</b>が登録のクレジットカードから自動で引き落とし','カードの利用限度額に余裕があるか確認しておくと安心です']},
-{d:30,w:'30日前',items:['<b>ESTAはこの頃までに取得</b>','空港〜ホテルの送迎を予約（弊社でMears Connectの手配も可能です）','飛行機の時間に変更がないか確認（送迎時間も変わります）','eSIMや持ち物の準備を始める']},
-{d:7,w:'7日前',hot:1,t:7,label:'ライトニングレーン',items:['ディズニーホテル宿泊の方は、<b>ライトニングレーン</b>の購入・予約がスタート（滞在中最大14日分）','パーク以外のホテルの方は、入園日の3日前から']},
-{d:3,w:'3日前',items:['<b>メモリーメーカー</b>は、パーク初日の3日前までの事前購入が割安です（まだの方のみ）','アプリでホテルのオンラインチェックインを済ませておく','天気予報を見て、持ち物を最終確認']},
-{d:1,w:'出発前',items:['ESTAの承認状況を公式サイトで再確認','飛行機の時間を再確認（直前に変更になることがあります）','少額の現金（ドル）を用意。チップは現金の場面もあります','スマホのバッテリー・充電器・アプリのログインを確認']},
-{d:0,w:'当日',hot:1,items:['入国審査では、帰りの航空券とホテル名をすぐ出せるように','アプリでルームキー（MagicMobile）やレストラン・ライトニングレーンの予約を確認','パークでは、アプリのモバイルオーダーや待ち時間表示を活用']}];
-let ci='';try{ci=localStorage.getItem('pts-wdw-ci')||''}catch(e){}
-const isDST=dt=>{const y=dt.getFullYear();const m2=new Date(y,2,1);const s=new Date(y,2,1+((7-m2.getDay())%7)+7);const n1=new Date(y,10,1);const e=new Date(y,10,1+((7-n1.getDay())%7));return dt>=s&&dt<e};
-const wd='日月火水木金土';
-const fmt=dt=>`${dt.getFullYear()}年${dt.getMonth()+1}月${dt.getDate()}日（${wd[dt.getDay()]}）`;
-function drawTL(){
-  let base=null;
-  if(/^\d{4}-\d{2}-\d{2}$/.test(ci)){const[a,b,c]=ci.split('-').map(Number);base=new Date(a,b-1,c)}
-  $('tl').innerHTML=steps.map(s=>{
-    let date='',jp='';
-    if(base&&s.d!==null){const dt=new Date(base);dt.setDate(dt.getDate()-s.d);date=s.d===1?fmt(dt)+'ごろ':fmt(dt);
-      if(s.t){const h=s.t+(isDST(dt)?13:14);jp=`<span class="jp">${s.label}の受付：現地 朝${s.t}:00 ＝ 日本時間 ${fmt(dt)} 夜${h}:00</span>`}}
-    else if(s.t){jp=`<span class="jp">受付は現地時間 朝${s.t}:00（日本時間 夜${s.t+13}:00〜${s.t+14}:00）</span>`}
-    const dot=s.d===null?'<span>予約<small>直後</small></span>':s.d===0?'<span>当日</span>':s.d===1?'<span>前日<small>まで</small></span>':`<span>${s.d}<small>日前</small></span>`;
-    return `<li class="${s.hot?'hot':''}"><div class="dot">${dot}</div><div class="when">${s.w}<span class="date">${date}</span></div>${jp}<ul>${s.items.map(i=>`<li>${i}</li>`).join('')}</ul></li>`}).join('');
-}
-$('ci').value=ci;
-$('ci').addEventListener('input',e=>{ci=e.target.value;try{localStorage.setItem('pts-wdw-ci',ci)}catch(err){}drawTL()});
-drawTL();
 
 /* ---- tabs helper ---- */
 function tabs(barId,panelId,data,render){
