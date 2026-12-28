@@ -163,6 +163,28 @@ footer{background:#000;color:#f5f5f7;padding-block:56px 110px;text-align:center}
 footer .n{font-weight:800;font-size:20px}
 footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 
+
+.stepbox{background:#fff;border-radius:var(--r);padding:clamp(22px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05);margin-bottom:20px}
+.stepbox .sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.stepbox .no{font-family:Inter,sans-serif;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:4px 12px}
+.stepbox h3{margin:0;font-size:clamp(19px,2.4vw,24px)}
+.stepbox>p{color:var(--ink2);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px;margin-top:14px}
+.shots.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.shots.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.shot{margin:0}
+.shot img{width:100%;border-radius:14px;border:1px solid #ececf0;background:var(--bg2)}
+.shot.phone img{max-width:280px;margin:0 auto}.shot.phone figcaption,.shot.icon figcaption{text-align:center}.shot.wide2 img{max-width:440px;margin:0 auto}.shot.wide2 figcaption{max-width:440px;margin-left:auto;margin-right:auto}
+.shot.icon img{max-width:180px;border:0;margin:0 auto}
+.shot figcaption{font-size:14px;color:var(--ink);line-height:1.55;margin-top:8px;font-weight:500}
+.count{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:10px 0 4px}
+.count div{background:var(--bg2);border-radius:14px;padding:12px 14px}
+.count b{display:block;font-size:14px}
+.count span{font-size:13px;color:var(--pink);font-weight:700}
+.r{padding:0;overflow:hidden}
+.r .ph{aspect-ratio:16/9;background:linear-gradient(120deg,#ffe3d8,#f6d0e0)}
+.r .ph img{width:100%;height:100%;object-fit:cover}
+.r .bd{padding:18px 20px 20px}
 /* bottom tab bar (mobile) */
 .tabbar{display:none}
 @media(max-width:760px){
@@ -224,30 +246,52 @@ footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
 <section id="app"><div class="wrap">
 <p class="eye">アプリ設定</p>
 <h2 class="big">まずは、アプリに<br>予約をつなぐ。</h2>
-<p class="sub">ホテル・チケット・レストラン・ライトニングレーンは、すべて公式アプリ「<b>My Disney Experience</b>」で管理します。東京ディズニーリゾートのディズニーアカウントがあれば、そのままログインできます。</p>
-<div class="steps">
-<div class="card"><b>アプリをダウンロード</b><p>App Store / Google Play で「My Disney Experience」を検索。</p></div>
-<div class="card"><b>ログイン</b><p>ディズニーアカウントでログイン。なければ新規作成します。</p></div>
-<div class="card"><b>同行者を登録</b><p>ご家族やお連れ様は、<b>予約をリンクする前に</b>登録します。</p></div>
-<div class="card"><b>予約番号をリンク</b><p>右下の<span class="kbd">≡</span>→<span class="kbd">Link to Account</span>→ 上のタブを<span class="kbd">Type ID</span>にして入力。</p></div>
+<p class="sub">ホテル・チケット・レストラン・ライトニングレーンは、すべて公式アプリ「<b>My Disney Experience</b>」で管理します。画面の写真を見ながら、順番に進めてください。</p>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 1</span><h3>アプリをダウンロードして、ログイン</h3></div>
+<p>App Store / Google Play で「<b>My Disney Experience</b>」と検索すると、このアイコンが出てきます。東京ディズニーリゾートで使っているディズニーアカウントがあれば、そのIDとパスワードでログインできます。お持ちでない方は新規作成してください。</p>
+<div class="shots two"><figure class="shot icon"><img src="img/app/s-icon.jpg" alt="このアイコンのアプリです" loading="lazy"><figcaption>このアイコンのアプリです</figcaption></figure><figure class="shot phone"><img src="img/app/s-top.jpg" alt="ログインするとこのトップ画面になります" loading="lazy"><figcaption>ログインするとこのトップ画面になります</figcaption></figure></div>
 </div>
-<div class="grid2">
-<div class="card"><h3>予約番号を入れる場所</h3>
-<div class="tw"><table class="stack"><thead><tr><th>ご予約の内容</th><th>入力する欄</th></tr></thead><tbody>
-<tr><td>ホテル＋チケット</td><td><b>Resort Reservation</b> の「Confirmation Number」に予約番号、「Last Name On Reservation」に代表者のローマ字の苗字</td></tr>
-<tr><td>チケットのみ・メモリーメーカー</td><td><b>ID Number</b> に予約番号</td></tr>
-<tr><td>ホテルを2つ以上</td><td>ホテルの数だけ予約番号があるので、それぞれ入力</td></tr>
-<tr><td>レストラン（弊社で代行）</td><td><b>Dining Reservation</b> に予約番号と代表者の苗字</td></tr>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 2</span><h3>同行者を登録する（ご家族・お連れ様がいる場合）</h3></div>
+<p>同行者がいる場合は、<b>予約番号をリンクする前に</b>「友達登録」をしておきます。パソコンで公式サイト（<a href="https://disneyworld.disney.go.com/">disneyworld.disney.go.com</a>）から行うのがおすすめです。登録方法は、同行者の年齢とアプリを使うかどうかで2通りです。</p>
+<div class="tabs" role="tablist" id="gtabs"><button role="tab" aria-selected="true" data-g="a">18歳以上で、アプリを使う方</button><button role="tab" aria-selected="false" data-g="b">17歳以下・アプリを使わない方</button></div>
+<div class="gpanel" id="g-a"><div class="shots">
+<figure class="shot "><img src="img/app/s-g3.jpg" alt="① 代表者の名前でログインし、右上の「My Disney Experience」→「My Family &amp; Friends」をクリック" loading="lazy"><figcaption>① 代表者の名前でログインし、右上の「My Disney Experience」→「My Family &amp; Friends」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g4.jpg" alt="② 「Add a Guest」をクリック" loading="lazy"><figcaption>② 「Add a Guest」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g5.jpg" alt="③ 「Add a new Guest who doesn’t have a My Disney account」をクリック" loading="lazy"><figcaption>③ 「Add a new Guest who doesn’t have a My Disney account」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g6r.jpg" alt="④ 右側の「Invite This Guest to Create an Account」をクリック" loading="lazy"><figcaption>④ 右側の「Invite This Guest to Create an Account」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g7.jpg" alt="⑤ 同行者様のマイディズニーアカウントの情報を入力" loading="lazy"><figcaption>⑤ 同行者様のマイディズニーアカウントの情報を入力</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g8.jpg" alt="⑥ 同行者様にメールが届くので「View Invite」をクリックし、同行者様のアカウントでログイン" loading="lazy"><figcaption>⑥ 同行者様にメールが届くので「View Invite」をクリックし、同行者様のアカウントでログイン</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g9.jpg" alt="⑦ 表示されたページで「Accept」をクリックすると友達登録が完了。このあとSTEP 3でリンクすると、お名前が表示されます" loading="lazy"><figcaption>⑦ 表示されたページで「Accept」をクリックすると友達登録が完了。このあとSTEP 3でリンクすると、お名前が表示されます</figcaption></figure>
+</div></div>
+<div class="gpanel" id="g-b" hidden><div class="shots">
+<figure class="shot "><img src="img/app/s-g3.jpg" alt="① 代表者の名前でログインし、右上の「My Disney Experience」→「My Family &amp; Friends」をクリック" loading="lazy"><figcaption>① 代表者の名前でログインし、右上の「My Disney Experience」→「My Family &amp; Friends」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g4.jpg" alt="② 「Add a Guest」をクリック" loading="lazy"><figcaption>② 「Add a Guest」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g5.jpg" alt="③ 「Add a new Guest who doesn’t have a My Disney account」をクリック" loading="lazy"><figcaption>③ 「Add a new Guest who doesn’t have a My Disney account」をクリック</figcaption></figure>
+<figure class="shot "><img src="img/app/s-g6l.jpg" alt="④ 左側の「Create a Profile You Will Manage」をクリック" loading="lazy"><figcaption>④ 左側の「Create a Profile You Will Manage」をクリック</figcaption></figure>
+</div><p class="mute" style="margin-top:12px">⑤ 必要事項を入力して「DONE」を押すと登録完了です。この方法で登録したゲストは、すべて代表者様のアカウントで管理されます。</p></div>
+</div>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 3</span><h3>予約番号をアプリにリンクする</h3></div>
+<p>予約したすべての予約番号を、アプリに反映させます。</p>
+<div class="count"><div><b>ホテル1つ＋チケット</b><span>予約番号 1つ</span></div><div><b>ホテル2つ＋チケット</b><span>予約番号 2つ</span></div><div><b>チケットのみ／ホテルのみ</b><span>予約番号 1つ</span></div><div><b>レストラン（代行）</b><span>1件ごとに1つ</span></div></div>
+<div class="shots three">
+<figure class="shot phone"><img src="img/app/s-menu.jpg" alt="① 画面右下の「≡（三本線）」をタップし、下へスクロール" loading="lazy"><figcaption>① 画面右下の「≡（三本線）」をタップし、下へスクロール</figcaption></figure>
+<figure class="shot phone"><img src="img/app/s-link.jpg" alt="② 「Account」の「Link to Account」をタップ" loading="lazy"><figcaption>② 「Account」の「Link to Account」をタップ</figcaption></figure>
+<figure class="shot phone"><img src="img/app/s-typeid.jpg" alt="③ 上のタブ「Camera」を「Type ID」に切り替え" loading="lazy"><figcaption>③ 上のタブ「Camera」を「Type ID」に切り替え</figcaption></figure>
+</div>
+</div>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 4</span><h3>予約番号を入力する</h3></div>
+<div class="shots two"><figure class="shot wide2"><img src="img/app/s-fields1.jpg" alt="チケット単品・メモリーメーカーは「ID Number」、ホテル＋チケットは「Resort Reservation」に入力" loading="lazy"><figcaption>チケット単品・メモリーメーカーは「ID Number」、ホテル＋チケットは「Resort Reservation」に入力</figcaption></figure><figure class="shot wide2"><img src="img/app/s-fields2.jpg" alt="下へスクロールすると「Dining Reservation」。レストラン代行の予約番号はここに入力" loading="lazy"><figcaption>下へスクロールすると「Dining Reservation」。レストラン代行の予約番号はここに入力</figcaption></figure></div>
+<div class="tw" style="margin-top:8px"><table class="stack"><thead><tr><th>ご予約の内容</th><th>入力する欄</th></tr></thead><tbody>
+<tr><td>チケット単品・メモリーメーカー（代行で購入）</td><td><b>ID Number</b> に予約番号</td></tr>
+<tr><td>ホテル＋チケット</td><td><b>Resort Reservation</b> の「Confirmation Number」に予約番号、「Last Name On Reservation」に予約代表者のローマ字の苗字</td></tr>
+<tr><td>ディズニーホテルを2つ以上</td><td>ホテルの数だけ予約番号があるので、同じ手順でそれぞれ入力</td></tr>
+<tr><td>レストラン（弊社で代行）</td><td><b>Dining Reservation</b> の「Confirmation Number」に予約番号、「Last Name On Reservation」に代表者の苗字</td></tr>
 </tbody></table></div>
-<div class="note warn">リンクが終わったら、<b>すべての予約がアプリに表示されているか</b>必ず確認してください。反映されていないと、当日使えないことがあります。</div>
-</div>
-<div class="card"><h3>同行者の登録（2通り）</h3>
-<p class="mute">パソコンの公式サイト（disneyworld.disney.go.com）がおすすめです。ログイン後「My Disney Experience」→「My Family &amp; Friends」→「Add a Guest」。</p>
-<div class="tw"><table class="stack"><thead><tr><th>同行者</th><th>手順</th></tr></thead><tbody>
-<tr><td><b>18歳以上で、アプリを使う方</b></td><td>「Add a new Guest who doesn't have a My Disney account」→ 情報を入力 → 同行者に届くメールの<span class="kbd">View Invite</span>からログインし<span class="kbd">Accept</span></td></tr>
-<tr><td><b>17歳以下・アプリを使わない方</b></td><td>同じ画面で名前などを入力して<span class="kbd">DONE</span>。代表者様のアカウントでまとめて管理されます</td></tr>
-</tbody></table></div>
-</div>
+<div class="note warn">すべてのリンクが終わったら、<b>予約した内容がすべてアプリに表示されているか</b>必ず確認してください。反映されていないと、当日利用できない可能性があります。</div>
 </div>
 </div></section>
 
@@ -389,6 +433,8 @@ function tabs(barId,panelId,data,render){
   show(0);
 }
 
+/* ---- guest tabs ---- */
+{const gb=$('gtabs');if(gb){gb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...gb.children].forEach(x=>x.setAttribute('aria-selected',x===b));$('g-a').hidden=b.dataset.g!=='a';$('g-b').hidden=b.dataset.g!=='b';});}}
 /* ---- Lightning Lane ---- */
 const ll=[
 {n:'マジック・キングダム',g1:[['Big Thunder Mountain Railroad','ビッグサンダー・マウンテン'],['Jungle Cruise','ジャングルクルーズ'],["Peter Pan's Flight",'ピーターパンのフライト'],['Space Mountain','スペース・マウンテン'],["Tiana's Bayou Adventure",'ティアナのバイユー・アドベンチャー']],
@@ -408,37 +454,37 @@ tabs('ptabs','ppanel',ll,p=>`<div class="tier">${p.all?`<div class="card"><span 
 /* ---- restaurants ---- */
 const rs=[
 {n:'キャラクターダイニング',r:[
-['トッポリーノ・テラス','リビエラ・リゾート','屋上のレストラン。料理が席まで運ばれるコース形式なので、キャラクターを見逃しません（キャラクターは朝食のみ）。夜は本格的なイタリアン＆フレンチ。'],
-['ケープ・メイ・カフェ','ビーチクラブ・リゾート','ブッフェ形式。朝はドナルドやデイジーなどが登場（キャラクターは朝食のみ）。エプコットから歩いて行けるのも便利です。'],
-['シンデレラのロイヤル・テーブル','マジック・キングダム','お城の中で、プリンセスたちに会いながら食事ができる特別なレストラン。'],
-['ガーデン・グリル','エプコット','ゆっくり回転するレストラン。リビング・ウィズ・ザ・ランドの景色を眺めながら、農夫姿のミッキーやチップとデールに会えます。'],
-['タスカー・ハウス','アニマル・キングダム','アフリカ風のブッフェ。サファリ衣装のミッキー＆フレンズに会えます。'],
-['ハリウッド＆ヴァイン','ハリウッド・スタジオ','ブッフェ形式。朝はディズニージュニアの仲間、昼以降はミッキー＆フレンズ。'],
-["オハナ（'Ohana）",'ポリネシアン・ビレッジ・リゾート','朝はリロ＆スティッチのキャラクター朝食。夜は大皿で運ばれるポリネシアン料理。'],
-['シェフ・ミッキーズ','コンテンポラリー・リゾート','ミッキー＆フレンズと会えるブッフェ。モノレールが通る館内も楽しい雰囲気です。'],
-['アーケシュース・ロイヤル・バンケットホール','エプコット（ノルウェー館）','プリンセスたちと会えるレストラン。'],
-['ラヴェロ','フォーシーズンズ・オーランド','高級イタリアン。朝はグーフィーたちと会えるキャラクター朝食があります。']]},
+['トッポリーノ・テラス','リビエラ・リゾート','屋上のレストラン。料理が席まで運ばれるコース形式なので、キャラクターを見逃しません（キャラクターは朝食のみ）。夜は本格的なイタリアン＆フレンチ。',''],
+['ケープ・メイ・カフェ','ビーチクラブ・リゾート','ブッフェ形式。朝はドナルドやデイジーなどが登場（キャラクターは朝食のみ）。エプコットから歩いて行けるのも便利です。','capemay'],
+['シンデレラのロイヤル・テーブル','マジック・キングダム','お城の中で、プリンセスたちに会いながら食事ができる特別なレストラン。','cinderella'],
+['ガーデン・グリル','エプコット','ゆっくり回転するレストラン。リビング・ウィズ・ザ・ランドの景色を眺めながら、農夫姿のミッキーやチップとデールに会えます。','gardengrill'],
+['タスカー・ハウス','アニマル・キングダム','アフリカ風のブッフェ。サファリ衣装のミッキー＆フレンズに会えます。','tusker'],
+['ハリウッド＆ヴァイン','ハリウッド・スタジオ','ブッフェ形式。朝はディズニージュニアの仲間、昼以降はミッキー＆フレンズ。','hollywoodvine'],
+["オハナ（'Ohana）",'ポリネシアン・ビレッジ・リゾート','朝はリロ＆スティッチのキャラクター朝食。夜は大皿で運ばれるポリネシアン料理。','ohana'],
+['シェフ・ミッキーズ','コンテンポラリー・リゾート','ミッキー＆フレンズと会えるブッフェ。モノレールが通る館内も楽しい雰囲気です。','chefmickey'],
+['アーケシュース・ロイヤル・バンケットホール','エプコット（ノルウェー館）','プリンセスたちと会えるレストラン。','akershus'],
+['ラヴェロ','フォーシーズンズ・オーランド','高級イタリアン。朝はグーフィーたちと会えるキャラクター朝食があります。','ravello']]},
 {n:'WDWならでは',r:[
-['ラウンドアップ・ロデオBBQ','ハリウッド・スタジオ','トイ・ストーリーの世界のBBQレストラン。おもちゃの仲間入りをした気分になれます。'],
-['スペース220','エプコット','エレベーターで宇宙ステーションへ。宇宙から地球を眺めながら食事ができます。予約が取りにくく、お値段は高めです。'],
-['ビー・アワー・ゲスト','マジック・キングダム','美女と野獣のお城の中で食事ができる人気レストラン。映画の世界に入り込んだような雰囲気です。'],
-['50s プライムタイム・カフェ','ハリウッド・スタジオ','1950年代の家庭がテーマ。キャストが「お母さん」役で、食べ残すと叱られることも。家庭料理のミートローフがおいしい！'],
-['サイファイ・ダインイン・シアター','ハリウッド・スタジオ','ドライブインシアター風。車の形の席で、B級映画を見ながらハンバーガーやシェイクを。']]},
+['ラウンドアップ・ロデオBBQ','ハリウッド・スタジオ','トイ・ストーリーの世界のBBQレストラン。おもちゃの仲間入りをした気分になれます。','roundup'],
+['スペース220','エプコット','エレベーターで宇宙ステーションへ。宇宙から地球を眺めながら食事ができます。予約が取りにくく、お値段は高めです。','space220'],
+['ビー・アワー・ゲスト','マジック・キングダム','美女と野獣のお城の中で食事ができる人気レストラン。映画の世界に入り込んだような雰囲気です。','beourguest'],
+['50s プライムタイム・カフェ','ハリウッド・スタジオ','1950年代の家庭がテーマ。キャストが「お母さん」役で、食べ残すと叱られることも。家庭料理のミートローフがおいしい！','primetime'],
+['サイファイ・ダインイン・シアター','ハリウッド・スタジオ','ドライブインシアター風。車の形の席で、B級映画を見ながらハンバーガーやシェイクを。','scifi']]},
 {n:'テーブルサービス',r:[
-['コーラル・リーフ','エプコット','4,000匹以上の魚が泳ぐ大水槽を眺めながら、シーフードを楽しめます。'],
-['ル・セリエ','エプコット（カナダ館）','人気のステーキハウス。プーティンやリブアイが名物。'],
-['シェフ・ド・フランス','エプコット（フランス館）','雰囲気のある伝統的なフレンチビストロ。'],
-['ヴィア・ナポリ','エプコット（イタリア館）','本格的なナポリ風ピザが楽しめる人気店。'],
-['ヤク＆イエティ','アニマル・キングダム','中華・タイ・インドなど、アジア各国の料理が楽しめます。']]},
+['コーラル・リーフ','エプコット','4,000匹以上の魚が泳ぐ大水槽を眺めながら、シーフードを楽しめます。','coralreef'],
+['ル・セリエ','エプコット（カナダ館）','人気のステーキハウス。プーティンやリブアイが名物。','lecellier'],
+['シェフ・ド・フランス','エプコット（フランス館）','雰囲気のある伝統的なフレンチビストロ。','chefsdefrance'],
+['ヴィア・ナポリ','エプコット（イタリア館）','本格的なナポリ風ピザが楽しめる人気店。','vianapoli'],
+['ヤク＆イエティ','アニマル・キングダム','中華・タイ・インドなど、アジア各国の料理が楽しめます。','yakyeti']]},
 {n:'軽食（予約不要）',r:[
-['ヨークシャー・カウンティ・フィッシュショップ','エプコット（イギリス館）','さくさく・ふわふわのフィッシュ＆チップス。リピート確実です！'],
-['リーガル・イーグル・スモークハウス','エプコット（アメリカ館）','スモークBBQの専門店。パンがおいしいハンバーガーも。クラフトビールも豊富です。'],
-['コロンビア・ハーバー・ハウス','マジック・キングダム','シーフード中心。ロブスターロールやクラムチャウダーが人気。'],
-['ペコス・ビル','マジック・キングダム','タコスやファヒータ、ライスボウルなどのメキシカン。'],
+['ヨークシャー・カウンティ・フィッシュショップ','エプコット（イギリス館）','さくさく・ふわふわのフィッシュ＆チップス。リピート確実です！','yorkshire'],
+['リーガル・イーグル・スモークハウス','エプコット（アメリカ館）','スモークBBQの専門店。パンがおいしいハンバーガーも。クラフトビールも豊富です。',''],
+['コロンビア・ハーバー・ハウス','マジック・キングダム','シーフード中心。ロブスターロールやクラムチャウダーが人気。','columbia'],
+['ペコス・ビル','マジック・キングダム','タコスやファヒータ、ライスボウルなどのメキシカン。','pecosbill'],
 ['ラ・クレープリー・ド・パリ','エプコット（フランス館）','ガレットとスイーツクレープの専門店。'],
-['ロータス・ブロッサム・カフェ','エプコット（中国館）','餃子やオレンジチキンなど、手軽な中華。'],
-['サトゥリ・キャンティーン','アニマル・キングダム','パンドラ（アバターのエリア）にあるお店。ヘルシーなボウルが人気。']]}];
-tabs('rtabs','rpanel',rs,c=>c.r.map(x=>`<div class="r"><span class="where">${esc(x[1])}</span><b>${esc(x[0])}</b><p>${esc(x[2])}</p></div>`).join(''));
+['ロータス・ブロッサム・カフェ','エプコット（中国館）','餃子やオレンジチキンなど、手軽な中華。','lotus'],
+['サトゥリ・キャンティーン','アニマル・キングダム','パンドラ（アバターのエリア）にあるお店。ヘルシーなボウルが人気。','satuli']]}];
+tabs('rtabs','rpanel',rs,c=>c.r.map(x=>`<div class="r"><div class="ph">${x[3]?`<img src="img/r/${x[3]}.jpg" alt="${esc(x[0])}" loading="lazy">`:''}</div><div class="bd"><span class="where">${esc(x[1])}</span><b>${esc(x[0])}</b><p>${esc(x[2])}</p></div></div>`).join(''));
 
 /* ---- immigration ---- */
 const imm=[['What is the purpose of your visit?','訪問の目的は？','Sightseeing.（観光です）'],['How long will you be staying?','滞在期間は？','For 7 days.（7日間です）※帰りの航空券に合わせて'],['Where will you be staying?','どこに滞在しますか？','At Disney\'s ○○ Resort in Orlando.（ホテル名）'],['Who are you traveling with?','誰と旅行していますか？','With my family.（家族と一緒です）'],['What is your occupation?','職業は？','I\'m an office worker.（会社員です）など'],['Do you have a return ticket?','帰りの航空券はありますか？','Yes, here it is.（はい、こちらです）'],['Is this your first time in the US?','アメリカは初めてですか？','Yes. / No.（事実どおりに）']];
