@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>ディズニー・アドベンチャー ご旅行準備ガイド</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}img{max-width:100%;display:block}
+:root{--bg:#fbfbfd;--bg2:#f5f5f7;--card:#fff;--ink:#1d1d1f;--ink2:#6e6e73;--ink3:#86868b;--line:#d2d2d7;--pink:#e0457b;--blue:#0071e3;--dusk1:#ff7a59;--dusk2:#e0457b;--dusk3:#8a4bd6;--r:28px;--rs:18px;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 Inter,"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+p{margin:.4em 0 .9em}
+b{font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(72px,10vw,128px)}
+.eye{color:var(--pink);font-weight:700;font-size:17px;margin:0 0 6px}
+.big{font-weight:900;font-size:clamp(38px,7vw,80px);line-height:1.08;letter-spacing:-.02em;margin:0 0 .35em}
+.sub{color:var(--ink2);font-size:clamp(18px,2.2vw,24px);line-height:1.6;max-width:36em;margin:0 0 1.6em}
+.sub b{color:var(--ink)}
+h3{font-size:22px;font-weight:700;line-height:1.4;margin:0 0 .5em}
+.gray{background:var(--bg2)}
+.mute{color:var(--ink2);font-size:14px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(0,0,0,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:50px;max-width:1100px}
+.nav .logo{color:#fff;font-weight:700;font-size:15px;white-space:nowrap}
+.nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav .links a{color:rgba(255,255,255,.8);font-size:13px;white-space:nowrap}
+.nav .links a:hover{color:#fff;text-decoration:none}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:#000 url(img/hero.jpg) center 60%/cover no-repeat;overflow:hidden}
+@media(max-width:700px){.hero{background-position:55% 60%}}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.65) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:120px}
+.hero .eye{color:#ffb39e}
+.hero h1{font-weight:900;font-size:clamp(44px,9vw,104px);line-height:1.04;letter-spacing:-.02em;margin:0 0 .3em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero .lead{font-size:clamp(18px,2.4vw,26px);font-weight:700;max-width:28em;margin:0}
+.hero .pill{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px;padding:10px 18px 10px 10px;color:#fff;font-weight:700;font-size:15px}
+.hero .pill span{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:3px 12px;font-size:12px}
+.hero .credit{position:absolute;right:14px;bottom:10px;font-size:11px;opacity:.65}
+
+/* cards */
+.card{background:var(--card);border-radius:var(--r);padding:clamp(24px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--bg2);color:var(--ink2);margin-bottom:12px}
+.tag.hot{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));color:#fff}
+.price{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,48px);letter-spacing:-.02em;line-height:1.1;margin:6px 0}
+.price small{font-size:15px;font-weight:600;color:var(--ink2);margin-left:4px}
+.card ul{padding-left:1.15em;margin:.4em 0 0;color:var(--ink2);font-size:15.5px}
+.card li{margin:.3em 0}
+.card li b{color:var(--ink)}
+.photo{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#ddd;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .cap{position:absolute;left:14px;bottom:10px;color:#fff;font-size:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.photo.wide{aspect-ratio:21/9;margin-bottom:28px}
+
+/* top5 */
+.top5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}
+.top5 .card{padding:24px}
+.top5 .n{font-family:Inter,sans-serif;font-weight:800;font-size:44px;line-height:1;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.top5 b{display:block;font-size:18px;line-height:1.4;margin-bottom:6px}
+.top5 span{color:var(--ink2);font-size:14.5px;line-height:1.6;display:block}
+
+/* timeline */
+.tl{background:var(--card);border-radius:var(--r);padding:8px clamp(20px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.row{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid #ececf0}
+.row:last-child{border-bottom:0}
+.row .d{font-family:Inter,"Noto Sans JP",sans-serif;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+.row .d small{display:block;font-size:13px;font-weight:700;color:var(--ink3);margin-top:4px}
+.row.hot .d{color:var(--pink)}
+.row h3{font-size:19px;margin:0 0 4px}
+.row p{margin:0;color:var(--ink2);font-size:15.5px}
+.row p b{color:var(--ink)}
+.row .jp{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--pink);background:#fdeef3;border-radius:999px;padding:3px 12px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-bottom:20px}
+.steps .card{padding:24px;counter-increment:s}
+.steps .card::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-family:Inter,sans-serif;margin-bottom:14px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps p{margin:0;color:var(--ink2);font-size:14.5px}
+.kbd{display:inline-block;border:1px solid var(--line);background:var(--bg2);border-radius:7px;padding:0 7px;font-size:13px;white-space:nowrap;color:var(--ink)}
+
+/* tables */
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:13px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #ececf0}
+thead th{font-size:13px;color:var(--ink3);font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid #ececf0}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--ink3);font-size:12px}}
+
+/* notes */
+.note{border-radius:var(--rs);padding:18px 20px;font-size:15px;margin:18px 0;display:flex;gap:14px}
+.note::before{content:"!";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#fff;font-weight:800}
+.note.warn{background:#fbf3e0}.note.warn::before{color:#b07d12}
+.note.info{background:#eef4fd}.note.info::before{content:"i";color:var(--blue)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+.tabs button{font:inherit;font-size:15px;font-weight:700;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.tier .card{padding:26px}
+.tier h3{font-size:18px}
+.tier ul{list-style:none;padding:0}
+.tier li{padding:7px 0;border-bottom:1px solid #f0f0f3;color:var(--ink);font-size:15px}
+.tier li:last-child{border-bottom:0}
+.tier li span{display:block;color:var(--ink3);font-size:12.5px;line-height:1.4}
+
+/* restaurants */
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.r{background:#fff;border-radius:var(--rs);padding:22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.r .where{font-size:12px;color:var(--pink);font-weight:700}
+.r b{display:block;font-size:17px;line-height:1.45;margin:2px 0 6px}
+.r p{font-size:14.5px;margin:0;color:var(--ink2)}
+
+/* banner */
+.banner{display:block;border-radius:var(--r);padding:clamp(28px,4vw,44px);color:#fff;background:linear-gradient(110deg,#141a3a 0%,#3a2a6e 55%,#b8467a 100%);box-shadow:0 20px 50px rgba(224,69,123,.22);margin-top:24px}
+.banner .s{font-size:13px;font-weight:700;opacity:.85}
+.banner h3{font-size:clamp(24px,3vw,32px);font-weight:900;margin:4px 0 8px}
+.banner p{margin:0;opacity:.9;font-size:15.5px}
+.banner .price{color:#fff}
+.banner .price small{color:rgba(255,255,255,.75)}
+
+/* checklist */
+.cols{columns:3 250px;column-gap:20px}
+.grp{break-inside:avoid;margin-bottom:20px;background:#fff;border-radius:var(--rs);padding:20px 22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.grp h3{font-size:16px;margin:0 0 6px}
+.chk{list-style:none;padding:0;margin:0}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:15px;min-height:40px}
+.chk input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:2px solid var(--line);border-radius:50%;margin:2px 0 0;flex:none;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--pink);border-color:var(--pink)}
+.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chk input:checked+span{color:var(--ink3);text-decoration:line-through}
+.chk small{display:block;color:var(--ink3);font-size:12.5px}
+
+.receipt{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg2);border-radius:14px;padding:16px 18px;line-height:1.95;max-width:340px}
+.receipt .hl{color:var(--pink);font-weight:700}
+
+details{background:#fff;border-radius:var(--rs);margin-bottom:12px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+summary{cursor:pointer;padding:20px 24px;font-weight:700;list-style:none;font-size:16.5px;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--pink);flex:none}
+details[open] summary::after{content:"－"}
+details>div{padding:0 24px 16px;color:var(--ink2);font-size:15.5px}
+
+.btn{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--blue);font-size:15px}
+.btn::after{content:" ›";margin-left:4px}
+
+footer{background:#000;color:#f5f5f7;padding-block:56px 110px;text-align:center}
+footer .n{font-weight:800;font-size:20px}
+footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
+
+
+.stepbox{background:#fff;border-radius:var(--r);padding:clamp(22px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05);margin-bottom:20px}
+.stepbox .sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.stepbox .no{font-family:Inter,sans-serif;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:4px 12px}
+.stepbox h3{margin:0;font-size:clamp(19px,2.4vw,24px)}
+.stepbox>p{color:var(--ink2);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px;margin-top:14px}
+.shots.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.shots.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.shot{margin:0}
+.shot img{width:100%;border-radius:14px;border:1px solid #ececf0;background:var(--bg2)}
+.shot.phone img{max-width:280px;margin:0 auto}.shot.phone figcaption,.shot.icon figcaption{text-align:center}.shot.wide2 img{max-width:440px;margin:0 auto}.shot.wide2 figcaption{max-width:440px;margin-left:auto;margin-right:auto}
+.shot.icon img{max-width:180px;border:0;margin:0 auto}
+.shot figcaption{font-size:14px;color:var(--ink);line-height:1.55;margin-top:8px;font-weight:500}
+.count{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:10px 0 4px}
+.count div{background:var(--bg2);border-radius:14px;padding:12px 14px}
+.count b{display:block;font-size:14px}
+.count span{font-size:13px;color:var(--pink);font-weight:700}
+.r{padding:0;overflow:hidden}
+.r .ph{aspect-ratio:16/9;background:linear-gradient(120deg,#ffe3d8,#f6d0e0)}
+.r .ph img{width:100%;height:100%;object-fit:cover}
+.r .bd{padding:18px 20px 20px}
+/* bottom tab bar (mobile) */
+.tabbar{display:none}
+@media(max-width:760px){
+  .nav .links{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(245,245,247,.92);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;color:var(--pink);font-size:11px;font-weight:700;text-decoration:none}
+  .tabbar svg{width:22px;height:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.nav .links{gap:14px}.nav .links a{font-size:12px}.top5{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}#fdp{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}.stepbox .steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+@media(max-width:500px){.hero h1{font-size:36px}}
+.say{font:inherit;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left;display:inline-flex;gap:8px;align-items:flex-start;line-height:1.5}
+.say::before{content:"";flex:none;width:26px;height:26px;margin-top:-1px;border-radius:50%;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7'/%3E%3C/svg%3E") center/15px no-repeat}
+.say:hover{color:var(--pink)}.say.on{color:var(--pink)}.say.on::before{background-color:var(--ink)}
+.say:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.say.sm{font-weight:500;font-size:14.5px}
+.nosay .say::before{display:none}.nosay .say{cursor:text}
+.ph-list{list-style:none;padding:0;margin:0}.ph-list li{padding:12px 0;border-bottom:1px solid #f0f0f3}.ph-list li:last-child{border-bottom:0}.ph-list li span{display:block;color:var(--ink2);font-size:14px;margin:3px 0 0 34px}
+.olist{margin:0;padding-left:1.3em;font-size:15.5px;color:var(--ink2)}.olist li{margin:.5em 0}.olist b{color:var(--ink)}.olist ul{margin:.3em 0;padding-left:1.1em}
+.nav .logo{flex:none}.nav .links a{flex:none}.nav .links{-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent);padding-right:24px}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="目次"><div class="wrap">
+<a class="logo" href="#top">アドベンチャー号 準備ガイド</a>
+<div class="links"><a href="#flow">スケジュール</a><a href="#app">アプリ</a><a href="#activity">事前予約</a><a href="#checkin">オンラインチェックイン</a><a href="#sgac">入国カード</a><a href="#transfer">港までの行き方</a><a href="#embark">乗船日</a><a href="#onboard">船内</a><a href="#shows">ショー</a><a href="#kids">お子さま</a><a href="#photo">フォト</a><a href="#debark">下船日</a><a href="#placeholder">次回の予約</a><a href="#rules">シンガポールの注意</a><a href="#english">英会話</a><a href="#pack">持ち物</a><a href="#qa">Q&amp;A</a><a href="#support">規定</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="wrap">
+<p class="eye">Park Tour Services｜シンガポール発着</p>
+<h1>ディズニー・<br>アドベンチャーへ。</h1>
+<p class="lead">ご予約から下船まで、いつ・何をすればいいかを、このページにまとめました。</p>
+<a class="pill" href="#flow"><span>まずはここ</span>何日前に何をするかを見る ›</a>
+</div>
+<div class="credit">©Disney</div>
+</header>
+
+<section id="first"><div class="wrap">
+<p class="eye">まずはここ</p>
+<h2 class="big">覚えておくのは、<br>この5つ。</h2>
+<p class="sub">アジア初のディズニー・クルーズの船「ディズニー・アドベンチャー」は、ほかの船と違う独自のルールがたくさんあります。特に大切なのが<b>乗船直後の1時間</b>。知っているかどうかで、旅の充実度がまったく変わります。</p>
+<div class="top5">
+<div class="card"><div class="n">1</div><b>アプリに予約をつなぐ</b><span>公式アプリ「ナビゲーター」に予約をリンクします。</span></div>
+<div class="card"><div class="n">30</div><b>オンラインチェックイン</b><span>初めての方は30日前から。飛行機の便名も入力を。</span></div>
+<div class="card"><div class="n">3</div><b>入国カード（SGAC）</b><span>シンガポール到着の3日前から。下船後の入国でも必要です。</span></div>
+<div class="card"><div class="n">前泊</div><b>前日にシンガポールへ</b><span>船は遅れた乗客を待ちません。</span></div>
+<div class="card"><div class="n">1h</div><b>乗船直後の1時間</b><span>グリーティングは乗船後にアプリで予約します。</span></div>
+</div>
+</div></section>
+
+<section class="gray" id="flow"><div class="wrap">
+<p class="eye">スケジュール</p>
+<h2 class="big">何日前に、<br>何をする。</h2>
+<p class="sub">日数は<b>乗船日</b>から数えます。予約・チェックインの開始時刻は<b>米国東部時間の午前0時</b>（日本時間は冬が午後2時、夏が午後1時）です。</p>
+<div class="tl">
+<div class="row hot"><div class="d">予約直後</div><div><h3>アプリに予約をリンク・ご確認事項の回答</h3><p><a href="#app">公式アプリ「ナビゲーター」</a>をダウンロードして予約をリンク。ディナーの時間、チップの事前精算、シャトルバス、国籍の<a href="#confirm">ご確認事項</a>をメールでお知らせください。航空券は<b>パスポートと同じ名前</b>で予約を。ダイニング時間の希望、特別食やアレルギーの情報も予約後に登録できます。</p></div></div>
+<div class="row hot"><div class="d">130〜75日前</div><div><h3>アクティビティの事前予約</h3><p>有料レストラン、ビビディ・バビディ・ブティック、スパ、フォトパッケージなど。<a href="#activity">予約開始日はステータスによって違います</a>（初めての方は75日前）。</p><span class="jp">米国東部 午前0時 ＝ 日本時間 午後2時（夏は午後1時）</span></div></div>
+<div class="row hot"><div class="d">95日前</div><div><h3>残金のお支払い（本予約）</h3><p>残金はディズニーから<b>自動で引き落とされます</b>。95日前までは、お申込金の返金・無料での変更が可能です（<a href="#support">キャンセル規定</a>）。</p></div></div>
+<div class="row hot"><div class="d">40〜30日前</div><div><h3>オンラインチェックイン</h3><p>初めての方は<b>30日前</b>から（ステータスにより最大40日前）。<b>港への到着時間</b>で乗船の順番が決まります。公式シャトルを使う方は、<b>飛行機の便名と到着時間</b>も必ず入力してください。<a href="#checkin">手順はこちら</a>。</p><span class="jp">米国東部 午前0時 ＝ 日本時間 午後2時（夏は午後1時）</span></div></div>
+<div class="row"><div class="d">14日前</div><div><h3>シャトルバスのお申し込み締め切り</h3><p>公式シャトルバスをご利用の方は、<b>乗船14日前まで</b>に弊社へご連絡ください。</p></div></div>
+<div class="row"><div class="d">9日前</div><div><h3>ディナーの時間の変更締め切り</h3><p>空きがあれば、ディナーの着席時間の変更をリクエストできます。<b>乗船9日前まで</b>にご連絡ください。</p></div></div>
+<div class="row"><div class="d">4日前</div><div><h3>シャトルバスの時間のご案内</h3><p>公式シャトルをご利用の方には、<b>乗船の4日前まで</b>にディズニーから乗車時間と集合場所のメールが届きます。</p></div></div>
+<div class="row hot"><div class="d">3日前</div><div><h3>入国カード（SGAC）・フォトパッケージ</h3><p>シンガポール到着の<b>3日前から</b>、電子入国カード「SG Arrival Card」を申請できます。<a href="#sgac">申請方法はこちら</a>。写真の<a href="#photo">フォトパッケージ</a>は出航3日前までの予約が割安です。</p></div></div>
+<div class="row hot"><div class="d">前日</div><div><h3>シンガポールに前泊</h3><p>当日シンガポールに着いてそのまま乗船するのは、絶対に避けてください。<b>前日にシンガポール入りして、港の近くか市内に1泊</b>することを強くおすすめします。</p></div></div>
+<div class="row hot"><div class="d">乗船日</div><div><h3>健康問診票 → 乗船 → 最初の1時間</h3><p>朝、アプリで<b>健康問診票</b>に回答。乗船したら、すぐに<a href="#embark">グリーティングの予約</a>です。</p></div></div>
+<div class="row"><div class="d">下船日</div><div><h3>荷物タグ → 下船 → 入国</h3><p>前夜に荷物タグをスーツケースに付けてお部屋の外へ。下船後のシンガポール入国にも<b>入国カード（SGAC）が必要</b>なので、乗船中に申請しておくと安心です。<a href="#debark">下船の流れはこちら</a>。</p></div></div>
+</div>
+<p class="mute" style="margin-top:14px">※予約やチェックインの開始日は、ディズニーの規定変更により変わることがあります。</p>
+</div></section>
+
+<section id="app"><div class="wrap">
+<p class="eye">アプリ設定</p>
+<h2 class="big">まずは、アプリに<br>予約をつなぐ。</h2>
+<p class="sub">ディズニー・クルーズに欠かせないのが、公式アプリ「<b>ディズニー・クルーズライン・ナビゲーター（Disney Cruise Line Navigator）</b>」です。予約の確認、アクティビティ予約、チェックイン、そして船の上ではグリーティングの予約やチャットまで、すべてこのアプリで行います。</p>
+<div class="stepbox">
+<ol class="olist">
+<li>アプリストアで「Disney Cruise Line Navigator」を検索してダウンロード（<a href="https://apps.apple.com/jp/app/disney-cruise-line-navigator/id671153791">App Store はこちら</a>）</li>
+<li>東京ディズニーリゾートなどで使っているディズニーアカウントがあれば、そのIDとパスワードでログイン</li>
+<li>「予約を追加（Add Reservation）」を押し、<b>予約番号と予約者の苗字</b>を入れて予約をリンク（<a href="https://canva.link/2na2my7s1ac4qa0">リンク方法（画像付き）はこちら</a>）</li>
+</ol>
+<div class="shots two" style="margin-top:16px">
+<figure class="shot"><a href="img/app/pdf-app1.jpg" target="_blank"><img src="img/app/pdf-app1.jpg" alt="アプリの使い方1" loading="lazy"></a><figcaption>乗船前と乗船後にアプリでできること（タップで拡大）</figcaption></figure>
+<figure class="shot"><a href="img/app/pdf-app2.jpg" target="_blank"><img src="img/app/pdf-app2.jpg" alt="アプリの使い方2" loading="lazy"></a><figcaption>予約をリンクした後のアプリの画面（タップで拡大）</figcaption></figure>
+</div>
+</div>
+<div class="grid2">
+<div class="card"><h3>乗船前にできること</h3><ul><li>カウントダウンの表示</li><li>アクティビティ・有料レストラン・スパなどの予約</li><li>オンラインチェックイン（開始日もここに表示されます）</li><li>港までの交通手段の確認</li></ul></div>
+<div class="card"><h3>乗船後にできること</h3><ul><li>船内マップ・その日のスケジュール（気になるものはお気に入りにして通知をオン）</li><li>自分の予定の確認（レストランや予約済みのもの）</li><li><b>Wi-Fiなしで使えるグループチャット</b>：別行動しても待ち合わせに便利（船内のみ）</li><li>お知らせ（大切な案内は英語で届きます）</li></ul></div>
+</div>
+<div class="note info"><div>アプリは英語のみです。「Character Greetings（キャラクター）」「Onboard Fun（船内のお楽しみ）」「My Plans（予定）」など、よく使う言葉を覚えておくと便利です。東京ディズニーリゾートのアカウントを使う方は、設定からお名前をローマ字にしておくとスムーズです。</div></div>
+</div></section>
+
+<section class="gray" id="activity"><div class="wrap">
+<div class="photo wide"><img src="img/mike-sulley.jpg" alt="マイク＆サリーのフレーバー・オブ・アジア" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">事前予約</p>
+<h2 class="big">人気の予約は、<br>乗船前が勝負。</h2>
+<p class="sub">乗船前に、有料レストランやスパ、フォトパッケージなどの予約ができます。予約開始日は<b>キャスタウェイ・クラブ（乗船回数）のステータス</b>によって違います。</p>
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>ステータス</th><th>条件</th><th>アクティビティ予約</th><th>オンラインチェックイン</th></tr></thead><tbody>
+<tr><td data-l="ステータス"><b>コンシェルジュ客室</b></td><td data-l="条件">コンシェルジュ利用者</td><td data-l="予約">乗船130日前（メール・電話）</td><td data-l="チェックイン">40日前</td></tr>
+<tr><td data-l="ステータス"><b>パール</b></td><td data-l="条件">25回以上の乗船</td><td data-l="予約">123日前</td><td data-l="チェックイン">40日前</td></tr>
+<tr><td data-l="ステータス"><b>プラチナ</b></td><td data-l="条件">10回以上の乗船</td><td data-l="予約">120日前</td><td data-l="チェックイン">38日前</td></tr>
+<tr><td data-l="ステータス"><b>ゴールド</b></td><td data-l="条件">5回以上の乗船</td><td data-l="予約">105日前</td><td data-l="チェックイン">35日前</td></tr>
+<tr><td data-l="ステータス"><b>シルバー</b></td><td data-l="条件">1回以上の乗船</td><td data-l="予約">90日前</td><td data-l="チェックイン">33日前</td></tr>
+<tr><td data-l="ステータス"><b>初めての乗船</b></td><td data-l="条件">初乗船</td><td data-l="予約">75日前</td><td data-l="チェックイン">30日前</td></tr>
+</tbody></table></div></div>
+<div class="note warn"><div>受付は<b>米国東部時間の午前0時</b>スタート。日本時間では冬時間が<b>午後2時</b>、夏時間が<b>午後1時</b>です。争奪戦になるので、予約開始日の開始時刻にすぐ押さえましょう。アクティビティの予約には、クルーズ代金の<b>全額のお支払い</b>が済んでいることが必要です。</div></div>
+<h3 style="margin-top:44px">乗船前に予約したいもの</h3>
+<div class="grid">
+<div class="card"><span class="tag hot">有料レストラン</span><h3>プレミアム・ダイニング</h3><ul><li><b>パロ・トラットリア</b>：大人専用のイタリア料理</li><li><b>マイク＆サリーのフレーバー・オブ・アジア</b>：モンスターズ・インクがテーマ。鉄板焼き・寿司・おまかせなど</li><li><b>ロイヤル・ソサエティ</b>：プリンセスとの特別なティーパーティー</li></ul></div>
+<div class="card"><span class="tag">美容・変身・スパ</span><h3>変身・リラックス</h3><ul><li><b>ビビディ・バビディ・ブティック</b>：3〜12歳のプリンセス・騎士への変身サロン</li><li><b>マーベル・スタイル・スタジオ</b>：ヒーロー風のスタイリング体験</li><li><b>センシズ・スパ</b>：マッサージ・エステ</li></ul></div>
+<div class="card"><span class="tag">セミナー・写真</span><h3>大人のお楽しみ・思い出</h3><ul><li><b>飲み物のセミナー</b>：ウイスキー・ワイン・カクテル・チョコレートのペアリングなど。初日に埋まる大人気コース</li><li><b><a href="#photo">フォトパッケージ</a></b>：船のカメラマンが撮った写真をデータで</li></ul></div>
+</div>
+<h3 style="margin-top:44px">予約のまとめ</h3>
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>アクティビティ</th><th>予約のタイミング</th><th>人気度</th></tr></thead><tbody>
+<tr><td data-l="内容"><b>ロイヤル・ギャザリング（プリンセス）</b></td><td data-l="時期">乗船直後（アプリ）</td><td data-l="人気">★★★★★</td></tr>
+<tr><td data-l="内容">有料レストラン（パロなど）</td><td data-l="時期">乗船前（130〜75日前）</td><td data-l="人気">★★★★☆</td></tr>
+<tr><td data-l="内容">グリーティング予約</td><td data-l="時期">乗船直後（アプリ）</td><td data-l="人気">★★★★☆</td></tr>
+<tr><td data-l="内容">ビビディ・バビディ・ブティック</td><td data-l="時期">乗船前（130〜75日前）</td><td data-l="人気">★★★☆☆</td></tr>
+<tr><td data-l="内容">飲み物のセミナー</td><td data-l="時期">乗船前（130〜75日前）</td><td data-l="人気">★★★☆☆</td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<section id="checkin"><div class="wrap">
+<div class="photo wide"><img src="img/castle.jpg" alt="船内のお城" loading="lazy" style="object-position:center 30%"><span class="cap">©Disney</span></div>
+<p class="eye">オンラインチェックイン</p>
+<h2 class="big">港への到着時間が、<br>乗船の順番に。</h2>
+<p class="sub">オンラインチェックインで選ぶ<b>「港への到着時間（ポート・アライバル・タイム）」</b>が、そのまま乗船の順番になります。早い時間ほど早く乗船でき、船内Wi-Fiに早くつながるので、<b>乗船後のグリーティング予約</b>も有利になります。</p>
+<div class="note info"><div>チェックインの開始日は、上の<a href="#activity">ステータスの表</a>をご確認ください（初めての方は乗船30日前）。開始時刻は米国東部時間の午前0時（日本時間は冬が午後2時、夏が午後1時）。<a href="https://youtu.be/fiUssDVMcVY">動画でのチェックイン手順はこちら</a>。</div></div>
+<h3 style="margin-top:40px">事前に準備するもの（全員分）</h3>
+<div class="grid2">
+<div class="card"><ul>
+<li><b>パスポートの写真ページの画像</b>：光の反射や指の映り込みがないよう、平らな場所で撮影</li>
+<li><b>本人の顔写真</b>（セキュリティ用）：無地の背景、正面・胸から上。サングラス・帽子はNG。<b>パスポートの写真の使い回しはNG</b>なので、「今」撮った別の写真を</li>
+<li><b>クレジットカード</b>：船内のすべてのお支払いに使います</li>
+</ul></div>
+<div class="card"><ul>
+<li><b>緊急連絡先</b>：旅行に同行しないご家族・ご親族の名前と電話番号</li>
+<li><b>前後の旅程</b>：乗船前後のホテル名、<b>飛行機の便名と到着時間</b>（公式シャトルの時間決めに使われます）</li>
+</ul></div>
+</div>
+<div class="note warn"><div><b>重要：</b>顔写真とパスポートの写真をアップロードしないと、「港への到着時間」の選択画面に進めません。<b>前日までに全員分を準備</b>しておきましょう。</div></div>
+<h3 style="margin-top:40px">チェックインの手順</h3>
+<div class="stepbox"><div class="sh"><span class="no">START</span><h3>チェックインを始める</h3></div>
+<p>公式サイトの「予約済みの方（Already Booked）」→「オンラインチェックイン（Online Check-In）」、または公式アプリから始めます。ディズニーアカウントにログインし、<b>予約番号</b>、代表者の苗字、誕生日を入れてスタートします。</p>
+<div class="shots two">
+<figure class="shot"><a href="img/app/ci1-site.jpg" target="_blank"><img src="img/app/ci1-site.jpg" alt="公式サイトの予約済みの方メニュー" loading="lazy"></a><figcaption>① 公式サイト上の「予約済みの方（Already Booked）」→「オンラインチェックイン（Online Check-In）」</figcaption></figure>
+<figure class="shot"><a href="img/app/ci2-start.jpg" target="_blank"><img src="img/app/ci2-start.jpg" alt="チェックイン開始画面" loading="lazy"></a><figcaption>② 赤丸の「チェックインを始める（Begin Check-In）」をクリック。下に並ぶ項目を順番に進めます</figcaption></figure>
+</div>
+</div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 1</span><h3>ゲスト情報（Guest Information）</h3></div>
+<p>同行する全員の住所・連絡先・緊急連絡先・国籍・パスポート情報を入力し、顔写真をアップロードします。パスポートの写真をアップロードすると番号や有効期限が自動で読み取られますが、<b>必ず目で確認</b>してください。最後に「妊娠24週以上ではないか」の質問に答えます。</p>
+<details style="box-shadow:none;background:var(--bg2)"><summary>入力画面の例を見る（写真）</summary><div><figure class="shot wide2"><a href="img/app/ci3-guest.jpg" target="_blank"><img src="img/app/ci3-guest.jpg" alt="ゲスト情報の入力画面" loading="lazy"></a><figcaption>ゲスト情報の入力画面（タップで拡大）。※画面はアメリカ発のクルーズの例です</figcaption></figure></div></details>
+</div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 2</span><h3>船内会計（Onboard Account）</h3></div>
+<p>船内での支払いに使うクレジットカードと住所を登録します。同行者ごとに「誰がどのカードを使うか」を設定でき、お子さまに支払いの権限を持たせない設定もここで行います。</p>
+<details style="box-shadow:none;background:var(--bg2)"><summary>入力画面の例を見る（写真）</summary><div><figure class="shot wide2"><a href="img/app/ci4-account.jpg" target="_blank"><img src="img/app/ci4-account.jpg" alt="船内会計の入力画面" loading="lazy"></a><figcaption>カード情報と住所の入力画面（タップで拡大）</figcaption></figure></div></details>
+</div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 3</span><h3>旅行計画（Travel Plans）</h3></div>
+<p>港への交通手段と、前後の宿泊先・フライト情報を入力します。「クルーズの時に飛行機を利用しますか？」は、基本的に<b>「はい、往復とも（Yes, both ways）」</b>。直行便なら区間（Segments）は1、乗り継ぎ便なら2以上です。<b>公式シャトルを使う方は、便名の入力を忘れずに。</b></p>
+<details style="box-shadow:none;background:var(--bg2)"><summary>入力画面の例を見る（写真）</summary><div><figure class="shot wide2"><a href="img/app/ci5-travel.jpg" target="_blank"><img src="img/app/ci5-travel.jpg" alt="旅行計画の入力画面" loading="lazy"></a><figcaption>フライト情報の入力画面（タップで拡大）</figcaption></figure></div></details>
+</div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 4</span><h3>港への到着時間（Port Arrival Time）</h3></div>
+<p>表示された時間枠から、港への到着時間を選びます。<b>早い時間帯ほど早く乗船</b>できます。人気の時間帯は開始から数分で埋まることも。開始時刻ちょうどにこの画面へ進めるよう、前のステップの情報は完璧に準備しておきましょう。</p>
+</div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 5</span><h3>クルーズ契約（Cruise Contract）</h3></div>
+<p>契約内容を確認して同意すれば、チェックインは完了です。お子さま連れの方は「お子さまとの旅行（Traveling with Children）」で、キッズクラブの登録なども行います。</p>
+</div>
+<div class="grid2">
+<div class="card"><h3>完了後の流れ</h3><p class="mute" style="font-size:15.5px">ステータスが「確認中（Pending Review）」になり、確認が終わるとメールが届きます。QRコード付きの乗船券（セット・セイル・パス）を<b>印刷またはスマホに保存</b>。<b>スーツケースには絶対に入れないでください。</b></p></div>
+<div class="card"><h3>早く乗るためのコツ</h3><ul><li>写真は前日までに全員分を準備・保存</li><li>公式サイトが重いときは、アプリの方がスムーズなことも。両方開いておくと安心</li></ul></div>
+</div>
+</div></section>
+
+<section class="gray" id="sgac"><div class="wrap">
+<p class="eye">シンガポール入国カード</p>
+<h2 class="big">入国カードは、<br>2回必要です。</h2>
+<p class="sub">シンガポールに入国するときは、電子入国カード「<b>SG Arrival Card（SGAC）</b>」の事前申請が必要です（すべての旅行者が対象・無料）。<b>到着の3日前（到着日を含む）から</b>申請できます。</p>
+<div class="grid2">
+<div class="card"><span class="tag hot">1回目</span><h3>日本からシンガポールに着くとき</h3><p class="mute" style="font-size:15.5px">到着の3日前から、出発前に日本で申請しておきましょう。忘れると入国審査で長い列に並び直すことになります。</p></div>
+<div class="card"><span class="tag hot">2回目</span><h3>クルーズを下船して入国するとき</h3><p class="mute" style="font-size:15.5px">下船後の入国でも、<b>新たに申請が必要</b>です。下船の3日前から申請できるので、乗船中（船内の有料Wi-Fiなど）か乗船前に済ませておくと安心です。</p></div>
+</div>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><h3>申請の方法</h3><ul><li><a href="https://eservices.ica.gov.sg/sgarrivalcard/fvipa">公式サイトから申請</a></li><li>公式アプリ「<a href="https://www.ica.gov.sg/public-education/myica-mobile">MyICA Mobile</a>」：日本で事前にダウンロードしておくとスムーズ</li><li>申請後に届く控えのメールは保存を（シンガポールで受け取れるアドレスで登録）</li></ul></div>
+<div class="card"><h3>ご注意</h3><p class="mute" style="font-size:15.5px">到着後の申請もできますが、入国審査に時間がかかることがあります。また、<b>非公式の代行サイトは高額な手数料</b>を取られることがあるので、必ず公式から申請してください。</p></div>
+</div>
+</div></section>
+
+<section id="transfer"><div class="wrap">
+<div class="photo wide"><img src="img/hero.jpg" alt="シンガポールのディズニー・アドベンチャー" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">港までの行き方</p>
+<h2 class="big">チャンギ空港から、<br>マリーナベイへ。</h2>
+<p class="sub">船はシンガポールの<b>マリーナベイ・クルーズセンター</b>から出航します。公式シャトルバスの乗車時間は、ディズニーが割り振ります。</p>
+<div class="grid2">
+<div class="card"><span class="tag hot">公式シャトル</span><h3>チャンギ空港 → 港</h3><ul>
+<li>料金：<b>お一人様 片道30ドル</b>（2027年1月以降のご乗船分）。ご利用の方は<b>乗船14日前まで</b>に弊社へ</li>
+<li>乗車時間は<b>先着順ではなく、ディズニーが割り振ります</b>（シャトルを使っても早く乗船できるとは限りません）</li>
+<li>オンラインチェックインで入力した便名と到着時間をもとに、<b>乗船の4日前まで</b>に乗車時間と集合場所のメールが届きます</li>
+<li>当日は、メールの時間にチャンギ空港の指定ターミナルの到着ロビーへ。入国審査を済ませ、手荷物受取所を出たところにいる「ディズニー・クルーズ」の看板を持ったキャストに声をかけて受付</li>
+<li>運行は乗船日と下船日のみ、午前10:30ごろから。それより早く着いた場合は、空港内で待つ形になります</li>
+<li>車両は時間や人数によって、大型バス・ミニバス・タクシーのいずれか。港までの目安は20〜45分ほど</li>
+</ul><p class="mute" style="margin:10px 0 0"><a href="https://youtu.be/TLt-gxpgY5c">シャトルと乗船の流れ（動画）はこちら</a></p></div>
+<div class="card"><span class="tag hot">公式シャトル</span><h3>提携ホテル → 港</h3><p class="mute" style="font-size:15.5px">ディズニー・クルーズの公式提携ホテル（<b>マリーナベイ・サンズ</b>、<b>ラッフルズ・シンガポール</b>、<b>シャングリ・ラ ラサ・セントーサ</b>）にご宿泊の方は、ホテルからのシャトルも利用できます。</p>
+<div class="note warn" style="margin:14px 0 0"><div>シャトルの受付で渡される<b>キャラクターが描かれたステッカー</b>は、港の受付で見せます。船に乗るまでなくさず、すぐ出せる場所にお持ちください（下船まで使うので保管を）。</div></div></div>
+<div class="card"><span class="tag">自由に移動</span><h3>タクシー・配車アプリ</h3><p class="mute" style="font-size:15.5px">市内のホテルからは、タクシーや配車アプリ（Grabなど）で港へ向かう方も多いです。好きな時間に出発でき、港の前で降りてそのまま荷物を預けて入館します。</p></div>
+<div class="card"><span class="tag">ご注意</span><h3>電車・バスはタッチ決済で</h3><p class="mute" style="font-size:15.5px">シンガポールの電車・バスは、クレジットカードのタッチで乗れます。JCBやアメックスは使えないことがあるので、VisaかMastercardがおすすめです。駅や車内での飲食は禁止です。</p></div>
+</div>
+</div></section>
+
+<section class="gray" id="embark"><div class="wrap">
+<div class="photo wide"><img src="img/mickey-minnie.jpg" alt="船の前のミッキーとミニー" loading="lazy" style="object-position:center 35%"><span class="cap">©Disney</span></div>
+<p class="eye">乗船日</p>
+<h2 class="big">最初の1時間が、<br>勝負です。</h2>
+<div class="grid2">
+<div class="card"><h3>当日の朝にすること</h3><ul><li><b>健康問診票</b>：乗船当日の朝、アプリかメールで回答（発熱・風邪の症状・妊娠などの3問ほど。該当がなければすべて「No」）。該当がある場合は弊社にご連絡ください</li><li>スマホは充電を満タンに。モバイルバッテリーも必需品</li><li>乗船券（QRコード）とパスポートが<b>手荷物</b>にあるか確認</li></ul></div>
+<div class="card"><h3>出発前の最終確認</h3><ul><li>パスポートの有効期限</li><li>オンラインチェックインと<b>港への到着時間</b></li><li>ナビゲーターアプリのダウンロード・ログイン</li><li>乗船券（QRコード）・航空券</li><li>海外旅行保険</li><li>クレジットカードの<b>海外利用の設定</b>（セキュリティ解除）</li></ul></div>
+</div>
+<div class="note warn"><div>港で預けた大きな荷物は、<b>お昼〜夕方まで開けられません</b>。水着・着替え・薬・充電器など、すぐ使う物は手荷物に。船内は基本的にキャッシュレスで、登録したクレジットカードで精算されます。</div></div>
+<h3 style="margin-top:40px">乗船直後にやること（順番が大切）</h3>
+<div class="steps">
+<div class="card"><b>Wi-Fiにつなぐ</b><p>港のWi-Fi、または船内Wi-Fiに接続します（ターミナルに着いた時点でつながります）。</p></div>
+<div class="card"><b>オンボードモードを確認</b><p>アプリが「オンボード（船上）モード」に切り替わったか確認します。</p></div>
+<div class="card"><b>グリーティング予約</b><p>最優先！ロイヤル・ギャザリング（プリンセス）、ミッキー＆フレンズ、ベイマックスをアプリで予約。</p></div>
+<div class="card"><b>ショーの時間を確認</b><p>「リメンバー」のショーは1人1回で、時間は自動で割り当てられます。ディナーの日程もあわせて確認。</p></div>
+<div class="card"><b>避難訓練の前に</b><p>レストランやアクティビティを追加したい場合はゲストリレーションへ。出航前の<b>避難訓練（全員必須）</b>までに主な予約を済ませましょう。</p></div>
+</div>
+<h3 style="margin-top:40px">キャラクターグリーティング</h3>
+<div class="grid2">
+<div class="card"><span class="tag hot">予約が必要</span><h3>乗船後にアプリで予約</h3><ul><li><b>ロイヤル・ギャザリング</b>（複数のプリンセス）：最優先！いちばん先に枠がなくなります</li><li><b>ミッキー＆フレンズ</b></li><li><b>ベイマックス</b></li></ul><p class="mute" style="margin:10px 0 0">ほかの船では30日前に予約できるものも、アドベンチャー号では<b>乗船後のみ</b>。予約が必要なキャラクターは、航海中に<b>1キャラクターにつき1回</b>だけです。翌日分は前日の16:00〜17:00ごろに出ることが多いようです。</p></div>
+<div class="card"><span class="tag">予約不要</span><h3>フリーグリーティング</h3><p class="mute" style="font-size:15.5px">白雪姫やアラジンなど、一部のキャラクターは予約なしで会えます。時間と場所はアプリで確認を。<b>初日は比較的空いていて、最終日は大行列</b>になる傾向があります。</p></div>
+</div>
+<p class="mute" style="margin-top:14px">運営がとても変わりやすいので、予約の開始時間などは乗船後にゲストリレーションで確認するのがいちばん確実です。</p>
+</div></section>
+
+<section id="onboard"><div class="wrap">
+<div class="photo wide"><img src="img/marvel.jpg" alt="マーベル・ランディング" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">船内</p>
+<h2 class="big">船の上での、<br>過ごし方。</h2>
+<div class="grid">
+<div class="card"><h3>アトラクション</h3><p class="mute" style="font-size:15px;margin:0">以前は時間指定の予約制でしたが、<b>現在はすべてスタンバイ（並ぶだけ）</b>です。夕方以降がおすすめ。日差しが強いので、日傘と飲み物を。</p><ul><li><b>アイアンサイクル・テストラン</b>：洋上最長のコースター</li><li><b>ピム・クォンタム・レーサー</b>：アントマンがテーマのカート</li><li><b>グルート・ギャラクシー・スピン</b>：ライド型</li></ul></div>
+<div class="card"><h3>ディナー</h3><p class="mute" style="font-size:15px;margin:0">毎晩テーマの違うレストランを回ります。着席時間は2つから選べます（1回目17:45ごろ〜／2回目20:00ごろ〜）。メニューの前菜・スープ・メイン・デザートは<b>何品でも注文OK</b>。カフェやバーは予約不要です。</p></div>
+<div class="card"><h3>ショップ</h3><p class="mute" style="font-size:15px;margin:0">オープン時間はアプリで確認。人気グッズは「1名につき2〜3点まで」の購入制限があり、売り切れることも。初日と最終日の前夜が混むので、ゆったり買うなら中日がおすすめです。</p></div>
+<div class="card"><h3>お部屋のドリンク・コンセント</h3><p class="mute" style="font-size:15px;margin:0">バシャコーヒー（Bacha Coffee）やTWGの紅茶が毎日補充されます。コンセントは<b>220V・BF（G）タイプ</b>とUSB-A・USB-C。日本の家電は変換プラグが必要です。</p></div>
+<div class="card"><h3>コインランドリー</h3><p class="mute" style="font-size:15px;margin:0">支払いはルームキーで。洗剤は約3ドルで買えますが、持参すると節約に。中日の夜が最も混みます。終わるとアプリに通知が届きます。</p></div>
+<div class="card"><h3>船内Wi-Fi</h3><p class="mute" style="font-size:15px;margin:0">無料Wi-Fiはアプリとディズニー・クルーズのチャット専用。SNSや日本への連絡は有料プランが必要です。</p></div>
+</div>
+<h3 style="margin-top:40px">ドレスコード</h3>
+<div class="grid2">
+<div class="card"><h3>日中・通常のレストラン</h3><p class="mute" style="font-size:15.5px">日中は自由（短パン・水着・サンダルもOK）。ディナー以降は清潔感のある普段着「クルーズカジュアル」で。<b>水着のままや裸足はNG</b>です。</p></div>
+<div class="card"><h3>有料レストラン</h3><p class="mute" style="font-size:15.5px">「セミフォーマル」が必要です（結婚式の参列くらいが目安）。</p><div class="tw"><table class="stack"><thead><tr><th></th><th>OK</th><th>NG</th></tr></thead><tbody><tr><td data-l=""><b>男性</b></td><td data-l="OK">襟付きシャツ、スラックス、きれいなジーンズ</td><td data-l="NG">穴あきジーンズ、サンダル、ノースリーブ、ショートパンツ</td></tr><tr><td data-l=""><b>女性</b></td><td data-l="OK">ドレス、ワンピース、ブラウス＋スラックス／スカート</td><td data-l="NG">水着、スポーツウェア、サンダル</td></tr></tbody></table></div></div>
+</div>
+<div class="note info"><div>3泊なら夕食のチャンスは3回だけ。有料レストランに行く夜は、通常のディナーはお休みになります。どの夜を特別なディナーにするか、事前に決めておきましょう。</div></div>
+</div></section>
+
+<section class="gray" id="shows"><div class="wrap">
+<div class="photo wide"><img src="img/remember.jpg" alt="リメンバーのステージショー" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">ショー・エンターテインメント</p>
+<h2 class="big">アドベンチャー号<br>だけのショー。</h2>
+<p class="sub">公演時間は乗船後にアプリで確認できます。シアターのショーは、ディナーの時間に合わせて見られるように設定されています。</p>
+<div class="rgrid" id="showlist"></div>
+</div></section>
+
+<section id="kids"><div class="wrap">
+<div class="photo wide"><img src="img/toy-story.jpg" alt="トイ・ストーリー・プレイス" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">お子さま向け</p>
+<h2 class="big">お子さまも、<br>大人も楽しい。</h2>
+<div class="grid2">
+<div class="card"><span class="tag">予約・有料</span><h3>託児所（6か月〜3歳未満）</h3><p class="mute" style="font-size:15.5px">「イッツ・ア・スモールワールド・ナーサリー」。ベビー専用の託児施設で、専任のスタッフが遊び・お昼寝・お世話をしてくれます。キャラクターの訪問も。時間枠制なので事前の確保がおすすめ。大人の時間（スパ・ディナー）にぴったりです。</p></div>
+<div class="card"><span class="tag hot">予約不要・無料</span><h3>キッズクラブ（3〜12歳）</h3><p class="mute" style="font-size:15.5px">「オーシャニア・クラブ」。工作・ゲーム・映画など、キャストがいる子どもだけの空間です。初回の登録だけで、好きな時間に利用できます（出入りは管理されています）。</p></div>
+<div class="card"><span class="tag hot">予約不要・無料</span><h3>エッジ（11〜14歳）</h3><p class="mute" style="font-size:15.5px">プレティーン向けのラウンジ。ゲーム・映画・交流など、自由度の高い空間で同年代の友達づくりに。</p></div>
+<div class="card"><span class="tag hot">予約不要・無料</span><h3>ヴァイブ（14〜17歳）</h3><p class="mute" style="font-size:15.5px">ティーン専用のラウンジ。音楽・映画・交流など、ほぼ大人に近い自由な空間です（キャストの見守りあり）。</p></div>
+</div>
+<details style="margin-top:20px"><summary>アプリでの託児所の予約画面を見る</summary><div><figure class="shot"><a href="img/app/pdf-kids.jpg" target="_blank"><img src="img/app/pdf-kids.jpg" alt="お子さま向けサービス" loading="lazy" style="max-width:520px;margin:0 auto"></a></figure></div></details>
+<div class="note warn"><div>生後6か月に達していない乳児、21歳以下だけのグループ、妊娠24週以降の方は、クルーズに乗船できません。</div></div>
+</div></section>
+
+<section class="gray" id="photo"><div class="wrap">
+<div class="photo wide"><img src="img/duffy.jpg" alt="ダッフィー＆フレンズのショー" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">フォトパッケージ</p>
+<h2 class="big">写真は、<br>3日前までに予約。</h2>
+<p class="sub">船内のカメラマンが撮った写真をデータで受け取れる「<b>フォト・アンリミテッド・パッケージ（Photo: Unlimited Package）</b>」は、<b>出航3日前まで</b>にアプリで予約すると船内より割安です。</p>
+<figure class="shot" style="margin-bottom:20px"><img src="img/app/photo-flow.jpg" alt="予約から写真の保存までの流れ" loading="lazy"></figure>
+<h3 style="margin-top:20px">購入のしかた（アプリ）</h3>
+<figure class="shot" style="margin-bottom:14px"><img src="img/app/photo-steps.jpg" alt="アプリでの購入の流れ" loading="lazy"><figcaption>操作の順番を示すイメージ図です（実際のアプリ画面とは見た目が異なります）</figcaption></figure>
+<ol class="olist">
+<li>アプリにサインインし、これから乗るクルーズを選ぶ</li>
+<li>「予定（My Plans）」を開き、<b>1日目の日付</b>で「アクティビティを追加（Add Activities）」</li>
+<li>「船内のお楽しみ（Onboard Fun）」→「フォト・アンリミテッド・パッケージ（Photo: Unlimited Package）」</li>
+<li>時間（例：8:00 AM）を聞かれたら、どれを選んでも大丈夫です</li>
+<li>支払いまで進め、「予定（My Plans）」に表示されれば完了</li>
+</ol>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><h3>船の上で</h3><p class="mute" style="font-size:15.5px">無料Wi-Fi「DCL-GUEST」につないで、写真のサイトにサインインすると見られます。船内では1枚ずつの保存です。最終日はとても混むので、早めにチェックを。</p></div>
+<div class="card"><h3>帰宅後に</h3><p class="mute" style="font-size:15.5px">写真は<b>撮影日から45日間</b>だけ保存できます。「すべて保存（Download All）」でまとめて保存を。<b>下船後48時間は一時的に保存できない</b>のでご注意ください。</p></div>
+</div>
+</div></section>
+
+<section id="debark"><div class="wrap">
+<div class="photo wide"><img src="img/san-fransokyo.jpg" alt="サンフランソウキョウ・ストリート" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">下船日</p>
+<h2 class="big">最後の朝と、<br>帰りの空港まで。</h2>
+<h3>下船の前にやっておくこと</h3>
+<div class="grid">
+<div class="card"><h3>写真のチェック</h3><p class="mute" style="font-size:15px;margin:0">船のカメラマンが撮った写真は、下船後しばらく見られません。アプリや船内で早めにチェックを。</p></div>
+<div class="card"><h3>明細とチップの確認</h3><p class="mute" style="font-size:15px;margin:0">お部屋に届く明細で、船内のお買い物やチップを確認。下船が近づくと、追加のお礼用の封筒とクルーの名前カードが届きます（追加は義務ではありません）。渡すなら、忙しい下船日より<b>前日のディナー</b>がおすすめです。</p></div>
+<div class="card"><h3>入国カード（SGAC）</h3><p class="mute" style="font-size:15px;margin:0">下船後のシンガポール入国にも必要です。下船の3日前から申請できます。</p></div>
+</div>
+<h3 style="margin-top:40px">下船の流れ</h3>
+<div class="grid2">
+<div class="card"><h3>前の夜</h3><p class="mute" style="font-size:15.5px">ベッドの上などに<b>キャラクター付きの荷物タグ</b>が届きます。スーツケースに付けて、指定の時間（前夜までにアプリで通知）にお部屋の外へ出すと、下船後にターミナルで受け取れます（朝食も手ぶらで行けます）。パスポート・薬・貴重品など翌朝使う物は手元に。</p></div>
+<div class="card"><h3>エクスプレス・ウォークオフ</h3><p class="mute" style="font-size:15.5px">荷物を<b>すべて自分で持って</b>下船すると、いちばん早いグループで降りられます。前夜にスーツケースを外に出さず、申し込みも不要。荷物は全部自分で運ぶ必要があります。コンシェルジュの方は、優先下船の案内がある場合が多いです。</p></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>下船日のスケジュール（目安）</h3><div class="tw"><table class="stack"><thead><tr><th>時間</th><th>内容</th></tr></thead><tbody>
+<tr><td data-l="時間"><b>7:00〜8:30ごろ</b></td><td data-l="内容">朝食（アプリで指定のレストラン・ブッフェ）</td></tr>
+<tr><td data-l="時間"><b>7:30〜8:00ごろ〜</b></td><td data-l="内容">入国・税関の準備ができ次第、下船開始。タグのキャラクター・色が順番に呼ばれます（呼び出しはお部屋のテレビや船内の画面でも確認できます）</td></tr>
+<tr><td data-l="時間"><b>8:00まで</b></td><td data-l="内容">お部屋を出る</td></tr>
+<tr><td data-l="時間"><b>9:00〜9:30ごろまで</b></td><td data-l="内容">公式シャトルの最終の案内（「シャトル・ラストコール」のアナウンスあり）</td></tr>
+</tbody></table></div><p class="mute" style="margin:10px 0 0">時間は航海ごとに変わるので、前日に必ずアプリと船内の案内で確認してください。下船後はターミナルで荷物を受け取り、入国審査（パスポートの提示）を通ります。</p></div>
+<h3 style="margin-top:40px">港から空港へ・荷物を預ける</h3>
+<div class="grid2">
+<div class="card"><span class="tag hot">公式シャトル</span><h3>港 → チャンギ空港</h3><p class="mute" style="font-size:15.5px">下船は7:00〜8:00ごろから順番に。バスは満席になり次第出発し、7:30〜10:00ごろに何便も出ます。空港には9:00〜11:30ごろに着くことが多いです。</p></div>
+<div class="card"><span class="tag">シンガポール航空・カンタス航空の方</span><h3>港でチェックイン（クルーズフライ）</h3><p class="mute" style="font-size:15.5px">下船後、港のターミナルでスーツケースを飛行機に預けて<b>搭乗券を受け取れる</b>サービスです。そのまま手ぶらで観光でき、出発の90分前までに空港の保安検査・出国審査へ向かうだけ。<b>下船の48時間前まで</b>に<a href="https://mbccs.com.sg/cruise-fly">マリーナベイ・クルーズセンターの公式サイト</a>で事前決済（クレジットカードのみ）が必要です。下船と同じ日のフライトで、マリーナベイ着の船のみが対象です。</p></div>
+<div class="card"><span class="tag">手ぶらで観光</span><h3>スーツケースを空港へ送る（LuggMe）</h3><p class="mute" style="font-size:15.5px">下船後、港の出口を出る前の右側にカウンターがあります。スーツケースを預けると、指定した空港ターミナルで希望の時間にスタッフから直接受け取れます。目安は<b>1個28ドル前後</b>。パスポート、空港のターミナル、便名、受け取りの希望時間（出発の3時間以上前がおすすめ）を伝えます。</p></div>
+<div class="card"><span class="tag">夜の便の方</span><h3>空港の荷物預かり（Left Baggage）</h3><p class="mute" style="font-size:15.5px">早めのチェックインができない航空会社の方は、空港の荷物預かりが便利です。各ターミナルとジュエルの、出国前のエリア（Public側）に24時間営業のカウンターがあります。料金の目安は24時間で、小物S$6、小（10kg未満）S$11、大（10kg以上）S$16、特大S$19。預ける前に保安検査があります。</p></div>
+</div>
+<p class="mute" style="margin-top:14px">料金・場所・条件は変わることがあります。</p>
+</div></section>
+
+<section class="gray" id="placeholder"><div class="wrap">
+<div class="photo wide"><img src="img/wayfinder.jpg" alt="ウェイファインダー・ベイ" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">次回のクルーズ</p>
+<h2 class="big">次のクルーズを、<br>お得に予約。</h2>
+<p class="sub">「<b>プレースホルダー</b>」は、乗船中だけ取れる<b>次回クルーズの仮予約権</b>です。日程や船を決めていなくても、権利だけを確保できます。</p>
+<div class="grid2">
+<div class="card"><h3>しくみ</h3><ul><li>乗船中に<b>約250ドル</b>を支払い（次回の予約代金に充当されるお申込金のようなもの）</li><li>1予約（1部屋）につき1つ。代表者1名が取れば、同じお部屋の全員が対象</li><li>帰国後、行きたい船や日程が決まったら正式に予約</li></ul></div>
+<div class="card"><h3>メリットと条件</h3><ul><li>対象のクルーズで割引（一般的に約10％前後）が受けられる可能性</li><li>通常より少ない頭金で予約できる場合も</li><li>人気の航路を早めに押さえやすい</li><li>一部の航路・新航路・超人気日程は対象外のことも。有効期限内に正式予約が必要</li></ul></div>
+</div>
+<h3 style="margin-top:40px">登録のしかた（乗船中にアプリで）</h3>
+<div class="shots three">
+<figure class="shot phone"><img src="img/app/ph1.jpg" alt="次回クルーズ割引をタップ" loading="lazy"><figcaption>① 右下の「≡」から「次回クルーズ10％以上オフ（10% or more off a future cruise）」</figcaption></figure>
+<figure class="shot phone"><img src="img/app/ph2.jpg" alt="プレースホルダーを予約" loading="lazy"><figcaption>②「プレースホルダーを予約（Reserve Your Placeholder）」</figcaption></figure>
+<figure class="shot phone"><img src="img/app/ph3.jpg" alt="部屋数を選ぶ" loading="lazy"><figcaption>③ 部屋数を選ぶ</figcaption></figure>
+<figure class="shot phone"><img src="img/app/ph4.jpg" alt="メールアドレスを入力" loading="lazy"><figcaption>④ メールアドレスを入力</figcaption></figure>
+<figure class="shot phone"><img src="img/app/ph5.jpg" alt="旅行会社の選択" loading="lazy"><figcaption>⑤ 旅行会社に弊社を選んでいただける場合は「はい（Yes）」</figcaption></figure>
+<figure class="shot phone"><img src="img/app/ph6.jpg" alt="カード情報とピンコード" loading="lazy"><figcaption>⑥ カード情報と、乗船時に設定したピンコードを入力し、チェックを入れて完了</figcaption></figure>
+</div>
+<div class="note info"><div>メールが届けば完了です。<b>プレースホルダー番号</b>が発行されるので、弊社までお知らせください。クルーズの後半に登録するとメールが届かないことがあるので、<b>できるだけ早めの登録</b>がおすすめです（Wi-Fiを買っていなくても操作できます）。</div></div>
+</div></section>
+
+<section id="rules"><div class="wrap">
+<p class="eye">シンガポールの注意</p>
+<h2 class="big">ルールの厳しい<br>「罰金の街」。</h2>
+<p class="sub">シンガポールは公共のルールが厳しく、「FINE CITY（罰金の街）」と呼ばれることもあります。知らずに違反してしまわないよう、ご注意ください。</p>
+<div class="grid">
+<div class="card"><span class="tag hot">持ち込み禁止</span><h3>絶対に持ち込まない</h3><ul><li><b>チューインガム</b>（原則持ち込み禁止）</li><li><b>電子タバコ</b></li><li><b>加熱式タバコ</b>（IQOSなど）</li></ul><p class="mute" style="margin:10px 0 0">電子タバコ・加熱式タバコは、持っているだけで罰金の対象になる場合があります。</p></div>
+<div class="card"><span class="tag">電車・駅</span><h3>電車や駅での飲食禁止</h3><p class="mute" style="font-size:15.5px">地下鉄（MRT）や駅の中では、飲み物・飴・ガムを含む飲食が禁止で、罰金の対象になる場合があります。</p></div>
+<div class="card"><span class="tag">喫煙・ごみ</span><h3>ポイ捨て・歩きたばこ</h3><p class="mute" style="font-size:15.5px">ポイ捨て、歩きたばこ、指定場所以外での喫煙は厳しく取り締まられています。喫煙は必ず指定の喫煙エリアで。</p></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>パスポートと日本のクレジットカード</h3><ul><li>パスポートの<b>残りの有効期間は6か月以上</b>が必要です</li><li>日本のカードは、海外の決済がセキュリティで止められることがあります。出発前にカード会社へ「シンガポールで使う」と伝え、<b>海外利用の設定</b>をしておきましょう。カードは2〜3枚あると安心です</li></ul></div>
+</div></section>
+
+<section class="gray" id="english"><div class="wrap">
+<p class="eye">英会話</p>
+<h2 class="big">クルーズで使う、<br>かんたん英語。</h2>
+<p class="sub">船の上の公用語は英語です。場面ごとに、よく使う英語をまとめました。<b>英語の文をタップすると、音声で読み上げます</b>（もう一度タップで停止）。</p>
+<label class="saynote" style="display:inline-flex;gap:8px;align-items:center;font-size:15px;margin-bottom:6px;cursor:pointer"><input type="checkbox" id="slow"> ゆっくり読み上げる</label>
+<div class="tabs" role="tablist" id="phtabs"></div>
+<div class="card" id="phpanel"></div>
+<p class="mute" style="margin-top:14px">音声はお使いのスマホ・パソコンの読み上げ機能を使っています。音が出ないときは、マナーモードや音量を確認してください。</p>
+</div></section>
+
+<section id="pack"><div class="wrap">
+<p class="eye">持ち物</p>
+<h2 class="big">持ち物は、<br>これで抜けなし。</h2>
+<p class="sub">シンガポールは一年中、日本の真夏のような気候です。タップでチェックできます（チェックは<b>この端末にだけ</b>保存されます）。</p>
+<div class="cols" id="cl"></div>
+<div class="grid2" style="margin-top:10px">
+<div class="card"><span class="tag hot">持ち込み禁止</span><h3>船に持ち込めないもの</h3><p class="mute" style="font-size:15px">銃・刃物などの武器類、違法薬物・大麻製品、<b>電子タバコ</b>、<b>ガム</b>、<b>ドライヤー・延長コード</b>、<b>衣類用アイロン・スチーマー・電気ケトル</b>・ボトルウォーマー、キャンドル、風船、楽器、スポーツ用品、手作りの食べ物・調理済みの食べ物・生鮮食品、クーラーボックス。</p></div>
+<div class="card"><span class="tag">条件付き</span><h3>持ち込みに条件があるもの</h3><ul><li><b>お酒</b>：ワイン・スパークリングワインは750ml以下を1本、ビールは12オンス以下を6本まで（18歳以上・手荷物で）</li><li>医薬品・ベビーフード・食事制限用の食品は、必要な場合は持ち込み可</li><li><b>ヘアアイロンはOK</b>（海外対応のものを）。ドライヤーはお部屋にあります</li></ul></div>
+</div>
+</div></section>
+
+<section class="gray" id="qa"><div class="wrap">
+<p class="eye">クルーズQ&amp;A</p>
+<h2 class="big">気になることは、<br>ここで解決。</h2>
+<div id="faqs"></div>
+<p><a class="btn" href="https://park-tour.com/qanda/">そのほかのよくあるご質問</a></p>
+</div></section>
+
+<section id="support"><div class="wrap">
+<p class="eye">サポート・規定</p>
+<h2 class="big">わからないことは、<br>いつでも。</h2>
+<p class="sub">アプリの操作、チェックイン、航空券のことなど、どうぞお気軽にご連絡ください。</p>
+<div class="grid2">
+<div class="card" id="confirm"><h3>ご予約時のご確認事項</h3><p class="mute" style="font-size:15.5px">ご予約時に、次の4つをメールでお知らせください。</p><ul><li><b>ディナーの着席時間</b>：1回目（17:45ごろ〜）／2回目（20:00ごろ〜）</li><li><b>チップの事前精算</b>：希望する／希望しない（目安 1泊$16・お一人様。3泊なら$48）</li><li><b>公式シャトルバス</b>：利用する（区間）／利用しない（片道$30・お一人様）。区間は「空港 ⇄ 港」と「提携ホテル ⇄ 港」</li><li><b>国籍</b>：日本国籍／日本国籍ではない</li></ul></div>
+<div class="card"><h3>残金のお支払い</h3><p class="mute" style="font-size:15.5px">残金は<b>ご乗船の95日前</b>（フロリダ時間）に、ディズニーから自動で引き落とされます。お客様のお手続きは不要です。</p></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>キャンセル規定</h3><div class="tw"><table class="stack"><thead><tr><th>キャンセルの時期（ロサンゼルス時間）</th><th>ご返金</th></tr></thead><tbody>
+<tr><td data-l="時期"><b>95日前まで</b></td><td data-l="返金">お申込金を返金（変更も無料）</td></tr>
+<tr><td data-l="時期"><b>94〜50日前</b></td><td data-l="返金">お申込金（パッケージごとのキャンセル料）を差し引いて返金</td></tr>
+<tr><td data-l="時期"><b>49〜35日前</b></td><td data-l="返金">お一人様あたりの代金の50％を差し引いて返金</td></tr>
+<tr><td data-l="時期"><b>34〜20日前</b></td><td data-l="返金">お一人様あたりの代金の75％を差し引いて返金</td></tr>
+<tr><td data-l="時期"><b>19日前以降</b></td><td data-l="返金">全額返金不可（変更も不可）</td></tr>
+</tbody></table></div>
+<ul style="margin-top:12px"><li>ご予約後のお客様のご都合によるキャンセルは、キャンセル手続き手数料として<b>30ドル</b>を頂戴します（ディズニー側の事情によるキャンセルはかかりません）</li><li>カウンセリング後のキャンセルは、カウンセリング手数料を頂戴します</li><li>ご都合による変更で差額が生じた場合、その差額は返金の対象外です</li></ul>
+<p class="mute" style="margin:10px 0 0">ご予約時の案内メールの規定が優先されます。ギャランティールームなど、別の規定のご予約もあります。</p></div>
+<div class="banner"><div class="s">出発前に、直接ご相談</div><h3>オンラインカウンセリング</h3><div class="price">$70<small>／50分</small></div><p>Google Meet または Zoom で、クルーズや旅行の疑問を直接解決します。乗船直後の動き方、船内の過ごし方、服装のアドバイスなど、何でもご相談ください。</p></div>
+<p class="mute" style="margin-top:16px">コンシェルジュ客室のお客様は、<a href="../adventure/">コンシェルジュガイド</a>もあわせてご覧ください。</p>
+</div></section>
+
+<footer><div class="wrap">
+<div class="n">Park Tour Services Inc.</div>
+<p>米国ディズニー公認旅行会社｜日本語サポート</p>
+<p>内容は2026年12月時点の情報です。運営は変更になることがあります。写真 ©Disney（一部はイメージ）</p>
+</div></footer>
+
+<nav class="tabbar" aria-label="クイックメニュー">
+<a href="#flow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>スケジュール</a>
+<a href="#checkin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>チェックイン</a>
+<a href="#embark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1 2-1 4-1M4 16l2-7h12l2 7M12 3v6"/></svg>乗船日</a>
+<a href="#pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>持ち物</a>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function tabs(barId,panelId,data,render){
+  const bar=$(barId);
+  bar.innerHTML=data.map((p,i)=>`<button role="tab" id="${barId}-${i}" aria-selected="${i===0}">${p.n}</button>`).join('');
+  const show=i=>{[...bar.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));$(panelId).innerHTML=render(data[i])};
+  bar.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...bar.children].indexOf(b))});
+  show(0);
+}
+const sayB=(t,cls='')=>`<button type="button" class="say ${cls}" data-t="${esc(t)}" lang="en">${esc(t)}</button>`;
+
+/* shows */
+const shows=[
+['ウォルト・ディズニー・シアター','リメンバー','『ウォーリー』のウォーリーとイヴを中心に、『リメンバー・ミー』『リトル・マーメイド』『アラジン』などのキャラクターが登場するオリジナルの大型ミュージカル。<b>乗船中に1回</b>見られ、時間は自動で割り当てられます（アプリで確認）。'],
+['ウォルト・ディズニー・シアター','ディズニー・シーズ・ジ・アドベンチャー','ミニーやグーフィーと一緒に、『アナと雪の女王』『塔の上のラプンツェル』『ファインディング・ニモ』など、いろいろな作品の世界を巡るミュージカルショー。'],
+['ディズニー・イマジネーション・ガーデン','アベンジャーズ・アッセンブル！','アイアンマン、キャプテン・アメリカ、スパイダーマンなどのマーベルヒーローが、ヴィランと戦う迫力のライブアクションショー。'],
+['ディズニー・イマジネーション・ガーデン','ダッフィー＆ザ・フレンドシップ','ダッフィー、シェリーメイ、ジェラトーニ、ステラ・ルー、クッキー・アン、オル・メル、リーナ・ベルが登場するライブショー。'],
+['ディズニー・イマジネーション・ガーデン','ベイマックス・スーパー・エクササイズ・エキスポ','ヒロとベイマックスと一緒に、音楽に合わせて体を動かす参加型のショー。'],
+['ディズニー・イマジネーション・ガーデン','ミッキーのカラー・スピン・ダンス・パーティー','ミッキーと仲間たちと、カラフルな映像とディズニーの音楽で盛り上がる屋外のダンスパーティー。'],
+['ウェイファインダー・ベイ','モアナ：コール・オブ・ザ・シー','屋外のプールエリアを舞台に、モアナの物語を音楽・ダンス・パペットで表現するショー。'],
+['夜のデッキ','ライオン・キング：セレブレーション・イン・ザ・スカイ','『ライオン・キング』がテーマの夜のエンターテインメント。音楽とパフォーマンスとともに、夜空を彩る花火も。']];
+$('showlist').innerHTML=shows.map(x=>`<div class="r"><div class="bd"><span class="where">${esc(x[0])}</span><b>${esc(x[1])}</b><p>${x[2]}</p></div></div>`).join('');
+
+/* phrases */
+const ph=[
+{n:'空港・港',r:[['Where is the Disney Cruise Line shuttle?','ディズニー・クルーズのシャトルはどこですか？'],['We are going to Marina Bay Cruise Centre.','マリーナベイ・クルーズセンターに行きます。'],['Here is my passport and boarding pass.','パスポートと乗船券です。'],['Where is the muster station?','避難訓練の集合場所はどこですか？']]},
+{n:'船内',r:[['Where is Guest Services?','ゲストサービスはどこですか？'],['What time does the character greeting start?','キャラクターグリーティングは何時に始まりますか？'],['Could I have more towels, please?','タオルをもう少しいただけますか？'],['Could you take a picture of us, please?','写真を撮っていただけますか？'],['We are celebrating our honeymoon.','ハネムーンのお祝いです。']]},
+{n:'レストラン',r:[['We have the second seating for dinner.','ディナーは2回目の時間です。'],['Could I see the menu, please?','メニューをいただけますか？'],['I am allergic to shrimp.','エビのアレルギーがあります。'],['Could I have some water, please?','お水をいただけますか？'],['This is delicious!','とてもおいしいです！']]},
+{n:'下船・空港',r:[['Where do we pick up our luggage?','荷物はどこで受け取りますか？'],['Where is the bus to Changi Airport?','チャンギ空港行きのバスはどこですか？'],['I would like to send my suitcase to the airport.','スーツケースを空港へ送りたいです。'],['Thank you for a wonderful cruise!','すてきなクルーズをありがとう！']]},
+{n:'困ったとき',r:[['Could you say that again, please?','もう一度言っていただけますか？'],['Could you speak more slowly, please?','もう少しゆっくり話していただけますか？'],['I feel seasick.','船酔いしてしまいました。'],['I lost my key card.','ルームキーをなくしました。'],['Please call a doctor.','お医者さんを呼んでください。']]}];
+tabs('phtabs','phpanel',ph,c=>`<ul class="ph-list">${c.r.map(x=>`<li>${sayB(x[0])}<span>${esc(x[1])}</span></li>`).join('')}</ul>`);
+
+/* speech */
+{const ok='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+ if(!ok){document.body.classList.add('nosay');document.querySelectorAll('.saynote').forEach(e=>e.hidden=true)}
+ let cur=null,voice=null;
+ const pick=()=>{const v=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));voice=v.find(x=>/Samantha|Google US|Aria|Jenny|Zira/i.test(x.name))||v[0]||null};
+ if(ok){pick();speechSynthesis.onvoiceschanged=pick}
+ document.addEventListener('click',e=>{const b=e.target.closest('.say');if(!b||!ok)return;
+  const same=cur===b;speechSynthesis.cancel();document.querySelectorAll('.say.on').forEach(x=>x.classList.remove('on'));cur=null;if(same)return;
+  const u=new SpeechSynthesisUtterance(b.dataset.t);u.lang='en-US';u.rate=$('slow')&&$('slow').checked?0.65:0.9;if(voice)u.voice=voice;
+  u.onend=u.onerror=()=>{b.classList.remove('on');if(cur===b)cur=null};b.classList.add('on');cur=b;speechSynthesis.speak(u)});}
+
+/* checklist */
+let saved={};try{saved=JSON.parse(localStorage.getItem('pts-sg-ck')||'{}')}catch(e){}
+const item=(id,x)=>{const [t,n]=Array.isArray(x)?x:[x,''];return`<li><label><input type="checkbox" id="${id}" ${saved[id]?'checked':''}><span>${t}${n?`<small>${n}</small>`:''}</span></label></li>`};
+const cl=[
+['A｜必須書類（手荷物に！）',[['パスポート','残りの有効期間6か月以上'],['乗船券（QRコード）','アプリの画面か印刷したもの。スーツケースには入れない'],['入国カード（SGAC）','完了メールを保存'],'航空券（eチケットの控え）',['クレジットカード','複数ブランド・海外利用の設定を'],'海外旅行保険の証書']],
+['B｜電気',[['BF（G）タイプの変換プラグ','お部屋は220V。USB-A・USB-Cもあり'],'モバイルバッテリー','スマホの充電器','eSIMの設定']],
+['C｜服装',[['夏服','一年中「日本の真夏の服装」で'],'セミフォーマル（有料レストラン用）',['羽織りもの（超重要）','船内・シアターの冷房はとても強いです'],['水着（2着以上）','湿度が高く乾きにくいので'],['ラッシュガード','赤道直下で日差しが強烈'],'パジャマ・スリッパ（備え付けなし）','歩きやすい靴・サンダル']],
+['D｜ディズニー・クルーズを楽しむ',['サイン帳と油性ペン',['ドアの飾り（マグネット式）','画びょうやテープは使えません'],['ランヤード（首かけ）','ルームキーの持ち歩きに。2回目以降の方は無料配布あり'],'ピンバッジ（ピン・トレーディング用）']],
+['E｜衛生・日用品',[['日焼け止め','シンガポールの紫外線は強烈'],['歯ブラシ・歯磨き粉・かみそり','備え付けなし'],['洗顔料・基礎化粧品','タオル・シャンプー・コンディショナー・ボディソープは備え付け'],['常備薬','酔い止め・解熱剤・ばんそうこう'],'防水のスマホケース','除菌ウェットティッシュ']],
+['F｜クルーズの便利グッズ',[['マグネット付きフック','客室の壁は金属製'],['ふた付きのタンブラー','無料のドリンクを持ち帰れます。水道水も飲めます'],['洗濯用洗剤（ジェルボールなど）','セルフのコインランドリー用'],['日傘・飲み物','屋外のアトラクションの待ち時間に']]]];
+$('cl').innerHTML=cl.map((g,gi)=>`<div class="grp"><h3>${g[0]}</h3><ul class="chk">${g[1].map((x,i)=>item(`s${gi}-${i}`,x)).join('')}</ul></div>`).join('');
+$('cl').addEventListener('change',e=>{if(e.target.type!=='checkbox')return;saved[e.target.id]=e.target.checked;try{localStorage.setItem('pts-sg-ck',JSON.stringify(saved))}catch(err){}});
+
+/* Q&A */
+const fq=[
+['乗船できない方はいますか？','生後6か月に達していない乳児、21歳以下だけのグループ、妊娠24週以降の方は、ご利用いただけません。'],
+['変換プラグは必要ですか？','アドベンチャー号のお部屋は<b>220V・BF（G）タイプ</b>です。日本の家電を使う場合は変換プラグを、海外対応（100〜240V）かどうかも確認してください。USB-A・USB-Cの差し込み口もあります。'],
+['アメニティはありますか？','タオル・シャンプー・コンディショナー・ボディソープは備え付けです。寝間着・歯ブラシ・かみそり・スリッパはないので、お持ちください。'],
+['お部屋の清掃は？','1日2回ほど清掃が入ります。大きなベッド1台（2名サイズ）で、3名以上の場合はソファなどをベッドにしてくれます。'],
+['追加料金がかかるものは？','船内Wi-Fi、お酒、カフェやバー、スイーツのお店、写真、パロなどの有料レストラン（18歳以上）、スパ・ネイル・美容院、コインランドリー、お買い物、一部のルームサービスなど。メニューに値段が書いてあるものは有料です。支払いはルームキーで（ローテーション・ダイニングは無料）。'],
+['日本語を話せるスタッフはいますか？','スタッフは船ごとに入れ替わるので必ずとは言えませんが、日本人のスタッフを見かけることが比較的多い印象です。レストランのメニューは日本語もありますが、カメラ翻訳のアプリがあると便利です。'],
+['船の上でスマホは使えますか？','無料Wi-Fiは、アプリとディズニー・クルーズのチャット専用です。全員がアプリを入れておけば、Wi-Fiを買わなくても船内でグループチャットができます。SNSや日本との連絡には有料プランが必要です（滞在日数分または1日ずつ購入可能）。アプリで届く大切なお知らせは英語なので、翻訳機能が使えると安心です。'],
+['船内で必要なものは買えますか？','ディズニーのショップとアパレル・ジュエリーのお店があります。食品はありませんが、市販薬は売っています。水着やスーツケースもありますが、サイズがないこともあるので持参が安心です。'],
+['キャンセル料はいつからかかりますか？','クルーズはキャンセル料がかかるのがとても早いです。<a href="#support">キャンセル規定</a>をご確認ください。']];
+$('faqs').innerHTML=fq.map(x=>`<details><summary>${x[0]}</summary><div><p>${x[1]}</p></div></details>`).join('');
+}
+</script>
+</body>
+</html>
