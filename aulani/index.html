@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>アウラニ・ディズニー・リゾート ご旅行準備ガイド</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}img{max-width:100%;display:block}
+:root{--bg:#fbfbfd;--bg2:#f5f5f7;--card:#fff;--ink:#1d1d1f;--ink2:#6e6e73;--ink3:#86868b;--line:#d2d2d7;--pink:#e0457b;--blue:#0071e3;--dusk1:#ff7a59;--dusk2:#e0457b;--dusk3:#8a4bd6;--r:28px;--rs:18px;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 Inter,"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+p{margin:.4em 0 .9em}
+b{font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(72px,10vw,128px)}
+.eye{color:var(--pink);font-weight:700;font-size:17px;margin:0 0 6px}
+.big{font-weight:900;font-size:clamp(38px,7vw,80px);line-height:1.08;letter-spacing:-.02em;margin:0 0 .35em}
+.sub{color:var(--ink2);font-size:clamp(18px,2.2vw,24px);line-height:1.6;max-width:36em;margin:0 0 1.6em}
+.sub b{color:var(--ink)}
+h3{font-size:22px;font-weight:700;line-height:1.4;margin:0 0 .5em}
+.gray{background:var(--bg2)}
+.mute{color:var(--ink2);font-size:14px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(0,0,0,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:50px;max-width:1100px}
+.nav .logo{color:#fff;font-weight:700;font-size:15px;white-space:nowrap}
+.nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav .links a{color:rgba(255,255,255,.8);font-size:13px;white-space:nowrap}
+.nav .links a:hover{color:#fff;text-decoration:none}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:#000 url(img/hero.jpg) center 50%/cover no-repeat;overflow:hidden}
+@media(max-width:700px){.hero{background-position:30% 50%}}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.65) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:120px}
+.hero .eye{color:#ffb39e}
+.hero h1{font-weight:900;font-size:clamp(44px,9vw,104px);line-height:1.04;letter-spacing:-.02em;margin:0 0 .3em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero .lead{font-size:clamp(18px,2.4vw,26px);font-weight:700;max-width:28em;margin:0}
+.hero .pill{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px;padding:10px 18px 10px 10px;color:#fff;font-weight:700;font-size:15px}
+.hero .pill span{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:3px 12px;font-size:12px}
+.hero .credit{position:absolute;right:14px;bottom:10px;font-size:11px;opacity:.65}
+
+/* cards */
+.card{background:var(--card);border-radius:var(--r);padding:clamp(24px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--bg2);color:var(--ink2);margin-bottom:12px}
+.tag.hot{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));color:#fff}
+.price{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,48px);letter-spacing:-.02em;line-height:1.1;margin:6px 0}
+.price small{font-size:15px;font-weight:600;color:var(--ink2);margin-left:4px}
+.card ul{padding-left:1.15em;margin:.4em 0 0;color:var(--ink2);font-size:15.5px}
+.card li{margin:.3em 0}
+.card li b{color:var(--ink)}
+.photo{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#ddd;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .cap{position:absolute;left:14px;bottom:10px;color:#fff;font-size:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.photo.wide{aspect-ratio:21/9;margin-bottom:28px}
+
+/* top5 */
+.top5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}
+.top5 .card{padding:24px}
+.top5 .n{font-family:Inter,sans-serif;font-weight:800;font-size:44px;line-height:1;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.top5 b{display:block;font-size:18px;line-height:1.4;margin-bottom:6px}
+.top5 span{color:var(--ink2);font-size:14.5px;line-height:1.6;display:block}
+
+/* timeline */
+.tl{background:var(--card);border-radius:var(--r);padding:8px clamp(20px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.row{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid #ececf0}
+.row:last-child{border-bottom:0}
+.row .d{font-family:Inter,"Noto Sans JP",sans-serif;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+.row .d small{display:block;font-size:13px;font-weight:700;color:var(--ink3);margin-top:4px}
+.row.hot .d{color:var(--pink)}
+.row h3{font-size:19px;margin:0 0 4px}
+.row p{margin:0;color:var(--ink2);font-size:15.5px}
+.row p b{color:var(--ink)}
+.row .jp{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--pink);background:#fdeef3;border-radius:999px;padding:3px 12px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-bottom:20px}
+.steps .card{padding:24px;counter-increment:s}
+.steps .card::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-family:Inter,sans-serif;margin-bottom:14px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps p{margin:0;color:var(--ink2);font-size:14.5px}
+.kbd{display:inline-block;border:1px solid var(--line);background:var(--bg2);border-radius:7px;padding:0 7px;font-size:13px;white-space:nowrap;color:var(--ink)}
+
+/* tables */
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:13px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #ececf0}
+thead th{font-size:13px;color:var(--ink3);font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid #ececf0}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--ink3);font-size:12px}}
+
+/* notes */
+.note{border-radius:var(--rs);padding:18px 20px;font-size:15px;margin:18px 0;display:flex;gap:14px}
+.note::before{content:"!";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#fff;font-weight:800}
+.note.warn{background:#fbf3e0}.note.warn::before{color:#b07d12}
+.note.info{background:#eef4fd}.note.info::before{content:"i";color:var(--blue)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+.tabs button{font:inherit;font-size:15px;font-weight:700;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.tier .card{padding:26px}
+.tier h3{font-size:18px}
+.tier ul{list-style:none;padding:0}
+.tier li{padding:7px 0;border-bottom:1px solid #f0f0f3;color:var(--ink);font-size:15px}
+.tier li:last-child{border-bottom:0}
+.tier li span{display:block;color:var(--ink3);font-size:12.5px;line-height:1.4}
+
+/* restaurants */
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.r{background:#fff;border-radius:var(--rs);padding:22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.r .where{font-size:12px;color:var(--pink);font-weight:700}
+.r b{display:block;font-size:17px;line-height:1.45;margin:2px 0 6px}
+.r p{font-size:14.5px;margin:0;color:var(--ink2)}
+
+/* banner */
+.banner{display:block;border-radius:var(--r);padding:clamp(28px,4vw,44px);color:#fff;background:linear-gradient(110deg,#141a3a 0%,#3a2a6e 55%,#b8467a 100%);box-shadow:0 20px 50px rgba(224,69,123,.22);margin-top:24px}
+.banner .s{font-size:13px;font-weight:700;opacity:.85}
+.banner h3{font-size:clamp(24px,3vw,32px);font-weight:900;margin:4px 0 8px}
+.banner p{margin:0;opacity:.9;font-size:15.5px}
+.banner .price{color:#fff}
+.banner .price small{color:rgba(255,255,255,.75)}
+
+/* checklist */
+.cols{columns:3 250px;column-gap:20px}
+.grp{break-inside:avoid;margin-bottom:20px;background:#fff;border-radius:var(--rs);padding:20px 22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.grp h3{font-size:16px;margin:0 0 6px}
+.chk{list-style:none;padding:0;margin:0}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:15px;min-height:40px}
+.chk input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:2px solid var(--line);border-radius:50%;margin:2px 0 0;flex:none;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--pink);border-color:var(--pink)}
+.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chk input:checked+span{color:var(--ink3);text-decoration:line-through}
+.chk small{display:block;color:var(--ink3);font-size:12.5px}
+
+.receipt{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg2);border-radius:14px;padding:16px 18px;line-height:1.95;max-width:340px}
+.receipt .hl{color:var(--pink);font-weight:700}
+
+details{background:#fff;border-radius:var(--rs);margin-bottom:12px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+summary{cursor:pointer;padding:20px 24px;font-weight:700;list-style:none;font-size:16.5px;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--pink);flex:none}
+details[open] summary::after{content:"－"}
+details>div{padding:0 24px 16px;color:var(--ink2);font-size:15.5px}
+
+.btn{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--blue);font-size:15px}
+.btn::after{content:" ›";margin-left:4px}
+
+footer{background:#000;color:#f5f5f7;padding-block:56px 110px;text-align:center}
+footer .n{font-weight:800;font-size:20px}
+footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
+
+
+.stepbox{background:#fff;border-radius:var(--r);padding:clamp(22px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05);margin-bottom:20px}
+.stepbox .sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.stepbox .no{font-family:Inter,sans-serif;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:4px 12px}
+.stepbox h3{margin:0;font-size:clamp(19px,2.4vw,24px)}
+.stepbox>p{color:var(--ink2);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px;margin-top:14px}
+.shots.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.shots.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.shot{margin:0}
+.shot img{width:100%;border-radius:14px;border:1px solid #ececf0;background:var(--bg2)}
+.shot.phone img{max-width:280px;margin:0 auto}.shot.phone figcaption,.shot.icon figcaption{text-align:center}.shot.wide2 img{max-width:440px;margin:0 auto}.shot.wide2 figcaption{max-width:440px;margin-left:auto;margin-right:auto}
+.shot.icon img{max-width:180px;border:0;margin:0 auto}
+.shot figcaption{font-size:14px;color:var(--ink);line-height:1.55;margin-top:8px;font-weight:500}
+.count{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:10px 0 4px}
+.count div{background:var(--bg2);border-radius:14px;padding:12px 14px}
+.count b{display:block;font-size:14px}
+.count span{font-size:13px;color:var(--pink);font-weight:700}
+.r{padding:0;overflow:hidden}
+.r .ph{aspect-ratio:16/9;background:linear-gradient(120deg,#ffe3d8,#f6d0e0)}
+.r .ph img{width:100%;height:100%;object-fit:cover}
+.r .bd{padding:18px 20px 20px}
+/* bottom tab bar (mobile) */
+.tabbar{display:none}
+@media(max-width:760px){
+  .nav .links{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(245,245,247,.92);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;color:var(--pink);font-size:11px;font-weight:700;text-decoration:none}
+  .tabbar svg{width:22px;height:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.say{font:inherit;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left;display:inline-flex;gap:8px;align-items:flex-start;line-height:1.5}
+.say::before{content:"";flex:none;width:26px;height:26px;margin-top:-1px;border-radius:50%;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7'/%3E%3C/svg%3E") center/15px no-repeat}
+.say:hover{color:var(--pink)}.say.on{color:var(--pink)}.say.on::before{background-color:var(--ink)}
+.say:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.say.sm{font-weight:500;font-size:14.5px}
+.nosay .say::before{display:none}.nosay .say{cursor:text}
+.ph-list{list-style:none;padding:0;margin:0}.ph-list li{padding:12px 0;border-bottom:1px solid #f0f0f3}.ph-list li:last-child{border-bottom:0}.ph-list li span{display:block;color:var(--ink2);font-size:14px;margin:3px 0 0 34px}
+.nav .logo{flex:none}.nav .links a{flex:none}.nav .links{-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent);padding-right:24px}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="目次"><div class="wrap">
+<a class="logo" href="#top">アウラニ ご旅行準備ガイド</a>
+<div class="links"><a href="#first">まずはここ</a><a href="#flow">スケジュール</a><a href="#app">アプリ</a><a href="#stay">到着日・お部屋</a><a href="#pool">プール・遊び</a><a href="#dining">レストラン</a><a href="#access">空港からの行き方</a><a href="#entry">ESTA・入国</a><a href="#english">英会話</a><a href="#pack">持ち物</a><a href="#local">現地のコツ</a><a href="#faq">よくある質問</a><a href="#support">サポート</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="wrap">
+<p class="eye">Park Tour Services｜ご予約のお客様へ</p>
+<h1>アウラニ・<br>ディズニー・<br>リゾートへ。</h1>
+<p class="lead">ハワイ・オアフ島コオリナへの旅。ご予約から帰国まで、いつ・何をすればいいかを、このページにまとめました。</p>
+<a class="pill" href="#flow"><span>まずはここ</span>何日前に何をするかを見る ›</a>
+</div>
+<div class="credit">©Disney</div>
+</header>
+
+<section id="first"><div class="wrap">
+<p class="eye">まずはここ</p>
+<h2 class="big">覚えておくのは、<br>この5つ。</h2>
+<p class="sub">アウラニは、のんびり過ごすのがいちばん似合うリゾートです。ただし、<b>人気のレストランや体験は「何日前から」予約できるかが決まっています</b>。ここだけ、先に押さえておきましょう。</p>
+<div class="top5">
+<div class="card"><div class="n">1</div><b>アプリに予約をつなぐ</b><span>「Aulani Resort」アプリに予約番号をリンク。レストランや体験の予約の土台です。</span></div>
+<div class="card"><div class="n">45</div><b>レストランは45日前</b><span>ミッキーたちに会えるキャラクター朝食は、特に人気です。</span></div>
+<div class="card"><div class="n">30</div><b>ESTAは1か月前までに</b><span>ハワイもアメリカです。ないと飛行機に乗れません。</span></div>
+<div class="card"><div class="n">0</div><b>現金は使えません</b><span>2027年1月1日から、リゾート内のお支払いはすべてキャッシュレスです。</span></div>
+<div class="card"><div class="n">＋</div><b>海外旅行保険に加入</b><span>アメリカの医療費はとても高額です。</span></div>
+</div>
+</div></section>
+
+<section class="gray" id="flow"><div class="wrap">
+<p class="eye">スケジュール</p>
+<h2 class="big">何日前に、<br>何をする。</h2>
+<p class="sub">予約開始日をすでに過ぎている場合は、<b>気づいた時点ですぐ</b>空きを確認してみてください。</p>
+<div class="tl">
+<div class="row hot"><div class="d">予約後すぐ</div><div><h3>アプリに予約をリンクする</h3><p>「Aulani Resort」アプリを入れて、予約番号をリンクします。アカウントのお名前は<b>ローマ字</b>で登録してください。航空券がまだの方は、パスポートと同じつづりで手配を。</p><a class="jp" href="#app">アプリの手順を見る</a></div></div>
+<div class="row"><div class="d">180日前<small>から予約</small></div><div><h3>ルアウ（ハワイアンショー）・スパ・お子様の変身体験</h3><p>「KA WA‘A（カ・ヴァア）」のルアウ、ラニヴァイ・スパ、3〜12歳の変身サロン「ペインテッド・スカイ」は、公式サイトから180日前に予約できます。</p></div></div>
+<div class="row"><div class="d">90日前<small>から予約</small></div><div><h3>カバナ・カサベラ（日よけ付きの専用席）</h3><p>プールやビーチで1日ゆっくりしたい方に。電話予約のみです（英語：+1-808-674-6200）。</p></div></div>
+<div class="row hot"><div class="d">45日前<small>から予約</small></div><div><h3>レストラン・キッズクラブ・体験</h3><p><b>マカヒキ（キャラクター朝食・夕食）</b>、アマアマ（夕食）、アンティーズ・ビーチハウス（4〜12歳）、手作り体験、スキューバ体験、フォトセッションなど。アプリまたは公式サイトから予約します。</p><span class="jp">キッズクラブの受付開始は、ハワイ時間の深夜0:00＝日本時間の同じ日の19:00</span></div></div>
+<div class="row"><div class="d">35〜30日前</div><div><h3>残金のお支払い</h3><p>ご登録のクレジットカードから自動で引き落とされます。お手続きは不要です。日にちは、ご予約時のメールをご確認ください。</p><a class="jp" href="#support">キャンセル規定を見る</a></div></div>
+<div class="row hot"><div class="d">1か月前<small>まで</small></div><div><h3>ESTAを申請する</h3><p>結果に時間がかかることもあるので、余裕をもって。遅くとも<b>入国の1週間前まで</b>には必ず済ませてください。海外旅行保険と、空港からの送迎の手配もこのころに。</p><a class="jp" href="#entry">ESTAのことを見る</a></div></div>
+<div class="row"><div class="d">10日前<small>から予約</small></div><div><h3>フィットネス・ヨガのクラス</h3><p>朝のビーチヨガなど。気持ちのよい時間なので、早起きできた方はぜひ。</p></div></div>
+<div class="row"><div class="d">出発前</div><div><h3>最終チェック</h3><p>ESTAの承認状況をもう一度確認。キッズクラブを使う方は、<b>到着の2日前まで</b>にお子様の事前登録を。オンライン・チェックイン（Online Check-In）を済ませておくと、当日がスムーズです。</p><a class="jp" href="#pack">持ち物を見る</a></div></div>
+<div class="row"><div class="d">到着日</div><div><h3>早く着いても、先に遊べます</h3><p>お部屋の用意は15:00（スタジオ・ヴィラは16:00）から。それより早く着いたら、チェックインだけ済ませて荷物を預け、プールや散策へどうぞ。</p><a class="jp" href="#stay">到着日の流れを見る</a></div></div>
+<div class="row"><div class="d">滞在中</div><div><h3>毎朝、アプリで今日の予定をチェック</h3><p>キャラクターグリーティング、プールパーティー、映画会、ハワイ文化の体験は日替わりです。スノーケリングの「レインボー・リーフ」は当日受付なので、<b>朝8:00に受付</b>へ。</p></div></div>
+</div>
+</div></section>
+
+<section id="app"><div class="wrap">
+<p class="eye">アプリ</p>
+<h2 class="big">まずは、<br>予約をリンク。</h2>
+<p class="sub">アウラニは専用アプリ<b>「Aulani Resort（アウラニ・リゾート）」</b>を使います。フロリダやカリフォルニアのパークのアプリとは別のものなので、ご注意ください。</p>
+<div class="stepbox"><div class="sh"><span class="no">STEP 1</span><h3>アプリをダウンロードして、ログイン</h3></div>
+<p>App Store または Google Play で「<b>Aulani Resort</b>」と検索します。ディズニーのアカウントでログインします（日本のディズニーアカウントをお持ちの方は、そのままログインできます）。はじめての方は新しくアカウントを作ってください。</p>
+<div class="note warn"><div><b>お名前は必ずローマ字で。</b>日本語で登録していると、レストランなどを予約するときにエラーになることがあります。日本語で登録済みの方は、ローマ字に変更してください。</div></div>
+<p style="margin:0"><a class="btn" href="https://apps.apple.com/jp/app/aulani-resort/id1505673574">iPhoneの方はこちら</a>　<a class="btn" href="https://play.google.com/store/apps/details?id=com.disney.myaulanimobile_goo">Androidの方はこちら</a></p></div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 2</span><h3>予約番号をリンクする</h3></div>
+<p>ログインしたら「<b>予約を呼び出す（Retrieve Reservation）</b>」を選び、次の3つを入力します。</p>
+<div class="tw"><table class="stack"><thead><tr><th>入力するところ</th><th>入れるもの</th></tr></thead><tbody>
+<tr><td data-l="入力欄"><b>予約番号</b><br><span class="mute">Resort Reservation Confirmation Number</span></td><td data-l="入れるもの">弊社からの予約完了メールにある確認番号</td></tr>
+<tr><td data-l="入力欄"><b>姓</b><br><span class="mute">Last Name</span></td><td data-l="入れるもの">代表者の姓（ローマ字。パスポートと同じつづり）</td></tr>
+<tr><td data-l="入力欄"><b>チェックイン日</b><br><span class="mute">Check In Date</span></td><td data-l="入れるもの">ホテルに到着する日</td></tr>
+</tbody></table></div>
+<p class="mute" style="margin-top:12px">画面の表示は、アプリの更新で変わることがあります。うまくいかないときは、お気軽にご連絡ください。</p></div>
+<div class="stepbox"><div class="sh"><span class="no">STEP 3</span><h3>アプリでできること</h3></div>
+<div class="shots two"><figure class="shot"><img src="img/app/daily.jpg" alt="アプリの「今日のアクティビティ」画面" loading="lazy"><figcaption>「今日のアクティビティ（Daily Activities）」。キャラクターに会える時間も、ここで確認します</figcaption></figure><figure class="shot"><img src="img/app/map.jpg" alt="アプリのリゾートマップ" loading="lazy"><figcaption>リゾートの地図。レストランやプールの場所がわかります</figcaption></figure></div>
+<ul class="mute" style="font-size:15.5px;padding-left:1.2em;margin-top:16px"><li>レストラン・アクティビティの予約</li><li>オンライン・チェックイン（Online Check-In）</li><li>お部屋の準備ができたら、スマホをお部屋の鍵として使う</li><li>ウル・カフェのモバイルオーダー（事前注文）</li><li>お部屋付けにした利用額の確認、キャッシュレスのチップ</li></ul>
+<p class="mute" style="margin-bottom:0">画面の写真 ©Disney</p></div>
+<div class="note warn"><div>リンクが終わったら、<b>日程・お部屋・人数がアプリに正しく表示されているか</b>、必ず確認してください。</div></div>
+</div></section>
+
+<section class="gray" id="stay"><div class="wrap">
+<div class="photo wide"><img src="img/room.jpg" alt="アウラニのホテルルーム" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">到着日・お部屋</p>
+<h2 class="big">早く着いても、<br>大丈夫。</h2>
+<p class="sub">日本からの便は、朝〜昼に着くことが多いです。<b>お部屋の準備ができる前でも、チェックインの手続きと荷物の預かり</b>はしてもらえます。</p>
+<div class="grid">
+<div class="card"><span class="tag">チェックイン</span><div class="price">15:00</div><p class="mute">ホテルルーム・スイート</p><div class="price">16:00</div><p class="mute" style="margin:0">デラックス・スタジオ、ヴィラ</p></div>
+<div class="card"><span class="tag">チェックアウト</span><div class="price">11:00</div><p class="mute" style="font-size:15.5px;margin:0">フロントに寄らずに済む「エクスプレス・チェックアウト（Express Checkout）」もあります。明細は当日の朝、メールで届きます。チェックアウト後も荷物を預けて遊べます。</p></div>
+<div class="card"><span class="tag hot">必要なもの</span><h3>フロントで見せるもの</h3><ul><li><b>パスポート</b></li><li><b>クレジットカード</b>（滞在中のお部屋付け・税金のため）</li><li>予約の確認番号</li></ul></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>早く着いたときは、この英語で</h3>
+<p style="margin:0"><button class="say" data-t="Can I check in now? I know the room isn't ready yet, but I'd like to check in and leave my luggage.">Can I check in now? I know the room isn’t ready yet, but I’d like to check in and leave my luggage.</button></p>
+<p class="mute" style="margin:6px 0 0 34px">今チェックインできますか？お部屋がまだなのはわかっていますが、手続きをして荷物を預けたいです。</p></div>
+<div class="note info"><div><b>スーパーで買った食料品は、お部屋に入るまで預かってもらえません。</b>冷蔵品などのお買い物は、お部屋に入ってからにしましょう。</div></div>
+<h3 style="margin-top:48px">お部屋のタイプ</h3>
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>お部屋</th><th>広さ・定員</th><th>特徴</th></tr></thead><tbody>
+<tr><td data-l="お部屋"><b>ホテルルーム</b></td><td data-l="広さ・定員">約35㎡・4名まで</td><td data-l="特徴">クイーンベッド2台、またはキングベッド＋クイーンのソファベッド。小さな冷蔵庫（保冷庫）あり、キッチンはなし</td></tr>
+<tr><td data-l="お部屋"><b>デラックス・スタジオ</b></td><td data-l="広さ・定員">約33㎡・4名まで</td><td data-l="特徴">クイーンベッド＋クイーンのソファベッド。電子レンジ付きの簡易キッチンあり</td></tr>
+<tr><td data-l="お部屋"><b>1ベッドルーム・ヴィラ</b></td><td data-l="広さ・定員">約70㎡・5名まで</td><td data-l="特徴">フルキッチン、洗濯機・乾燥機つき</td></tr>
+<tr><td data-l="お部屋"><b>2ベッドルーム・ヴィラ</b></td><td data-l="広さ・定員">約100㎡・9名まで</td><td data-l="特徴">フルキッチン、洗濯機・乾燥機つき。大人数のご家族に</td></tr>
+<tr><td data-l="お部屋"><b>3ベッドルーム・ヴィラ</b></td><td data-l="広さ・定員">約195㎡・12名まで</td><td data-l="特徴">三世代旅行にも。フルキッチン、洗濯機・乾燥機つき</td></tr>
+<tr><td data-l="お部屋"><b>スイート</b></td><td data-l="広さ・定員">約70㎡〜・5〜6名まで</td><td data-l="特徴">寝室が分かれたパーラー・スイート、オーシャンビューの特別スイートなど</td></tr>
+</tbody></table></div></div>
+<h3 style="margin-top:48px">眺めのちがい</h3>
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>眺め</th><th>見えるもの</th></tr></thead><tbody>
+<tr><td data-l="眺め"><b>オーシャン・ビュー</b><br><span class="mute">Ocean View</span></td><td data-l="見えるもの">お部屋かバルコニーから海が見えます</td></tr>
+<tr><td data-l="眺め"><b>パーシャル・オーシャン・ビュー</b><br><span class="mute">Partial Ocean View</span></td><td data-l="見えるもの">海が一部見えます（ホテルルームのみ）</td></tr>
+<tr><td data-l="眺め"><b>プールサイド・ガーデン・ビュー</b><br><span class="mute">Poolside Gardens View</span></td><td data-l="見えるもの">プール、中庭、水辺、お庭など</td></tr>
+<tr><td data-l="眺め"><b>アイランド・ガーデン・ビュー</b><br><span class="mute">Island Gardens View</span></td><td data-l="見えるもの">山、スパ、お庭など</td></tr>
+<tr><td data-l="眺め"><b>スタンダード・ビュー</b><br><span class="mute">Standard View</span></td><td data-l="見えるもの">会議棟、駐車場など</td></tr>
+</tbody></table></div></div>
+<h3 style="margin-top:48px">お部屋にあるもの・ないもの</h3>
+<div class="rgrid">
+<div class="r"><div class="ph"><img src="img/r/lamp.jpg" alt="ウクレレを持つ木彫りのミッキーのランプ" loading="lazy"></div><div class="bd"><b>あるもの</b><p>電気ケトル、コーヒーメーカー、深めのバスタブ、シャンプー・コンディショナー・ボディソープ・ローション、セーフティボックス、アイロン、無料Wi-Fi、折りたたみのベビーベッド。木彫りのミッキーのランプは、アウラニの名物です。</p></div></div>
+<div class="r"><div class="ph"><img src="img/r/villa.jpg" alt="ヴィラのリビング" loading="lazy"></div><div class="bd"><b>持っていくと安心なもの</b><p>歯ブラシ、スリッパ、パジャマは公式の備品一覧にありません。日本からお持ちください。お洗濯は、1階のコインランドリー（有料）か、ヴィラのお部屋の洗濯機で。</p></div></div>
+</div>
+</div></section>
+
+<section id="pool"><div class="wrap">
+<div class="photo wide"><img src="img/pool.jpg" alt="アウラニのワイコロヘ・プール" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">プール・遊び</p>
+<h2 class="big">朝から夜まで、<br>遊びつくす。</h2>
+<p class="sub">プール、ビーチ、キッズクラブ、映画会。<b>ほとんどが宿泊の方は無料</b>です。タブを切り替えてご覧ください。</p>
+<div class="tabs" role="tablist" id="ptabs"></div>
+<div class="rgrid" id="ppanel"></div>
+<div class="note info"><div><b>プールの使い方：</b>タオル受付（Towel Station）でルームキーを見せると、<b>リストバンド</b>がもらえます（毎日新しいものに交換）。タオルもここで借りられるので、お部屋のタオルは持ち出さないでください。ライフジャケットも無料で借りられます（返し忘れは1着$45）。</div></div>
+<div class="note warn"><div><b>席取りはできません。</b>荷物だけを置いて1時間以上離れると、片づけられてしまいます。11歳以下のお子様は、必ず大人と一緒に。シュノーケル、足ヒレ、底のない浮き輪、飲食物はプールに持ち込めません。</div></div>
+<h3 style="margin-top:48px">キャラクターに会う</h3>
+<div class="photo" style="margin-bottom:20px"><img src="img/characters.jpg" alt="アロハ衣装のディズニーの仲間たち" loading="lazy"><span class="cap">©Disney</span></div>
+<div class="grid2">
+<div class="card"><h3>ハワイならではの衣装で</h3><p style="font-size:15.5px;margin:0">ミッキー、ミニー、ドナルド、デイジー、グーフィー、プルート、チップとデール、ダッフィー、シェリーメイ、スティッチ、モアナなど。登場する時間と場所は日替わりで、アプリの「今日のアクティビティ（Daily Activities）」に出ます。</p></div>
+<div class="card"><h3>確実に会いたいなら</h3><p style="font-size:15.5px;margin:0">レストラン「マカヒキ」の<b>キャラクター朝食</b>がいちばん。ミッキーと仲間たちが朝食中に来てくれます。45日前から予約できるので、早めにどうぞ。</p></div>
+</div>
+</div></section>
+
+<section class="gray" id="dining"><div class="wrap">
+<div class="photo wide"><img src="img/breakfast.jpg" alt="マカヒキのキャラクター朝食" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">レストラン</p>
+<h2 class="big">レストランは、<br>45日前に。</h2>
+<p class="sub">席で食事をする「マカヒキ」と「アマアマ」は、<b>45日前</b>から予約できます。アプリに予約をリンクしてからお申し込みください。</p>
+<div class="grid2">
+<div class="card"><span class="tag hot">弊社で代行できます</span><h3>レストラン予約代行</h3><div class="price">$20<small>／1件（予約が取れた場合のみ）</small></div><p class="mute">人気の日時は、お取りできないこともあります。キャンセル・変更は早めにご連絡ください。</p></div>
+<div class="card"><span class="tag">ご注意</span><h3>服装とお祝い</h3><ul><li>シャツと靴（サンダル可）が必要です。<b>水着の上には必ず羽織るもの</b>を</li><li>14歳以上の方の仮装はできません</li><li>ケーキの注文・持ち込みは、現在できません</li><li>お酒は21歳から。パスポートをお持ちください</li></ul></div>
+</div>
+<div class="tabs" role="tablist" id="rtabs" style="margin-top:40px"></div>
+<div class="rgrid" id="rpanel"></div>
+<p class="mute" style="margin-top:14px">料金は大人1名・税別です（公式メニュー2026年8月版ほか）。別に4.71%の税金とチップがかかります。営業時間・定休日・料金は変わることがあるので、アプリでご確認ください。年末年始や感謝祭の時期は、定休日が変わります。</p>
+</div></section>
+
+<section id="access"><div class="wrap">
+<div class="photo wide"><img src="img/dusk.jpg" alt="夕暮れのアウラニ" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">空港からの行き方</p>
+<h2 class="big">ホノルル空港から、<br>車で約30分。</h2>
+<p class="sub">アウラニはオアフ島の西側、コオリナにあります。ワイキキとは反対の方向です。<b>朝夕は渋滞する</b>ので、余裕をもって移動しましょう。</p>
+<div class="grid2">
+<div class="card"><span class="tag hot">おすすめ</span><h3>チャーリーズ・タクシー（定額）</h3><div class="price">$78<small>／片道1台</small></div><ul><li>1台<b>5名まで</b>（1人スーツケース1個＋手荷物1個）</li><li>別途、チップ18%と予約手数料9%がかかります（<b>合計の目安は約$99</b>）</li><li><b>事前予約が必要</b>です。日本語のページから申し込めます</li><li>到着して荷物を受け取ったら <b>+1-808-531-1331</b> に電話して、車を呼びます</li><li>待たずに乗れる「プライオリティ予約」（ミニバン・4名まで）は$175</li></ul><p style="margin:14px 0 0"><a class="btn" href="https://jp.charleystaxi.com/top/airport_koolina?lng=ja-JP">チャーリーズ・タクシーのご予約</a></p></div>
+<div class="card"><h3>そのほかの方法</h3><ul><li><b>配車アプリ（Uber・Lyft）</b>：空港で呼べます。料金は時間帯で変わります</li><li><b>乗り合いシャトル（Hele Hele Shuttle）</b>：空港とアウラニを結びます。事前予約制</li><li><b>レンタカー</b>：空港で借りられます。アウラニの館内にもカウンターがあります</li><li><b>駐車場</b>：宿泊の方は1泊<b>$40</b>（セルフ・係に預けるバレーとも同じ料金、2台まで）</li><li><b>路線バス（TheBus）</b>：最寄りのバス停まで約1.6km。荷物がある日は不向きです</li></ul></div>
+</div>
+<div class="note info"><div><b>小さなお子様連れの方へ：</b>チャイルドシートが必要な方は、予約するときに用意してもらえるかを必ず確認してください。</div></div>
+<div class="card"><h3>運転手さんに見せる住所</h3><p style="font-size:17px;margin:0"><b>Aulani, A Disney Resort &amp; Spa</b><br>92-1185 Aliʻinui Drive, Kapolei, HI 96707</p></div>
+</div></section>
+
+<section class="gray" id="entry"><div class="wrap">
+<p class="eye">ESTA・入国</p>
+<h2 class="big">ESTAは、<br>1か月前までに。</h2>
+<p class="sub">ハワイへの観光（90日以内）にも<b>ESTA（電子渡航認証）が必須</b>です。承認がないと飛行機に乗れません。</p>
+<div class="grid2">
+<div class="card"><h3>ESTA（電子渡航認証）</h3><ul>
+<li>申請は<b>必ず公式サイト</b>から：<a href="https://esta.cbp.dhs.gov/">esta.cbp.dhs.gov</a>（非公式の代行サイトは高額な手数料を取られることがあります）</li>
+<li>申請料は<b>約$40</b>（クレジットカード払い）</li>
+<li>通常は即時〜72時間で結果が出ます。<b>申請したあとと出発前に、承認されているかを確認</b></li>
+<li>有効期間は2年。<b>パスポートを新しくしたら取り直し</b></li>
+<li>カナダで乗り継ぐ方は、カナダの電子渡航認証（eTA）も必要です</li>
+</ul></div>
+<div class="card"><h3>パスポートと航空券</h3><ul>
+<li>パスポートの<b>有効期限</b>を確認</li>
+<li>航空券の名前が<b>パスポートと1文字でも違うと搭乗できない</b>ことがあります</li>
+<li>ハネムーンなどで姓が変わる方は、どちらの姓で行くか決めてから航空券を予約</li>
+<li>日付変更線をこえるので、<b>日本を夜に出ると、同じ日の朝〜昼にハワイ着</b>。帰りは翌日に日本着です。ホテルの日付をまちがえないようにしましょう</li>
+</ul></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>入国審査でよく聞かれること</h3>
+<div class="tw"><table class="stack"><thead><tr><th>聞かれること（タップで音声）</th><th>答え方の例（タップで音声）</th></tr></thead><tbody id="imm"></tbody></table></div>
+<p class="mute" style="margin:12px 0 0"><b>英語の文をタップすると、音声で読み上げます</b>（もう一度タップで停止）。音が出ないときは、スマホのマナーモードを解除してください。簡潔に、正直に答えれば大丈夫です。帰りの航空券（eチケット控え）とホテル名は、すぐ見せられるようにしておきましょう。</p>
+</div>
+<div class="note warn"><div><b>食べ物の持ち込み：</b>お肉が入ったもの（カップ麺やカレーのルウ、ビーフジャーキーなど）や、果物・野菜は持ち込めないものが多いです。持っているものは、税関で必ず申告してください。</div></div>
+</div></section>
+
+<section id="english"><div class="wrap">
+<p class="eye">英会話</p>
+<h2 class="big">旅行で使う、<br>かんたん英語。</h2>
+<p class="sub">場面ごとに、よく使う英語をまとめました。<b>英語の文をタップすると、音声で読み上げます</b>（もう一度タップで停止）。</p>
+<label class="saynote" style="display:inline-flex;gap:8px;align-items:center;font-size:15px;margin-bottom:6px;cursor:pointer"><input type="checkbox" id="slow"> ゆっくり読み上げる</label>
+<div class="tabs" role="tablist" id="phtabs"></div>
+<div class="card" id="phpanel"></div>
+<h3 style="margin-top:40px">アウラニでよく見るハワイ語</h3>
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>ことば</th><th>意味</th></tr></thead><tbody id="hw"></tbody></table></div></div>
+<p class="mute" style="margin-top:14px">音声はお使いのスマホ・パソコンの読み上げ機能を使っています。音が出ないときは、マナーモードや音量を確認してください。</p>
+</div></section>
+
+<section class="gray" id="pack"><div class="wrap">
+<div class="photo wide"><img src="img/beach.jpg" alt="コオリナのビーチで遊ぶ親子" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">持ち物</p>
+<h2 class="big">持ち物は、<br>これで抜けなし。</h2>
+<p class="sub">タップでチェックできます。チェックは<b>この端末にだけ</b>保存されます。</p>
+<div class="cols" id="cl"></div>
+<div class="note info"><div><b>ハワイの気候：</b>一年を通して日中は27〜30℃前後。5〜10月ごろは晴れの日が多く、11〜4月ごろは雨が増えます（短いにわか雨が中心です）。朝晩や屋内の冷房は意外と冷えるので、羽織るものを1枚。</div></div>
+<div class="note warn"><div><b>日焼け止めの成分に注意：</b>サンゴを守るため、ハワイ州では「オキシベンゾン」「オクチノキサート」を含む日焼け止めの販売が禁止されています。日本から持っていく方も、これらを含まないものを選びましょう。</div></div>
+</div></section>
+
+<section id="local"><div class="wrap">
+<div class="photo wide"><img src="img/sunset.jpg" alt="コオリナの夕日" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">現地のコツ</p>
+<h2 class="big">知っておくと、<br>ぐっとラクに。</h2>
+<div class="grid" id="localgrid"></div>
+<h3 style="margin-top:48px">チップの目安</h3>
+<div class="grid2">
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>場面</th><th>目安</th></tr></thead><tbody id="tip"></tbody></table></div></div>
+<div class="card"><h3>レストランでの書き方（カード払い）</h3>
+<div class="receipt">Subtotal　　 $80.00<br>Tax　　　　　$3.77<br><span class="hl">Tip　　　　　$16.00 ←記入</span><br><span class="hl">Total　　　　$99.77 ←合計</span></div>
+<ul style="margin-top:14px"><li>伝票にカードを挟んで渡す</li><li>戻ってきたレシートの「チップ（Tip）」に金額（食事代の18〜20%）</li><li>「合計（Total）」を書き、サインしてテーブルに置いて退店</li><li>お部屋付け（Room Charge）も、同じようにチップを書きます</li></ul>
+<p class="mute" style="margin:10px 0 0"><b>7名以上</b>のときや<b>スパ</b>では、はじめから19〜20%が加算されています。二重に払わないよう、伝票を確認しましょう。</p></div>
+</div>
+<h3 style="margin-top:48px">スマートフォン（eSIM）</h3>
+<div class="grid2">
+<div class="card"><h3>Jethro Mobile</h3><p class="mute" style="font-size:15.5px">日本語で対応してもらえるのでおすすめです。「トラベルプラン」がよいかと思います。電話も使えるプランなら、タクシーを呼ぶときも安心です。</p><a class="btn" href="https://www.jethromobile-jp.com/?ref=oryo">Jethro Mobileのお申し込み</a></div>
+<div class="card"><h3>JetSIM</h3><p class="mute" style="font-size:15.5px">短期の渡航で、データ通信だけ使いたい方に最適です。</p><a class="btn" href="https://www.myjetsim.co.jp/?ref=oryo">JetSIMのお申し込み</a></div>
+</div>
+</div></section>
+
+<section class="gray" id="faq"><div class="wrap">
+<div class="photo wide"><img src="img/mickey.jpg" alt="アロハ衣装のミッキーとミニー" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">よくある質問</p>
+<h2 class="big">気になることは、<br>ここで解決。</h2>
+<div id="faqs"></div>
+<p><a class="btn" href="https://park-tour.com/qanda/">そのほかのよくあるご質問</a></p>
+</div></section>
+
+<section id="support"><div class="wrap">
+<p class="eye">サポート・規定</p>
+<h2 class="big">わからないことは、<br>いつでも。</h2>
+<p class="sub">アプリの操作、レストランの予約、航空券のことなど、どうぞお気軽にご連絡ください。</p>
+<div class="grid2">
+<div class="card"><h3>残金のお支払い</h3><p class="mute" style="font-size:15.5px">残金は<b>ご到着の35〜30日前ごろ</b>（ロサンゼルス時間）に、ご登録のクレジットカードから自動で引き落とされます。お客様のお手続きは不要です。ご到着まで35日以内のご予約は、お申し込み時に全額のお支払いとなります。</p><p class="mute" style="margin:0">くわしい日にちと金額は、ご予約時のメールをご確認ください。</p></div>
+<div class="card"><h3>キャンセル・変更</h3><ul>
+<li><b>35日前まで</b>：お申込金を返金（変更は無料）</li>
+<li><b>34〜11日前</b>：お申込金を差し引いて返金</li>
+<li><b>10日前以降</b>：全額返金不可</li>
+<li>お客様のご都合によるキャンセルは、35日前まででも手続き手数料 $30</li>
+</ul><p class="mute" style="margin:10px 0 0">日数はご旅行日を基準にしたロサンゼルス時間です。ご予約時の案内メールの規定が優先されます。</p></div>
+</div>
+<div class="banner"><div class="s">出発前に、直接ご相談</div><h3>オンラインカウンセリング</h3><div class="price">$70<small>／50分</small></div><p>Google Meet などで、アウラニやハワイ旅行の疑問を直接解決します。過ごし方、レストラン選び、持ち物のアドバイスなど、何でもご相談ください。</p></div>
+<h3 style="margin-top:48px">アウラニの様子は、インスタグラムでも</h3>
+<div class="grid2">
+<div class="card"><h3>2026年5月の滞在</h3><a class="btn" href="https://www.instagram.com/stories/highlights/18077378543212081/">ハイライトを見る</a></div>
+<div class="card"><h3>2025年4月の滞在</h3><a class="btn" href="https://www.instagram.com/stories/highlights/17891537547229714/">ハイライトを見る</a></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="n">Park Tour Services Inc.</div>
+<p>米国ディズニー公認旅行会社｜日本語サポート</p>
+<p>内容は2026年12月時点の情報です。営業時間・料金・イベントは変更になることがあります。写真 ©Disney</p>
+</div></footer>
+
+<nav class="tabbar" aria-label="クイックメニュー">
+<a href="#flow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>スケジュール</a>
+<a href="#pool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8c2 0 2 2 5 2s3-2 5-2 2 2 5 2 3-2 5-2M2 15c2 0 2 2 5 2s3-2 5-2 2 2 5 2 3-2 5-2"/></svg>プール・遊び</a>
+<a href="#dining"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 2c-2 2-3 5-3 8h3v12"/></svg>レストラン</a>
+<a href="#pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>持ち物</a>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---- tabs helper ---- */
+function tabs(barId,panelId,data,render){
+  const bar=$(barId);
+  bar.innerHTML=data.map((p,i)=>`<button role="tab" id="${barId}-${i}" aria-selected="${i===0}">${p.n}</button>`).join('');
+  const show=i=>{[...bar.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));$(panelId).innerHTML=render(data[i])};
+  bar.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...bar.children].indexOf(b))});
+  bar.addEventListener('keydown',e=>{const k=[...bar.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=(k+(e.key==='ArrowRight'?1:-1)+data.length)%data.length;show(n);bar.children[n].focus()}});
+  show(0);
+}
+
+/* ---- cards with photo ---- */
+const rc=x=>`<div class="r"><div class="ph"><img src="img/r/${x[3]}.jpg" alt="${esc(x[0])}（©Disney）" loading="lazy"></div><div class="bd"><div class="where">${x[1]}</div><b>${x[0]}</b><p>${x[2]}</p></div></div>`;
+const pl=[
+{n:'プール・ビーチ',r:[
+['ワイコロヘ・プール','プール 8:00〜20:00／スライダー 〜18:00','いちばん大きなメインプール。砂浜のようにだんだん深くなるので、小さなお子様も安心です。筒状のスライダー「ボルカニック・バーティカル」もここ。','party'],
+['ワイコロヘ・ストリーム','8:00〜18:00','浮き輪でぷかぷか流れるプール。1〜2人乗りの浮き輪で滑る「チューブストーン・カール」もあります。','stream'],
+['カ・マカ・グロット','8:00〜20:00','海とつながって見えるプール。夕日の時間と、洞窟がきらきら光る夜がおすすめです。ジャグジーもあります。','grotto'],
+['ワイラナ・プール','8:00〜20:00・18歳以上','大人だけの静かなプール。すぐ横のプールバーで、お酒や軽食も楽しめます。','wailanabar'],
+['メネフネ・ブリッジ','小さなお子様に','すべり台2つと水のしかけがいっぱいの遊び場。5歳以下向けの噴水広場「ケイキ・コーブ」（8:00〜17:00）もあります。','menehune'],
+['レインボー・リーフ','有料・当日受付（8:00〜15:00、泳げるのは10:00から）','熱帯魚と泳げる、アウラニ専用のシュノーケル用ラグーン。1日券は大人$30・9歳以下$25、滞在中ずっと使える券は大人$50・9歳以下$40（器材つき）。足のつかない深さなので、自分で泳げる方向けです。見るだけなら無料。','reef']]},
+{n:'お子様と',r:[
+['アンティーズ・ビーチハウス','4〜12歳・8:00〜14:00','スタッフが見てくれるキッズクラブ。約1.5時間ずつの無料プログラムと、約3時間の有料プログラムがあります。<b>到着の2日前までに事前登録</b>、予約は45日前から。お子様用バンド（$35＋税）は、チェックアウト前に返すと返金されます。','abh'],
+['モアナに会おう','アプリで時間を確認','モアナのグリーティングのほか、変身サロン「ペインテッド・スカイ」（3〜12歳・有料）でモアナ風のおしゃれも楽しめます。','moana'],
+['プールパーティー','無料・日替わり','グーフィーやミッキーたちと、プールサイドでダンス。水着で参加できます。','party'],
+['メネフネ・アドベンチャー・トレイル','無料・10:00〜19:00','タブレットを借りて、リゾートにかくれた小人「メネフネ」の謎を解く宝さがし。受付は1階のパウ・ハナ・ルームです。説明は英語です。','trail']]},
+{n:'ハワイ文化・夜',r:[
+['ルアウ「KA WA‘A（カ・ヴァア）」','有料・開催日限定・180日前から予約','ハワイの料理とフラ、ファイヤーダンスの約3時間。一般席は大人$200・3〜9歳$129、優先席は大人$229・3〜9歳$149（税別・チップ込み、3歳未満無料）。受付は17:00ごろ、6〜8月は17:30ごろから。大雨のときは中止になることがあります。','luau'],
+['焚き火の語り部（モオレロ）','無料・開催日限定','「アンクル」が焚き火を囲んで、ハワイの物語を聞かせてくれます。席が少ないので早めに。お話は英語です。','fire'],
+['星空の映画会','無料・日替わり','芝生に座って、ディズニー映画を。羽織るものがあると安心です。','movie'],
+['ウクレレ・フラのレッスン','無料・日替わり','すぐ埋まる人気の体験です。夕方には、ハワイアンの生演奏も聴けます。','uke']]},
+{n:'大人の時間',r:[
+['ラニヴァイ・スパ','有料・180日前から予約','スパを予約した方は、屋外の水辺の庭「クラ・ヴァイ」を1時間使えます。料金にはチップ20%が加算されます。','spa'],
+['ジャグジーで夕日','無料','リゾート内に4か所。そのうち2か所から、海に沈む夕日が見えます。','grotto'],
+['カバナ・カサベラ','有料・90日前から電話予約','日よけ付きの専用席。2名用のカサベラは1日$110〜、7名まで使えるカバナは1日$600〜（税別・変更の場合あり）。','cabana'],
+['フィットネスセンター','無料・24時間','18歳以上の方（14〜17歳は大人と一緒に）。クラスの多くは有料で、10日前から予約できます。','yoga']]}];
+tabs('ptabs','ppanel',pl,c=>c.r.map(rc).join(''));
+
+const rs=[
+{n:'予約するレストラン',r:[
+['マカヒキ（朝食）','毎日 7:00〜11:00・大人 $58','ミッキーと仲間たちに会える、3品コースの朝食。オムレツ、ロコモコ、ミッキーのワッフルなどから選べます。9歳以下はお子様メニュー。プロのカメラマンの写真は別料金です。','charabf'],
+['マカヒキ（夕食）','金〜火曜 17:00〜20:30（水・木曜休み）・大人 $87','前菜・メイン・デザートの3品コース。プライムリブや味噌バターフィッシュなど、日本人になじみやすい味も。キャラクターに会えるのは、朝食の時間です。','makahiki'],
+['アマアマ','水〜日曜 17:00〜20:30（月・火曜休み）・大人 $140','海を眺めながらの4品コース。記念日のディナーに。夕日の時間をねらって予約するのがおすすめです。','ama']]},
+{n:'気軽に食べる',r:[
+['ウル・カフェ','朝食 6:30〜10:45／11:00〜21:00','朝食からピザ、ポケ丼、ドール・ホイップまで。アプリで事前注文でき、いちばん出番の多いお店です。','ulu'],
+['オフ・ザ・フック','朝食 6:00〜10:00／昼 11:00〜15:30／夜 16:30〜21:00','プールサイドのバー＆食堂。ハンバーガーやサラダのほか、夜は席で注文できます。','offhook'],
+['ママズ・スナック・ストップ','プールサイド','フィッシュ＆チップス、ココナッツシュリンプ、チキンなど。水着のまま寄れます。','mamas'],
+['パパルア・シェイブアイス','プールサイド','ハワイ名物のかき氷。アイスクリームや練乳も足せます。','shave'],
+['リトル・オピヒズ','ビーチ','ドール・ホイップのサンデーや冷たい飲み物を。','opihi']]},
+{n:'バー・ラウンジ',r:[
+['オレロ・ルーム','朝 7:00〜11:00／夜 17:00〜22:00','朝はマラサダとコーヒー、夜はカクテルとお寿司。ハワイ語の木彫りに囲まれた、落ち着いたラウンジです。','olelo'],
+['ワイラナ・プール・バー','飲み物 10:00〜21:00／食事 11:00〜17:00・18歳以上','大人専用プールの横。ピザやハンバーガーも食べられます。','wailanabar']]}];
+tabs('rtabs','rpanel',rs,c=>c.r.map(rc).join(''));
+
+/* ---- immigration ---- */
+const sayB=(t,sm)=>`<button class="say${sm?' sm':''}" data-t="${esc(t)}">${esc(t)}</button>`;
+const imm=[
+['What is the purpose of your visit?','訪問の目的は何ですか？','Sightseeing.','観光です。'],
+['How long will you be staying?','滞在期間はどのくらいですか？','For five days.','5日間です。（帰りの航空券の日数に合わせる）'],
+['Where will you be staying?','どこに滞在しますか？','At Aulani, the Disney resort in Ko Olina.','コオリナにあるディズニーのアウラニです。'],
+['Who are you traveling with?','誰と旅行していますか？','With my family.','家族と一緒です。'],
+['What is your occupation?','職業は何ですか？','I am an office worker.','会社員です。'],
+['Do you have a return ticket?','帰りの航空券はありますか？','Yes, here it is.','はい、こちらです。（eチケットの控えを見せる）'],
+['Is this your first time in Hawaii?','ハワイは初めてですか？','Yes, it is.','はい、初めてです。（事実どおりに）'],
+['How much cash do you have?','現金はいくら持っていますか？','About two hundred dollars.','200ドルくらいです。（おおよその金額で）'],
+['Do you have any food with you?','食べ物を持っていますか？','Only some snacks.','お菓子だけです。（肉製品・果物などは持ち込めないものがあります）']];
+$('imm').innerHTML=imm.map(r=>`<tr><td data-l="聞かれること">${sayB(r[0])}<br><span class="mute">${esc(r[1])}</span></td><td data-l="答え方の例">${sayB(r[2])}<br><span class="mute">${esc(r[3])}</span></td></tr>`).join('');
+
+/* ---- phrases ---- */
+const ph=[
+{n:'ホテル',r:[["I'd like to check in, please.",'チェックインをお願いします。'],['Could you keep our luggage until the room is ready?','お部屋の準備ができるまで、荷物を預かっていただけますか？'],['When will our room be ready?','お部屋はいつ準備できますか？'],['Could I have extra towels, please?','タオルを追加でいただけますか？'],['The air conditioner is not working.','エアコンが動きません。'],['Could you call a taxi for us?','タクシーを呼んでいただけますか？'],['Could you keep our luggage after checkout?','チェックアウト後に、荷物を預かっていただけますか？']]},
+{n:'プール・遊び',r:[['Could I have wristbands for four, please?','4人分のリストバンドをください。'],['Could I have some towels, please?','タオルをいただけますか？'],['Do you have a life jacket for my child?','子ども用のライフジャケットはありますか？'],["I'd like to sign up for Rainbow Reef.",'レインボー・リーフを申し込みたいです。'],['Is this seat taken?','この席は空いていますか？'],['How tall do you have to be for the slide?','このスライダーは、身長何センチから乗れますか？'],["I'm here to drop off my child at Aunty's Beach House.",'アンティーズ・ビーチハウスに子どもを預けに来ました。']]},
+{n:'レストラン',r:[['We have a reservation at eight.','8時に予約しています。'],['A table for four, please.','4名です、お願いします。'],['Do you have a table by the window?','窓側の席はありますか？'],['Do you have a Japanese menu?','日本語のメニューはありますか？'],['My child is allergic to eggs.','子どもに卵アレルギーがあります。'],['Can I charge this to my room?','お部屋付けにできますか？'],['Check, please.','お会計をお願いします。'],['Could we have a box, please?','持ち帰り用の箱をいただけますか？']]},
+{n:'キャラクター',r:[['Where can we meet Stitch?','スティッチにはどこで会えますか？'],['What time does the character greeting start?','キャラクターグリーティングは何時からですか？'],['Could you take a picture for us?','写真を撮っていただけますか？'],['It is her birthday today.','今日は彼女の誕生日です。'],['We are on our honeymoon.','ハネムーン中です。']]},
+{n:'お買い物・移動',r:[['How much is this?','これはいくらですか？'],['Can I pay by credit card?','クレジットカードで払えますか？'],['Do you have this in a different size?','これの別のサイズはありますか？'],['I am just looking, thank you.','見ているだけです、ありがとう。'],['To Aulani, the Disney resort, please.','ディズニーのアウラニまでお願いします。'],["I have a reservation with Charley's Taxi. We have arrived at the airport.",'チャーリーズ・タクシーを予約しています。空港に着きました。'],['Do you have a child seat?','チャイルドシートはありますか？'],['How long does it take to the airport?','空港までどのくらいかかりますか？']]},
+{n:'困ったとき',r:[['Could you say that again, please?','もう一度言っていただけますか？'],['Could you speak more slowly, please?','もう少しゆっくり話していただけますか？'],['Is there anyone who speaks Japanese?','日本語を話せる方はいますか？'],['I lost my phone.','スマートフォンをなくしました。'],['My child is lost.','子どもが迷子になりました。'],['I do not feel well. Could you help me?','具合が悪いです。助けていただけますか？'],['Please call an ambulance.','救急車を呼んでください。']]}];
+tabs('phtabs','phpanel',ph,c=>`<ul class="ph-list">${c.r.map(x=>`<li>${sayB(x[0])}<span>${esc(x[1])}</span></li>`).join('')}</ul>`);
+const hw=[['アロハ（Aloha）','こんにちは、さようなら、愛情'],['マハロ（Mahalo）','ありがとう'],['オハナ（‘Ohana）','家族、大切な仲間'],['ケイキ（Keiki）','子ども。「Keiki Menu」はお子様メニュー'],['ラナイ（Lānai）','ベランダ、バルコニー'],['カーネ／ワヒネ（Kāne／Wahine）','男性／女性。お手洗いの表示で見かけます'],['デイリー・イヴァ（Daily ‘Iwa）','アウラニの「今日の予定表」']];
+$('hw').innerHTML=hw.map(r=>`<tr><td data-l="ことば"><b>${r[0]}</b></td><td data-l="意味">${r[1]}</td></tr>`).join('');
+
+/* ---- speech ---- */
+{const ok='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+ if(!ok){document.body.classList.add('nosay');document.querySelectorAll('.saynote').forEach(e=>e.hidden=true)}
+ let cur=null,voice=null;
+ const pick=()=>{const v=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));voice=v.find(x=>/Samantha|Google US|Aria|Jenny|Zira/i.test(x.name))||v[0]||null};
+ if(ok){pick();speechSynthesis.onvoiceschanged=pick}
+ document.addEventListener('click',e=>{const b=e.target.closest('.say');if(!b||!ok)return;
+  const same=cur===b;speechSynthesis.cancel();document.querySelectorAll('.say.on').forEach(x=>x.classList.remove('on'));cur=null;if(same)return;
+  const u=new SpeechSynthesisUtterance(b.dataset.t);u.lang='en-US';u.rate=$('slow')&&$('slow').checked?0.65:0.9;if(voice)u.voice=voice;
+  u.onend=u.onerror=()=>{b.classList.remove('on');if(cur===b)cur=null};b.classList.add('on');cur=b;speechSynthesis.speak(u)});}
+
+
+/* ---- checklist ---- */
+const cl=[
+['必ず持っていくもの',['パスポート','ESTAの承認画面（念のため印刷かスクショ）','航空券（eチケット控え）','クレジットカード（2枚以上あると安心。リゾート内は現金が使えません）','海外旅行保険の証書',['少額の現金（ドル）','チップ用に$1・$5札を。リゾートでは両替ができません'],'予約の確認番号']],
+['プール・ビーチ',['水着（2着あると乾かす間も安心）','ラッシュガード','ビーチサンダル','サンゴにやさしい日焼け止め','サングラス・帽子','水着の上に羽織るもの（レストランで必要）','防水のスマホケース',['お子様の水遊び用おむつ','ふつうのおむつではプールに入れません'],['浮き輪など','流れるプールの浮き輪とライフジャケットは無料で借りられます']]],
+['スマホ・電気',['スマートフォンと充電器','モバイルバッテリー（機内持ち込みに）','eSIMの設定',['変換プラグ','アメリカのコンセントは日本と同じ形（Aタイプ・110〜120V）。多くのスマホ充電器はそのまま使えます']]],
+['服装',['涼しい普段着','薄手の上着（朝晩・屋内・機内は冷えます）','歩きやすい靴','ディナー用の少しきれいな服（アマアマなど。襟つきシャツやワンピースで十分です）']],
+['ホテル用品',['スリッパ・パジャマ','歯ブラシ・歯磨き粉','洗濯ネット・洗剤（洗剤は現地でも買えます）']],
+['あると便利',['常備薬・酔い止め','虫よけ','ジップ付きの袋（ぬれた水着に）','エコバッグ（オアフ島のお店はレジ袋が有料のことが多いです）','離乳食・お菓子（お肉が入っていないもの）','キャラクターのサイン帳とペン']]];
+let saved={};try{saved=JSON.parse(localStorage.getItem('pts-aulani-ck')||'{}')}catch(e){}
+$('cl').innerHTML=cl.map((g,gi)=>`<div class="grp"><h3>${g[0]}</h3><ul class="chk">${g[1].map((x,i)=>{const id=`a${gi}-${i}`;const [t,n]=Array.isArray(x)?x:[x,''];return`<li><label><input type="checkbox" id="${id}" ${saved[id]?'checked':''}><span>${t}${n?`<small>${n}</small>`:''}</span></label></li>`}).join('')}</ul></div>`).join('');
+$('cl').addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('pts-aulani-ck',JSON.stringify(saved))}catch(err){}});
+
+/* ---- local tips ---- */
+const lc=[
+['時差','日本より<b>19時間遅い</b>です（サマータイムはありません）。日本の時刻に5時間足して、日付を1日戻すとハワイの時刻。日本の夜19時が、ハワイの同じ日の深夜0時です。'],
+['お金','2027年1月1日から、リゾート内のお支払いは<b>すべてキャッシュレス</b>。クレジットカード、タッチ決済、お部屋付けが使えます。表示価格は税別で、会計時に<b>4.71%</b>が加わります。'],
+['リゾート料金','ハワイのホテルでよくある「リゾートフィー」は、アウラニでは<b>かかりません</b>。'],
+['近くのお買い物','歩いて行ける場所に、お惣菜や飲み物がそろう「アイランド・カントリー・マーケット」があります。リゾートの中では「カレパズ・ストア」（7:30〜22:00）が便利です。'],
+['おすすめの時期','夏休み（6月〜8月中旬）、年末年始、ゴールデンウィークは混み合い、料金も上がりやすいです。8月下旬からは少し落ち着きます。'],
+['守りたいルール','リゾート内もビーチも<b>全面禁煙</b>（お部屋での喫煙は$250〜500の清掃料）。夜10時〜朝7時は静かに。ウミガメやアザラシを見かけても、近づいたり触ったりしないでください。']];
+$('localgrid').innerHTML=lc.map(x=>`<div class="card"><h3>${x[0]}</h3><p style="font-size:15px;margin:0">${x[1]}</p></div>`).join('');
+
+const tip=[['レストラン（席で注文）','食事代の18〜20%'],['バー','合計の18〜20%'],['カウンターで受け取るお店','基本は不要'],['ホテルの客室清掃','2名利用で1泊$3（お部屋に置いておく）'],['荷物を運んでもらったとき','到着時・出発時に、1名につき$5'],['バレーパーキング','車を出してもらうたびに$5'],['タクシー・Uber','15〜20%'],['スパ・美容','20%が加算済み（追加は不要）'],['ルアウ','料金に含まれています']];
+$('tip').innerHTML=tip.map(r=>`<tr><td data-l="場面">${r[0]}</td><td data-l="目安"><b>${r[1]}</b></td></tr>`).join('');
+
+/* ---- FAQ ---- */
+const fq=[
+['日本語は通じますか？','日本語の案内資料があり、日本語を話せるスタッフがいることもあります。ただし、予約の電話やアプリ、体験の説明は基本的に英語です。困ったときは、このページの英会話もお使いください。'],
+['キャラクター朝食の予約が取れませんでした','キャンセルが出ることがあるので、アプリをこまめに確認してみてください。朝食以外でも、日替わりでキャラクターグリーティングがあります。'],
+['現金はまったく使えないのですか？','2027年1月1日から、リゾート内のお支払いには使えません。チップは現金でも渡せます（アプリからキャッシュレスで渡すこともできます）。'],
+['小さな子どもの浮き輪やベビーカーは借りられますか？','ライフジャケットは無料で借りられます。ベビーカーの貸し出しはないので、日本からお持ちになるか、コンシェルジュで現地のレンタル会社を案内してもらいましょう。折りたたみのベビーベッドは、全室に無料であります。'],
+['スライダーに年齢や身長の制限はありますか？','安全のための条件があります。条件は変わることがあるので、当日、乗り場の案内を確認してください。'],
+['日帰りでもプールに入れますか？','入れません。プールやビーチの用具、体験の多くは、宿泊の方だけのものです。レストランやスパ、お買い物は、宿泊していない方も利用できます。'],
+['ワイキキにも泊まりたいです','アウラニとワイキキを組み合わせる方も多いです。ワイキキのホテルもお手配できますので、お気軽にご相談ください。'],
+['レンタカーは必要ですか？','リゾートでゆっくり過ごすなら、なくても大丈夫です。島をめぐりたい日だけ、館内のカウンターで借りる方法もあります。オプショナルツアーは、ロビーのツアーデスクで申し込めます。'],
+['お誕生日やハネムーンのお祝いはありますか？','チェックインやレストランの予約のときに、ぜひお伝えください。お祝いの言葉をもらえることがあります（内容は決まっておらず、保証はありません）。なお、レストランでのケーキの注文・持ち込みは、現在できません。'],
+['食物アレルギーがあります','レストランの予約時に入力し、当日もスタッフに伝えてください。シェフに相談できます。ただし、専用のキッチンはないため、完全に避けられるという保証はありません。'],
+['写真を撮ってもらえますか？','ディズニーのフォトパス（PhotoPass）のカメラマンが撮った写真を、あとから購入できます。ビーチでの家族写真など、撮影の予約は45日前から受け付けています。'],
+['雨やハリケーンのときは？','ハワイの雨は、短い時間でやむことが多いです。屋外のショーや映画会は、天候で中止になることがあります。ハリケーンのシーズンは6〜11月。万一のときは、すぐに弊社へご連絡ください。']];
+$('faqs').innerHTML=fq.map(x=>`<details><summary>${x[0]}</summary><div><p>${x[1]}</p></div></details>`).join('');
+}
+</script>
+</body>
+</html>
