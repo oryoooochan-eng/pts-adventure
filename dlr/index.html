@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>カリフォルニア ディズニーランド・リゾート ご旅行準備ガイド</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}img{max-width:100%;display:block}
+:root{--bg:#fbfbfd;--bg2:#f5f5f7;--card:#fff;--ink:#1d1d1f;--ink2:#6e6e73;--ink3:#86868b;--line:#d2d2d7;--pink:#e0457b;--blue:#0071e3;--dusk1:#ff7a59;--dusk2:#e0457b;--dusk3:#8a4bd6;--r:28px;--rs:18px;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 Inter,"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+p{margin:.4em 0 .9em}
+b{font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(5vw,20px,env(safe-area-inset-left,0px));padding-right:max(5vw,20px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(72px,10vw,128px)}
+.eye{color:var(--pink);font-weight:700;font-size:17px;margin:0 0 6px}
+.big{font-weight:900;font-size:clamp(38px,7vw,80px);line-height:1.08;letter-spacing:-.02em;margin:0 0 .35em}
+.sub{color:var(--ink2);font-size:clamp(18px,2.2vw,24px);line-height:1.6;max-width:36em;margin:0 0 1.6em}
+.sub b{color:var(--ink)}
+h3{font-size:22px;font-weight:700;line-height:1.4;margin:0 0 .5em}
+.gray{background:var(--bg2)}
+.mute{color:var(--ink2);font-size:14px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(0,0,0,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:50px;max-width:1100px}
+.nav .logo{color:#fff;font-weight:700;font-size:15px;white-space:nowrap}
+.nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav .links a{color:rgba(255,255,255,.8);font-size:13px;white-space:nowrap}
+.nav .links a:hover{color:#fff;text-decoration:none}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:#000 url(img/castle.jpg) center 40%/cover no-repeat;overflow:hidden}
+@media(max-width:700px){.hero{background-position:42% 40%}}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.65) 100%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:120px}
+.hero .eye{color:#ffb39e}
+.hero h1{font-weight:900;font-size:clamp(44px,9vw,104px);line-height:1.04;letter-spacing:-.02em;margin:0 0 .3em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero .lead{font-size:clamp(18px,2.4vw,26px);font-weight:700;max-width:28em;margin:0}
+.hero .pill{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px;padding:10px 18px 10px 10px;color:#fff;font-weight:700;font-size:15px}
+.hero .pill span{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:3px 12px;font-size:12px}
+.hero .credit{position:absolute;right:14px;bottom:10px;font-size:11px;opacity:.65}
+
+/* cards */
+.card{background:var(--card);border-radius:var(--r);padding:clamp(24px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--bg2);color:var(--ink2);margin-bottom:12px}
+.tag.hot{background:linear-gradient(90deg,var(--dusk1),var(--dusk2));color:#fff}
+.price{font-family:Inter,sans-serif;font-weight:800;font-size:clamp(34px,4.6vw,48px);letter-spacing:-.02em;line-height:1.1;margin:6px 0}
+.price small{font-size:15px;font-weight:600;color:var(--ink2);margin-left:4px}
+.card ul{padding-left:1.15em;margin:.4em 0 0;color:var(--ink2);font-size:15.5px}
+.card li{margin:.3em 0}
+.card li b{color:var(--ink)}
+.photo{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#ddd;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .cap{position:absolute;left:14px;bottom:10px;color:#fff;font-size:12px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.photo.wide{aspect-ratio:21/9;margin-bottom:28px}
+
+/* top5 */
+.top5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}
+.top5 .card{padding:24px}
+.top5 .n{font-family:Inter,sans-serif;font-weight:800;font-size:44px;line-height:1;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.top5 b{display:block;font-size:18px;line-height:1.4;margin-bottom:6px}
+.top5 span{color:var(--ink2);font-size:14.5px;line-height:1.6;display:block}
+
+/* timeline */
+.tl{background:var(--card);border-radius:var(--r);padding:8px clamp(20px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05)}
+.row{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid #ececf0}
+.row:last-child{border-bottom:0}
+.row .d{font-family:Inter,"Noto Sans JP",sans-serif;font-weight:800;font-size:28px;line-height:1.1;letter-spacing:-.01em}
+.row .d small{display:block;font-size:13px;font-weight:700;color:var(--ink3);margin-top:4px}
+.row.hot .d{color:var(--pink)}
+.row h3{font-size:19px;margin:0 0 4px}
+.row p{margin:0;color:var(--ink2);font-size:15.5px}
+.row p b{color:var(--ink)}
+.row .jp{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--pink);background:#fdeef3;border-radius:999px;padding:3px 12px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-bottom:20px}
+.steps .card{padding:24px;counter-increment:s}
+.steps .card::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-family:Inter,sans-serif;margin-bottom:14px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps p{margin:0;color:var(--ink2);font-size:14.5px}
+.kbd{display:inline-block;border:1px solid var(--line);background:var(--bg2);border-radius:7px;padding:0 7px;font-size:13px;white-space:nowrap;color:var(--ink)}
+
+/* tables */
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:13px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #ececf0}
+thead th{font-size:13px;color:var(--ink3);font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid #ececf0}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--ink3);font-size:12px}}
+
+/* notes */
+.note{border-radius:var(--rs);padding:18px 20px;font-size:15px;margin:18px 0;display:flex;gap:14px}
+.note::before{content:"!";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#fff;font-weight:800}
+.note.warn{background:#fbf3e0}.note.warn::before{color:#b07d12}
+.note.info{background:#eef4fd}.note.info::before{content:"i";color:var(--blue)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+.tabs button{font:inherit;font-size:15px;font-weight:700;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tier{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.tier .card{padding:26px}
+.tier h3{font-size:18px}
+.tier ul{list-style:none;padding:0}
+.tier li{padding:7px 0;border-bottom:1px solid #f0f0f3;color:var(--ink);font-size:15px}
+.tier li:last-child{border-bottom:0}
+.tier li span{display:block;color:var(--ink3);font-size:12.5px;line-height:1.4}
+
+/* restaurants */
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.r{background:#fff;border-radius:var(--rs);padding:22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.r .where{font-size:12px;color:var(--pink);font-weight:700}
+.r b{display:block;font-size:17px;line-height:1.45;margin:2px 0 6px}
+.r p{font-size:14.5px;margin:0;color:var(--ink2)}
+
+/* banner */
+.banner{display:block;border-radius:var(--r);padding:clamp(28px,4vw,44px);color:#fff;background:linear-gradient(110deg,#141a3a 0%,#3a2a6e 55%,#b8467a 100%);box-shadow:0 20px 50px rgba(224,69,123,.22);margin-top:24px}
+.banner .s{font-size:13px;font-weight:700;opacity:.85}
+.banner h3{font-size:clamp(24px,3vw,32px);font-weight:900;margin:4px 0 8px}
+.banner p{margin:0;opacity:.9;font-size:15.5px}
+.banner .price{color:#fff}
+.banner .price small{color:rgba(255,255,255,.75)}
+
+/* checklist */
+.cols{columns:3 250px;column-gap:20px}
+.grp{break-inside:avoid;margin-bottom:20px;background:#fff;border-radius:var(--rs);padding:20px 22px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.grp h3{font-size:16px;margin:0 0 6px}
+.chk{list-style:none;padding:0;margin:0}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:15px;min-height:40px}
+.chk input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border:2px solid var(--line);border-radius:50%;margin:2px 0 0;flex:none;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--pink);border-color:var(--pink)}
+.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chk input:checked+span{color:var(--ink3);text-decoration:line-through}
+.chk small{display:block;color:var(--ink3);font-size:12.5px}
+
+.receipt{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg2);border-radius:14px;padding:16px 18px;line-height:1.95;max-width:340px}
+.receipt .hl{color:var(--pink);font-weight:700}
+
+details{background:#fff;border-radius:var(--rs);margin-bottom:12px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+summary{cursor:pointer;padding:20px 24px;font-weight:700;list-style:none;font-size:16.5px;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--pink);flex:none}
+details[open] summary::after{content:"－"}
+details>div{padding:0 24px 16px;color:var(--ink2);font-size:15.5px}
+
+.btn{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--blue);font-size:15px}
+.btn::after{content:" ›";margin-left:4px}
+
+footer{background:#000;color:#f5f5f7;padding-block:56px 110px;text-align:center}
+footer .n{font-weight:800;font-size:20px}
+footer p{color:#a1a1a6;font-size:13px;margin:.5em 0}
+
+
+.stepbox{background:#fff;border-radius:var(--r);padding:clamp(22px,3.5vw,40px);box-shadow:0 4px 30px rgba(0,0,0,.05);margin-bottom:20px}
+.stepbox .sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.stepbox .no{font-family:Inter,sans-serif;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(90deg,var(--dusk1),var(--dusk2));border-radius:999px;padding:4px 12px}
+.stepbox h3{margin:0;font-size:clamp(19px,2.4vw,24px)}
+.stepbox>p{color:var(--ink2);font-size:15.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px;margin-top:14px}
+.shots.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.shots.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.shot{margin:0}
+.shot img{width:100%;border-radius:14px;border:1px solid #ececf0;background:var(--bg2)}
+.shot.phone img{max-width:280px;margin:0 auto}.shot.phone figcaption,.shot.icon figcaption{text-align:center}.shot.wide2 img{max-width:440px;margin:0 auto}.shot.wide2 figcaption{max-width:440px;margin-left:auto;margin-right:auto}
+.shot.icon img{max-width:180px;border:0;margin:0 auto}
+.shot figcaption{font-size:14px;color:var(--ink);line-height:1.55;margin-top:8px;font-weight:500}
+.count{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:10px 0 4px}
+.count div{background:var(--bg2);border-radius:14px;padding:12px 14px}
+.count b{display:block;font-size:14px}
+.count span{font-size:13px;color:var(--pink);font-weight:700}
+.r{padding:0;overflow:hidden}
+.r .ph{aspect-ratio:16/9;background:linear-gradient(120deg,#ffe3d8,#f6d0e0)}
+.r .ph img{width:100%;height:100%;object-fit:cover}
+.r .bd{padding:18px 20px 20px}
+/* bottom tab bar (mobile) */
+.tabbar{display:none}
+@media(max-width:760px){
+  .nav .links{display:none}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(245,245,247,.92);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;color:var(--pink);font-size:11px;font-weight:700;text-decoration:none}
+  .tabbar svg{width:22px;height:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.nav .links{gap:14px}.nav .links a{font-size:12px}.top5{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}#fdp{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}.stepbox .steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+@media(max-width:500px){.hero h1{font-size:36px}}
+.olist{margin:0;padding-left:1.3em;font-size:15.5px;color:var(--ink2)}.olist li{margin:.5em 0}.olist b{color:var(--ink)}.olist ul{margin:.3em 0;padding-left:1.1em}
+</style>
+</head>
+
+<body>
+
+<nav class="nav" aria-label="目次"><div class="wrap">
+<a class="logo" href="#top">DLR ご旅行準備ガイド</a>
+<div class="links"><a href="#flow">スケジュール</a><a href="#app">アプリ</a><a href="#ll">ライトニングレーン</a><a href="#attr">アトラクション</a><a href="#dining">レストラン</a><a href="#fantasmic">ファンタズミック</a><a href="#chara">キャラクター</a><a href="#entry">ESTA・入国</a><a href="#pack">持ち物</a><a href="#local">現地のコツ</a><a href="#faq">よくある質問</a><a href="#support">サポート</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="wrap">
+<p class="eye">Park Tour Services｜カリフォルニア</p>
+<h1>ディズニーランド・<br>リゾートへ。</h1>
+<p class="lead">ご予約から帰国まで、いつ・何をすればいいかを、このページにまとめました。</p>
+<a class="pill" href="#flow"><span>まずはここ</span>何日前に何をするかを見る ›</a>
+</div>
+<div class="credit">©Disney</div>
+</header>
+
+<section id="first"><div class="wrap">
+<p class="eye">まずはここ</p>
+<h2 class="big">覚えておくのは、<br>この5つ。</h2>
+<p class="sub">ウォルト・ディズニーが最初に作った、世界でひとつのディズニーランド。<b>出発前の準備</b>で、当日の楽しさが大きく変わります。</p>
+<div class="top5">
+<div class="card"><div class="n">1</div><b>アプリに予約をつなぐ</b><span>予約番号を「Disneyland」アプリにリンク。同時にパーク予約も。</span></div>
+<div class="card"><div class="n">60</div><b>レストランは60日前</b><span>人気店は予約開始と同時に埋まります。</span></div>
+<div class="card"><div class="n">30</div><b>ESTAは1か月前までに</b><span>公式サイトから申請。ないと飛行機に乗れません。</span></div>
+<div class="card"><div class="n">2</div><b>2日前にチケットのメール</b><span>届いたら、チケットをアプリにリンクします。</span></div>
+<div class="card"><div class="n">＋</div><b>海外旅行保険に加入</b><span>アメリカの医療費はとても高額です。</span></div>
+</div>
+</div></section>
+
+<section class="gray" id="flow"><div class="wrap">
+<p class="eye">スケジュール</p>
+<h2 class="big">何日前に、<br>何をする。</h2>
+<p class="sub">日数は<b>ホテルのチェックイン日</b>から数えます。予約の受付時刻は、現地（カリフォルニア）の時間です。</p>
+<div class="tl">
+<div class="row hot"><div class="d">予約直後</div><div><h3>アプリに予約をリンク・パーク予約</h3><p>予約番号（Confirmation Number）が届いたら、<b>Disneyland アプリにリンク</b>し、<b>同時にパーク予約</b>も済ませます（入園にはパーク予約が必須です）。東京ディズニーリゾートで使っているディズニーアカウントがあれば、そのままログインできます。お名前や住所は<b>英語（ローマ字）表記</b>にしておくとスムーズです。</p></div></div>
+<div class="row"><div class="d">早めに</div><div><h3>航空券・パスポート</h3><p>航空券は基本的に変更ができません。<b>必ずパスポートと同じ名前</b>で予約してください。ハネムーンなどで姓が変わる方は、どちらの姓のパスポートで行くかを航空券の予約時に決めましょう。パスポートを取り直した場合は、ESTAも取り直しが必要です。</p></div></div>
+<div class="row hot"><div class="d">60日前</div><div><h3>レストラン予約スタート</h3><p>テーブルサービスのレストランや、ファンタズミックのダイニングパッケージが予約できるようになります。<b>ESTAの取得</b>もこの頃に。アフターダークなど<b>スペシャルイベントのチケット</b>の取り忘れもチェック。</p><span class="jp">現地 朝6:00 ＝ 日本時間 夜22:00（冬は23:00）</span></div></div>
+<div class="row hot"><div class="d">32日前</div><div><h3>残金のお支払い</h3><p>残金のお支払い日です。ご登録のクレジットカードで決済されます。カードの利用限度額に余裕があるか確認しておくと安心です。</p></div></div>
+<div class="row"><div class="d">30日前</div><div><h3>送迎・飛行機・持ち物</h3><p>空港〜ホテル間の<b>送迎を予約</b>し、集合場所や方法も確認。飛行機の時間に変更がないか確認しましょう（変わると送迎時間も変わります）。持ち物の準備もこの頃から。</p></div></div>
+<div class="row"><div class="d">7日前</div><div><h3>プレミアパスの販売開始</h3><p>予約なしで対象アトラクションに乗れる「ライトニングレーン・プレミアパス」は、来園日の7日前の現地朝7:00から販売（数量はごく限定）。ホテル＋チケットのパッケージの方は、<b>チケットが届いてから</b>購入できます。</p><span class="jp">現地 朝7:00 ＝ 日本時間 夜23:00（冬は0:00）</span></div></div>
+<div class="row hot"><div class="d">2日前</div><div><h3>チケットのメールが届く</h3><p>パッケージの方は、<b>ホテルチェックイン日の2日前</b>に、ディズニーからチケット（バーコード）のメールが届きます。届いたら<a href="#tickets">チケットをアプリにリンク</a>しましょう。</p></div></div>
+<div class="row"><div class="d">出発前</div><div><h3>最終チェック</h3><p>ESTAの申請状況を公式サイトで再確認。飛行機の時間も再確認（直前に変わることがあります）。チップは現金で払う場面も多いので、<b>少額のドル</b>を用意しておくと安心です。</p></div></div>
+<div class="row hot"><div class="d">当日</div><div><h3>いよいよカリフォルニアへ</h3><p>空港では出発ゲートが変わることもあるので、確認しながら動きましょう。入国審査では、帰りの航空券とホテル名をすぐ出せるように。パークではアプリの<a href="#ll">ライトニングレーン</a>やモバイルオーダーを活用します。</p></div></div>
+</div>
+<p class="mute" style="margin-top:14px">※サマータイム（3月第2日曜〜11月第1日曜）以外の時期は、日本時間が1時間遅くなります。予約開始の時刻は、ディズニーの規定変更により変わることがあります。</p>
+</div></section>
+
+<section id="app"><div class="wrap">
+<p class="eye">アプリ設定</p>
+<h2 class="big">まずは、アプリに<br>予約をつなぐ。</h2>
+<p class="sub">ホテル・チケット・パーク予約・レストランは、公式アプリ「<b>Disneyland</b>」で管理します。画面の写真を見ながら、順番に進めてください。</p>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 1</span><h3>アプリをダウンロードして、ログイン</h3></div>
+<p>App Store / Google Play で「<b>Disneyland Resort</b>」と検索すると、このアイコンが出てきます。東京ディズニーリゾートの予約などで使っているディズニーアカウントがあれば、そのIDとパスワードでログインできます。</p>
+<div class="shots two"><figure class="shot icon"><img src="img/app/s-icon.jpg" alt="このアイコンのアプリです" loading="lazy"><figcaption>このアイコンのアプリです</figcaption></figure></div>
+<div class="note info"><div>アカウントのお名前・住所などは、<b>英語（ローマ字）表記</b>に変更しておいてください。今後海外のディズニーパークによく行かれる方は、別のメールアドレスでアカウントを作り直すのもおすすめです。</div></div>
+</div>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 2</span><h3>予約番号をアプリにリンクする</h3></div>
+<p>予約したすべての予約番号を、アプリに反映させます。</p>
+<div class="count"><div><b>ホテル1つ＋チケット</b><span>予約番号 1つ</span></div><div><b>ホテル2つ＋チケット</b><span>予約番号 2つ</span></div><div><b>チケットのみ／ホテルのみ</b><span>予約番号 1つ</span></div><div><b>レストラン</b><span>1件ごとに1つ</span></div></div>
+<div class="grid2" style="align-items:start;margin-top:14px">
+<figure class="shot phone"><img src="img/app/s-menu.jpg" alt="画面右下の三本線をタップし、Accountの「Link to Account」をタップ" loading="lazy"><figcaption>画面右下の「≡（三本線）」→ 下へスクロールして「Account」の「<b>Link to Account</b>」</figcaption></figure>
+<ol class="olist">
+<li>画面右下の<b>「≡（三本線）」</b>をタップ</li>
+<li>下へスクロールし、Accountの<b>「Link to Account」</b>をタップ</li>
+<li>上のタブ「Camera」を<b>「Type ID」</b>に切り替え</li>
+<li><b>チケットのみ</b>購入の方：「ID Number」に予約番号を入力</li>
+<li><b>ホテル＋チケット</b>の方：画面下の「Resort Reservation」にある青い<b>「Link Resort Reservation」</b>をタップし、次の3つを入力
+<ul><li>一番上「Reservation or Confirmation Number」：予約番号</li><li>真ん中「Last Name」：予約代表者のローマ字の苗字</li><li>一番下「Arrival Date」：そのホテルの宿泊初日</li></ul></li>
+</ol>
+</div>
+<div class="note warn"><div>ディズニー直営ホテルを2つ予約している場合は、予約番号が2つあります。同じ手順でもう片方も入力してください。すべてのリンクが終わったら、<b>予約した内容がすべてアプリに表示されているか</b>必ず確認を。反映されていないと、当日利用できない可能性があります。</div></div>
+</div>
+
+<div class="stepbox"><div class="sh"><span class="no">STEP 3</span><h3>パーク予約をする（必須）</h3></div>
+<p>カリフォルニアのディズニーランド・リゾートは、入園に<b>パーク予約が必須</b>です。予約番号のリンクが終わったら、同じアプリのメニューにある「<b>Park Reservations</b>」から、行く日とパークを予約しておきましょう。パークホッパー付きのチケットの方は、その日最初に入るパークを予約します。</p>
+</div>
+
+<div class="stepbox" id="tickets"><div class="sh"><span class="no">STEP 4</span><h3>チケットをアプリにリンクする（2日前〜）</h3></div>
+<p>パッケージの方は、<b>ホテルチェックイン日の2日前</b>にディズニーからチケットのメールが届きます。届いたら、チケットをアプリにリンクしましょう。リンクすると、入園時は<b>アプリのバーコードを見せるだけ</b>です。</p>
+<div class="steps">
+<div class="card"><b>右下の「≡」をタップ</b><p>画面いちばん下の右端にある3本線です。</p></div>
+<div class="card"><b>「My Tickets &amp; Passes」</b><p>メニュー画面の左上にあるボタンです。</p></div>
+<div class="card"><b>「Link Tickets and Passes」</b><p>画面の右上、バーコードのマークが目印です。</p></div>
+<div class="card"><b>「Open Camera」でスキャン</b><p>メールのチケットのバーコードを読み取ります。読み取れないときは「Type ID」タブからIDを入力。</p></div>
+</div>
+<div class="note info"><div><b>アプリでチケットを確認するには：</b>アプリを開き、ホテルの日付の下にある「My Hotel Reservations」→ 青いボタン「View Travel ePackage」→「Get eTickets」で、人数分のバーコードが表示されます。アプリが使えないときは、メールに添付されたバーコードでも入園できます。</div></div>
+</div>
+</div></section>
+
+<section class="gray" id="ll"><div class="wrap">
+<div class="photo wide"><img src="img/cars-land.jpg" alt="カーズランドのメーターとライトニング・マックィーン" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">ライトニングレーン</p>
+<h2 class="big">待ち時間を、<br>ぐっと短く。</h2>
+<p class="sub">人気アトラクションの待ち時間を短縮できる<b>有料の優先レーン</b>です。購入には、有効なチケットと<b>パーク予約</b>が必要です。料金は日によって変わるので、アプリでご確認ください。</p>
+<div class="grid">
+<div class="card"><span class="tag hot">いちばん人気</span><h3>マルチパス</h3><p class="mute"><b>パークに入ったら</b>最初の1つを予約し、案内された時間に乗ります。使い終わるか、予約から<b>2時間</b>たつと、次を予約できます。2つのパークの対象アトラクションから選べます。フォトパスの写真ダウンロード付き。</p><p class="mute" style="margin:0">チケットのオプションとして事前に付けることもできます（弊社でも手配可能）。当日アプリで買うこともできます。</p></div>
+<div class="card"><span class="tag">特に人気の乗り物に</span><h3>シングルパス</h3><p class="mute">マルチパスの対象外の2つ、<b>スター・ウォーズ：ライズ・オブ・ザ・レジスタンス</b>と<b>ラジエーター・スプリングス・レーサー</b>を1回ずつ購入。パークに入ってからアプリで購入し、空いている一番早い時間が割り当てられます。</p></div>
+<div class="card"><span class="tag">時間を最優先したい方に</span><h3>プレミアパス</h3><p class="mute">2つのパークの対象アトラクションに、<b>予約なし・好きな順番で</b>1回ずつ。来園日の7日前の現地朝7:00からアプリで販売（数量はごく限定）。パッケージの方は、チケットが届く2日前から購入できます。</p></div>
+</div>
+<h3 style="margin-top:48px">ライトニングレーンの対象アトラクション</h3>
+<div class="tabs" role="tablist" id="ptabs"></div>
+<div id="ppanel"></div>
+<p class="mute" style="margin-top:14px">2026年12月時点の情報です。リニューアル中・休止中のアトラクションは予約できないことがあります。</p>
+</div></section>
+
+<section id="attr"><div class="wrap">
+<div class="photo wide"><img src="img/space-mountain.jpg" alt="夜のスペース・マウンテン" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">おすすめアトラクション</p>
+<h2 class="big">ここでしか<br>乗れないものも。</h2>
+<p class="sub">2つのパーク、<b>ディズニーランド・パーク</b>と<b>ディズニー・カリフォルニア・アドベンチャー</b>から、弊社おすすめのアトラクションです。</p>
+<div class="tabs" role="tablist" id="atabs"></div>
+<div class="rgrid" id="apanel"></div>
+<p class="mute" style="margin-top:14px">季節によって内容が変わるものがあります（例：秋〜冬のホーンテッドマンションは「ホーンテッドマンション・ホリデー」）。<a href="https://disneyland.disney.go.com/attractions/">公式サイトのアトラクション一覧</a>もご覧ください。</p>
+</div></section>
+
+<section class="gray" id="dining"><div class="wrap">
+<div class="photo wide"><img src="img/main-street.jpg" alt="夜のメインストリートUSA" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">レストラン</p>
+<h2 class="big">レストランは、<br>60日前に。</h2>
+<p class="sub">テーブルサービスのレストランは、<b>利用日の60日前</b>の現地朝6:00から予約できます。人気店は予約開始と同時に埋まることが多いので、アラームをセットして開始時刻ぴったりに。直前に空きが出ることもあります。</p>
+<div class="grid2">
+<div class="card"><span class="tag hot">弊社で代行できます</span><h3>レストラン予約代行</h3><div class="price">$20<small>／1件（予約が取れた場合のみ）</small></div><p class="mute">お祝いのメッセージやケーキを付けたい場合は、代行のお申し込み時にお知らせください（あとからだと予約の取り直しになります）。人気店や時間の指定が細かい場合は、お取りできないこともあります。</p></div>
+<div class="card"><span class="tag">ご注意</span><h3>キャンセル料</h3><p class="mute" style="font-size:15.5px">弊社の代行の有無に関わらず、キャンセル料がかかります。</p><ul><li>通常は<b>予約時間の2時間前</b>までにキャンセルしないと<b>1名$10</b></li><li>ダイニングパッケージなどは、期限がもっと前（数日前など）だったり、金額が高かったりします。<b>予約前に必ず各お店の規定を確認</b>してください</li></ul></div>
+</div>
+
+<h3 style="margin-top:48px">ご自分で予約する方法</h3>
+<p class="mute" style="font-size:15.5px">用意するもの：<a href="https://my.disney.com">My Disneyアカウント</a>（お名前・住所はローマ字に）、クレジットカード（予約の保証用。JCB・VISA・Mastercard・AMEX）、行きたい日付と人数。</p>
+<div class="steps">
+<div class="card"><b>公式サイトでログイン</b><p><a href="https://disneyland.disney.go.com/">ディズニーランド・リゾート公式サイト</a>右上の「Sign In」から。</p></div>
+<div class="card"><b>ダイニングのページへ</b><p>上のメニュー「Things To Do」→「Make Reservations」→「Check Dining Availability」。</p></div>
+<div class="card"><b>人数・日付・時間帯で検索</b><p>Party Size・Date・Time（Breakfast／Lunch／Dinner）を入れて「Search Times」。</p></div>
+<div class="card"><b>お店と時間を選ぶ</b><p>空いている時間を押します。出ないときは日付や時間帯を変えて再検索。</p></div>
+<div class="card"><b>内容を確認して「Continue」</b><p>ケーキのリクエストなどがなければ、そのまま進みます。</p></div>
+<div class="card"><b>情報を入れて「Book」</b><p>お名前・メールを確認し、カードと住所を入力して完了。確認メールが届き、アプリの「My Plans」にも表示されます。</p></div>
+</div>
+<div class="note info"><div><b>入力のコツ：</b>電話番号は国番号「+81（Japan）」を選び、最初の0を取って入力（例：090-1234-5678 → 90-1234-5678）。住所はアメリカ式に<b>番地 → 市町村 → State欄に県名 → ZIP Code欄に郵便番号</b>の順です。予約時点での支払いはありません（カードは保証用です）。<br>お店や時期によっては事前予約ができず、当日アプリの「ウォークアップ・ウェイトリスト（順番待ち）」に登録する場合もあります。</div></div>
+
+<h3 style="margin-top:48px">弊社のおすすめレストラン</h3>
+<div class="tabs" role="tablist" id="rtabs"></div>
+<div class="rgrid" id="rpanel"></div>
+<p class="mute" style="margin-top:14px">キャラクターダイニングに登場するキャラクターは日によって変わることがあり、保証はありません。</p>
+
+<h3 style="margin-top:48px">人気のスナック</h3>
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>スナック</th><th>販売場所</th><th>特徴</th></tr></thead><tbody id="snk"></tbody></table></div></div>
+</div></section>
+
+<section id="fantasmic"><div class="wrap">
+<div class="photo wide"><img src="img/fantasmic.jpg" alt="ファンタズミック！" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">ファンタズミック！</p>
+<h2 class="big">夜のショーは、<br>場所取りがカギ。</h2>
+<p class="sub">「ファンタズミック！」は、とても人気の高い夜のショーです。夏休みやホリデーシーズン以外は、<b>金・土・日曜日のみ</b>の開催になることが多く、お城の花火も同じく週末のみ（それ以外の日はプロジェクションショーのみ）の場合があります。</p>
+<div class="note warn"><div>中央付近の見やすいエリアは、すべて<b>ダイニングパッケージ専用</b>です。しっかり見たい方には、ダイニングパッケージ（60日前から予約・事前予約制）を強くおすすめします。</div></div>
+
+<h3 style="margin-top:40px">ダイニングパッケージ</h3>
+<div class="rgrid" id="fdp"></div>
+<p class="mute" style="margin-top:14px">料金は2026年時点の目安（税・チップ別）です。メニュー・料金・時間は変わることがあります。</p>
+
+<h3 style="margin-top:48px">ダイニングパッケージの予約手順</h3>
+<div class="tw card"><ol class="olist" style="margin:0">
+<li>公式サイトのダイニングパッケージのページで「<b>Check Availability</b>」をクリックし、My Disneyアカウントにログイン</li>
+<li>人数と日付を選んで「<b>Next</b>」</li>
+<li>表示された選択肢からプランを選ぶ（<b>レストラン</b>・<b>ランチかディナー</b>・<b>1回目（First Show）か2回目（Second Show）</b>の組み合わせ。例：Cafe Orleans – Dinner – First Show）</li>
+<li>希望の時間を選び、追加情報がなければ「<b>Continue</b>」</li>
+<li>メールアドレスを確認し、電話番号を入力（Country Code は Japan (+81)、最初の0を抜く）</li>
+<li>カードが未登録なら、カード番号・有効期限・セキュリティーコード・カード名義と住所を入力（保存したい場合は「Save Payment Card Information to MyDisney Wallet」にチェック）</li>
+<li>「<b>Confirm</b>」→ 確認事項にチェック →「<b>Confirm</b>」で予約完了</li>
+</ol></div>
+
+<h3 style="margin-top:48px">無料エリアで見るなら</h3>
+<div class="grid2">
+<div class="card"><span class="tag hot">おすすめ ①</span><h3>カリブの海賊前の橋の上</h3><p class="mute" style="font-size:15.5px">ステージを正面に見下ろし、全体を見渡せる人気スポット。1回目（21時ごろ開始）は、開演30分〜1時間前までカリブの海賊の待ち列になることがあるので、<b>列が解除された直後</b>に場所を確保。2回目なら、1回目の終了後すぐに確保するのも◎。</p></div>
+<div class="card"><span class="tag">おすすめ ②</span><h3>ステージ右側の花壇の柵の後ろ</h3><p class="mute" style="font-size:15.5px">横からの視点ですが、川に近くて迫力満点。2回目は全体的に空いていて、落ち着いて見られる傾向があります。</p></div>
+</div>
+<div class="note info"><div><b>花火も続けて見たい方へ：</b>ファンタズミック終了後、約10分以内に花火が始まります。ステージに向かって右側の一帯は花火もよく見え、ファンタズミックの水のスクリーンにも映像が映る穴場です。花火は右側から上がるので、終了後に少し左へ移動すると見やすくなります。お城前で花火を見たい場合は、移動がとても混むので、ステージ右側で見ておくとスムーズです。</div></div>
+
+<h3 style="margin-top:48px">バーチャルキュー（オンライン整理券）</h3>
+<p class="mute" style="font-size:15.5px">ショーによっては、アプリの「仮想列」に参加し、順番が来たら鑑賞エリアに入れる「バーチャルキュー」が使われます。</p>
+<div class="steps">
+<div class="card"><b>受付前に待機</b><p>受付はお昼12:00ごろ開始（当日アプリで確認）。すぐ埋まるので数分前からアプリを開いておきます。</p></div>
+<div class="card"><b>メニューから参加</b><p>「≡」→「Virtual Queues」→「Join Virtual Queue」→ パークを選択 →「Confirm Your Party」。</p></div>
+<div class="card"><b>12:00ちょうどに押す</b><p>「Join Queue」ボタンを受付開始と同時にタップ。</p></div>
+<div class="card"><b>案内が来たら鑑賞エリアへ</b><p>ショーの1〜2時間前に入場時間が通知されます。アプリのバーコードをキャストに見せて入場。ショーの30分前までには向かいましょう。</p></div>
+</div>
+</div></section>
+
+<section class="gray" id="chara"><div class="wrap">
+<div class="photo wide"><img src="img/galaxys-edge.jpg" alt="スター・ウォーズ：ギャラクシーズ・エッジ" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">キャラクター</p>
+<h2 class="big">日本では<br>なかなか会えない。</h2>
+<p class="sub">カリフォルニアでは、日本ではあまり会えないキャラクターにもたくさん会えます。登場時間は目安で、日によって変わるので、<b>当日アプリのスケジュール</b>を確認してください。</p>
+<div class="tabs" role="tablist" id="ctabs"></div>
+<div class="tier" id="cpanel"></div>
+<p class="mute" style="margin-top:14px">※あくまで目安です。登場キャラクター・場所・時間は日によって大きく異なります。</p>
+</div></section>
+
+<section id="entry"><div class="wrap">
+<p class="eye">ESTA・入国</p>
+<h2 class="big">ESTAは、<br>1か月前までに。</h2>
+<p class="sub">アメリカへの観光（90日以内）には<b>ESTA（電子渡航認証）が必須</b>です。承認がないと飛行機に乗れません。</p>
+<div class="grid2">
+<div class="card"><h3>ESTA（電子渡航認証）</h3><ul>
+<li>申請は<b>必ず公式サイト</b>から：<a href="https://esta.cbp.dhs.gov/">esta.cbp.dhs.gov</a>（非公式の代行サイトは高額な手数料を取られることがあります）</li>
+<li>パスポート番号・ローマ字のスペル・生年月日・有効期限の<b>入力ミスに注意</b></li>
+<li>通常は即時〜72時間で結果が出ます</li>
+<li>有効期間は2年。<b>パスポートを新しくしたら取り直し</b></li>
+<li>承認されていても、最終的な入国の可否は入国審査官の判断です</li>
+</ul></div>
+<div class="card"><h3>パスポートと航空券</h3><ul>
+<li>パスポートの<b>有効期限</b>を確認</li>
+<li>航空券の名前が<b>パスポートと1文字でも違うと搭乗できない</b>ことがあります</li>
+<li>ハネムーンなどで姓が変わる方は、どちらの姓で行くか決めてから航空券を予約</li>
+<li>観光・短期滞在と異なる活動（就労など）は認められていません</li>
+</ul></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>入国審査でよく聞かれること</h3>
+<div class="tw"><table class="stack"><thead><tr><th>質問</th><th>意味</th><th>答え方の例</th></tr></thead><tbody id="imm"></tbody></table></div>
+<p class="mute" style="margin:12px 0 0">簡潔に、正直に答えれば大丈夫です。帰りの航空券（eチケット控え）とホテル名は、すぐ見せられるようにしておきましょう。</p>
+</div>
+</div></section>
+
+<section class="gray" id="pack"><div class="wrap">
+<div class="photo wide"><img src="img/pixar-pier.jpg" alt="ピクサー・ピア" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">持ち物</p>
+<h2 class="big">持ち物は、<br>これで抜けなし。</h2>
+<p class="sub">タップでチェックできます。チェックは<b>この端末にだけ</b>保存されます。</p>
+<div class="cols" id="cl"></div>
+<div class="note info"><div><b>南カリフォルニアの気候：</b>一年を通して雨が少なく、日差しがとても強いです。日中は暖かくても、<b>朝晩と屋内はかなり冷えます</b>。冬（12〜2月）の夜は10℃を下回ることもあるので、季節を問わず持ち運べる上着を。</div></div>
+</div></section>
+
+<section id="local"><div class="wrap">
+<div class="photo wide"><img src="img/avengers-campus.jpg" alt="アベンジャーズ・キャンパス" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">現地のコツ</p>
+<h2 class="big">知っておくと、<br>ぐっとラクに。</h2>
+<div class="grid" id="localgrid"></div>
+<h3 style="margin-top:48px">チップの目安</h3>
+<div class="grid2">
+<div class="card"><div class="tw"><table class="stack"><thead><tr><th>場面</th><th>目安</th></tr></thead><tbody id="tip"></tbody></table></div></div>
+<div class="card"><h3>レストランでの書き方（カード払い）</h3>
+<div class="receipt">Subtotal　　 $80.00<br>Tax　　　　　$6.20<br><span class="hl">Tip　　　　　$16.00 ←記入</span><br><span class="hl">Total　　　 $102.20 ←合計</span></div>
+<ul style="margin-top:14px"><li>伝票にカードを挟んで渡す</li><li>戻ってきたレシートの「Tip」にチップ（食事代の18〜22%）</li><li>「Total」に合計を書き、サインしてテーブルに置いて退店</li></ul>
+<p class="mute" style="margin:10px 0 0">カウンターで受け取るお店は、基本的にチップ不要です（パーク外のお店では、支払い時に画面で聞かれることもあります）。</p></div>
+</div>
+<h3 style="margin-top:48px">スマートフォン（eSIM）</h3>
+<div class="grid2">
+<div class="card"><h3>Jethro Mobile</h3><p class="mute" style="font-size:15.5px">日本語で対応してもらえるのでおすすめです。「トラベルプラン」がよいかと思います。</p><a class="btn" href="https://www.jethromobile-jp.com/?ref=oryo">Jethro Mobileのお申し込み</a></div>
+<div class="card"><h3>JetSIM</h3><p class="mute" style="font-size:15.5px">短期の渡航で、データ通信だけ使いたい方に最適です。</p><a class="btn" href="https://www.myjetsim.co.jp/?ref=oryo">JetSIMのお申し込み</a></div>
+</div>
+</div></section>
+
+<section class="gray" id="faq"><div class="wrap">
+<div class="photo wide"><img src="img/world-of-color.jpg" alt="ワールド・オブ・カラー" loading="lazy"><span class="cap">©Disney</span></div>
+<p class="eye">よくある質問</p>
+<h2 class="big">気になることは、<br>ここで解決。</h2>
+<div id="faqs"></div>
+<p><a class="btn" href="https://park-tour.com/qanda/">そのほかのよくあるご質問</a></p>
+</div></section>
+
+<section id="support"><div class="wrap">
+<p class="eye">サポート</p>
+<h2 class="big">わからないことは、<br>いつでも。</h2>
+<p class="sub">アプリの操作、パークの予約、航空券のことなど、どうぞお気軽にご連絡ください。</p>
+<div class="grid2">
+<div class="card"><h3>残金のお支払い</h3><p class="mute" style="font-size:15.5px">残金のお支払い日は<b>チェックインの32日前</b>です。ご登録のクレジットカードで決済されます。正確な日付と金額は、ご予約完了メールをご確認ください。</p></div>
+<div class="card"><h3>キャンセル・変更</h3><p class="mute" style="font-size:15.5px">キャンセル・変更の規定は、ご予約の内容によって異なります。ご予約時の案内メールをご確認いただくか、お気軽にお問い合わせください。</p></div>
+</div>
+<div class="banner"><div class="s">出発前に、直接ご相談</div><h3>オンラインカウンセリング</h3><div class="price">$70<small>／50分</small></div><p>Google Meet などで、パークや旅行の疑問を直接解決します。最新情報、効率のよい回り方、服装のアドバイスなど、何でもご相談ください。</p></div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="n">Park Tour Services Inc.</div>
+<p>米国ディズニー公認旅行会社｜日本語サポート</p>
+<p>内容は2026年12月時点の情報です。パークの運営は変更になることがあります。写真 ©Disney</p>
+</div></footer>
+
+<nav class="tabbar" aria-label="クイックメニュー">
+<a href="#flow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>スケジュール</a>
+<a href="#app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>アプリ</a>
+<a href="#dining"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 2c-2 2-3 5-3 8h3v12"/></svg>レストラン</a>
+<a href="#pack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>持ち物</a>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function tabs(barId,panelId,data,render){
+  const bar=$(barId);
+  bar.innerHTML=data.map((p,i)=>`<button role="tab" id="${barId}-${i}" aria-selected="${i===0}">${p.n}</button>`).join('');
+  const show=i=>{[...bar.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));$(panelId).innerHTML=render(data[i])};
+  bar.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...bar.children].indexOf(b))});
+  bar.addEventListener('keydown',e=>{const k=[...bar.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=(k+(e.key==='ArrowRight'?1:-1)+data.length)%data.length;show(n);bar.children[n].focus()}});
+  show(0);
+}
+const li=a=>a.map(x=>`<li>${esc(x[1])}<span>${esc(x[0])}</span></li>`).join('');
+
+/* ---- Lightning Lane ---- */
+const ll=[
+{n:'ディズニーランド・パーク',mp:[['Autopia','オートピア'],['Big Thunder Mountain Railroad','ビッグサンダー・マウンテン'],['Buzz Lightyear Astro Blasters','バズ・ライトイヤー・アストロブラスター'],['Haunted Mansion','ホーンテッドマンション'],['Indiana Jones Adventure','インディ・ジョーンズ・アドベンチャー'],['"it\'s a small world"','イッツ・ア・スモールワールド'],['Matterhorn Bobsleds','マッターホーン・ボブスレー'],["Mickey & Minnie's Runaway Railway",'ミッキー＆ミニーのランナウェイ・レイルウェイ'],['Millennium Falcon: Smugglers Run','ミレニアム・ファルコン：スマグラーズ・ラン'],["Roger Rabbit's Car Toon Spin",'ロジャーラビットのカートゥーンスピン'],['Space Mountain','スペース・マウンテン'],['Star Tours – The Adventures Continue','スター・ツアーズ'],["Tiana's Bayou Adventure",'ティアナのバイユー・アドベンチャー']],
+ sp:[['Star Wars: Rise of the Resistance','スター・ウォーズ：ライズ・オブ・ザ・レジスタンス']]},
+{n:'カリフォルニア・アドベンチャー',mp:[["Goofy's Sky School",'グーフィーのスカイ・スクール'],['Grizzly River Run','グリズリー・リバー・ラン'],['Guardians of the Galaxy – Mission: BREAKOUT!','ガーディアンズ・オブ・ギャラクシー：ミッション・ブレイクアウト！'],['Incredicoaster','インクレディコースター'],["The Little Mermaid – Ariel's Undersea Adventure",'リトル・マーメイド：アリエルのアンダーシー・アドベンチャー'],['Monsters, Inc. Mike & Sulley to the Rescue!','モンスターズ・インク マイク＆サリーのレスキュー！'],["Soarin' Across America",'ソアリン・アクロス・アメリカ'],['Toy Story Midway Mania!','トイ・ストーリー・ミッドウェイ・マニア！'],['WEB SLINGERS: A Spider-Man Adventure','ウェブ・スリンガーズ：スパイダーマン・アドベンチャー']],
+ sp:[['Radiator Springs Racers','ラジエーター・スプリングス・レーサー']]}];
+tabs('ptabs','ppanel',ll,p=>`<div class="tier"><div class="card"><span class="tag">マルチパス</span><h3>対象アトラクション</h3><ul>${li(p.mp)}</ul></div><div class="card"><span class="tag hot">シングルパス</span><h3>マルチパスの対象外</h3><ul>${li(p.sp)}</ul><p class="mute" style="margin:14px 0 0">プレミアパスなら、シングルパスとマルチパスの対象すべてに1回ずつ乗れます。</p></div></div>`);
+
+/* ---- attractions ---- */
+const at=[
+{n:'ディズニーランド・パーク',r:[
+['スター・ウォーズ：ライズ・オブ・ザ・レジスタンス','Star Wars: Rise of the Resistance','レジスタンスの一員として、ファースト・オーダーとの戦いに巻き込まれる、壮大なスケールのライド。没入感は随一です。'],
+['ミッキー＆ミニーのランナウェイ・レイルウェイ','Mickey & Minnie\'s Runaway Railway','2023年オープン。コミック調の楽しい世界で、ミッキーとミニーが巻き起こすドタバタな冒険を最新技術で体験。'],
+['ティアナのバイユー・アドベンチャー','Tiana\'s Bayou Adventure','映画『プリンセスと魔法のキス』の新しいウォーターライド。ティアナと一緒にニューオーリンズのバイユーを旅します。'],
+['スペース・マウンテン','Space Mountain','暗闇の中を高速で駆け抜ける屋内型コースター。ライドに流れるBGMで、スピード感が倍増します。'],
+['インディ・ジョーンズ・アドベンチャー','Indiana Jones Adventure','ジープ型のライドで古代の寺院を探検。巨大な岩が転がってくるなど、迫力のある演出が楽しめます。'],
+['ホーンテッドマンション','Haunted Mansion','999人の亡霊が住む洋館を巡るダークライド。秋〜冬は「ナイトメアー・ビフォア・クリスマス」仕様のホリデー版になります。'],
+['ミレニアム・ファルコン：スマグラーズ・ラン','Millennium Falcon: Smugglers Run','ミレニアム・ファルコン号のコックピットで、パイロット・ガンナー・エンジニアを分担して操縦するシミュレーター。'],
+['ビッグサンダー・マウンテン','Big Thunder Mountain Railroad','西部開拓時代の鉱山がテーマのコースター。暴走する鉱山列車でスリル満点の冒険へ。'],
+['カリブの海賊','Pirates of the Caribbean','ボートに乗って海賊たちの世界を巡る、壮大なダークライド。滝からの落下もあります。']]},
+{n:'カリフォルニア・アドベンチャー',r:[
+['ラジエーター・スプリングス・レーサー','Radiator Springs Racers','映画『カーズ』の世界を景色を楽しみながらドライブし、最後は隣の車とデッドヒートのレース！'],
+['ガーディアンズ・オブ・ギャラクシー：ミッション・ブレイクアウト！','Guardians of the Galaxy – Mission: BREAKOUT!','ランダムなドロップパターンとノリのいい音楽が特徴のフリーフォール。秋の夕方以降はハロウィーン版になることも。'],
+['ウェブ・スリンガーズ：スパイダーマン・アドベンチャー','WEB SLINGERS: A Spider-Man Adventure','スパイダーマンと一緒にウェブを発射して、暴走したスパイダーボットを捕まえる3Dライド。'],
+['ソアリン','Soarin\'','大型スクリーンと特殊効果で、空を飛ぶように絶景の上空を巡るフライトシミュレーター。'],
+['インクレディコースター','Incredicoaster','『Mr.インクレディブル』がテーマ。急加速やループで、スリル満点のコースを疾走します。'],
+['トイ・ストーリー・ミッドウェイ・マニア！','Toy Story Midway Mania!','3Dメガネをかけて、いろいろなシューティングゲームを楽しむアトラクション。'],
+['グリズリー・リバー・ラン','Grizzly River Run','ラフティングボートで激流下り。かなり濡れることがあります。'],
+['リトル・マーメイド：アリエルのアンダーシー・アドベンチャー','The Little Mermaid: Ariel\'s Undersea Adventure','貝の形のライドに乗って、映画の物語を追体験するダークライド。'],
+['ピクサー・パル・ア・ラウンド','Pixar Pal-A-Round','ピクサー・ピアの巨大な観覧車。揺れるゴンドラはスリルがあり、パークを一望できます。'],
+['ルイージのローリッキン・ロードスター','Luigi\'s Rollickin\' Roadsters','イタリアのクラシックカーが、音楽に合わせてダンスするように動く楽しいアトラクション。']]}];
+tabs('atabs','apanel',at,c=>c.r.map(x=>`<div class="r"><div class="bd"><span class="where">${esc(x[1])}</span><b>${esc(x[0])}</b><p>${esc(x[2])}</p></div></div>`).join(''));
+
+/* ---- restaurants ---- */
+const rs=[
+{n:'キャラクターダイニング',r:[
+['ストーリーテラーズ・カフェ','グランド・カリフォルニアン・ホテル','ホテルの中にあるブッフェ形式のレストラン。カリフォルニア・アドベンチャーから直接行けるので便利です（キャラクターダイニングは朝のみ）。','storytellers'],
+['グーフィーズ・キッチン','ディズニーランド・ホテル','ホテルの中にあるブッフェ形式のレストラン。朝も夜もキャラクターブッフェが楽しめます。',''],
+['プラザ・イン','ディズニーランド・パーク','パーク内で、ミニー＆フレンズに会えるキャラクター朝食が楽しめます。','plazainn'],
+['ナパ・ローズ','グランド・カリフォルニアン・ホテル','ホテル内の高級レストラン。プリンセスたちに会える朝食（ディズニー・プリンセス・ブレックファスト）を行っている日があります。','naparose']]},
+{n:'テーブルサービス',r:[
+['ランプライト・ラウンジ','カリフォルニア・アドベンチャー','ピクサーがテーマのおしゃれなレストラン。360度ピクサーに囲まれた店内は見ているだけでも楽しい。ハンバーガーやドーナツ、カクテルが人気。','lamplight'],
+['カーセイ・サークル・レストラン','カリフォルニア・アドベンチャー','『白雪姫』がプレミア上映された劇場を再現した、クラシカルな高級レストラン。','carthay'],
+['カーネーション・カフェ','ディズニーランド・パーク','ウォルト・ディズニーのお気に入りメニューが楽しめる、伝統的なアメリカンダイナー。','carnation'],
+['リバーベル・テラス','ディズニーランド・パーク','南部料理のお店。ファンタズミックのダイニングパッケージも（詳しくは下のファンタズミックへ）。','riverbelle']]},
+{n:'軽食（予約不要）',r:[
+['ジョリー・ホリデー・ベーカリー・カフェ','ディズニーランド・パーク','サンドイッチやスイーツが人気。看板メニューはグリルドチーズとトマトスープの「ジョリー・ホリデー・コンボ」。','jolly'],
+['プラザ・イン','ディズニーランド・パーク','名物はボリューム満点のフライドチキン。シェアにもおすすめです。','plazainn'],
+['ハングリー・ベア・レストラン','ディズニーランド・パーク','スモーク感のある肉料理が充実。カジュアルにがっつり食べたい方に。','hungrybear'],
+['アント・キャス・カフェ','カリフォルニア・アドベンチャー','日本食風のアジアンテイストのメニューが揃う、ユニークなカフェ。','auntcass'],
+['ピム・テスト・キッチン','カリフォルニア・アドベンチャー','マーベルの世界観が楽しめる、サイズ感に驚くユニークな料理が魅力。','pym']]},
+{n:'ダウンタウン・ディズニー',r:[
+['アール・オブ・サンドイッチ','ダウンタウン・ディズニー','手軽でおいしいサンドイッチ専門店。サクッと食べたいときにぴったり。','earl'],
+['ネイプルズ・リストランテ＆バー','ダウンタウン・ディズニー','本格イタリアン。ピザやパスタが楽しめます。','naples'],
+['ソルト＆ストロー','ダウンタウン・ディズニー','ユニークなフレーバーが揃う人気のアイスクリーム店。食べ歩きにも。','saltstraw']]}];
+const card=x=>`<div class="r"><div class="ph">${x[3]?`<img src="img/r/${x[3]}.jpg" alt="${esc(x[0])}" loading="lazy">`:''}</div><div class="bd"><span class="where">${esc(x[1])}</span><b>${esc(x[0])}</b><p>${esc(x[2])}</p></div></div>`;
+tabs('rtabs','rpanel',rs,c=>c.r.map(card).join(''));
+
+const snk=[['ドール・ホイップ／フロート','アドベンチャーランド：ティキ・ジュース・バー、トロピカル・ハイダウェイ','パイナップルなどのフルーツソフトクリーム。暑い日の定番。'],['ジョリー・ホリデー・コンボ','ジョリー・ホリデー・ベーカリー・カフェ','グリルドチーズとトマトバジルスープのセット。'],['ミッキー・ベニエ','ニューオーリンズ・スクエア：ミント・ジュレップ・バー','粉砂糖たっぷりのミッキー型の揚げパン。ふわふわで大人気。'],['コーンドッグ','リトル・レッド・ワゴン、コーンドッグ・キャッスル（DCA）など','サクサク衣でジューシー。ディズニーの定番。'],['リトル・グリーン・エイリアン・マカロン','トゥモローランド：エイリアン・ピザ・プラネット','エイリアン型のマカロン。'],['マッターホーン・マカロン','ジョリー・ホリデー・ベーカリー・カフェ など','ココナッツたっぷりの山型デザイン。甘さしっかり。'],['チュロス','パーク内各所のカート','シナモンシュガー味が基本。限定フレーバーも登場。'],['ポップコーン','パーク内各所のカート','定番のバターポップコーン。']];
+$('snk').innerHTML=snk.map(r=>`<tr><td data-l="スナック"><b>${r[0]}</b></td><td data-l="販売場所">${r[1]}</td><td data-l="特徴">${r[2]}</td></tr>`).join('');
+
+/* ---- fantasmic dining packages ---- */
+const fdp=[
+['リバーベル・テラス（プレミアム）','大人 $94／子ども $49','テラス席でディナーを楽しみ、<b>席からそのまま</b>ファンタズミックを鑑賞できる特別プラン。3コース（例：フライドチキン、ブリスケット、ポークベリー、デザートなど）。19:15〜。','fantasmic-mickey'],
+['リバーベル・テラス','大人 $64／子ども $36','ブランチ（10:00〜）またはディナー（14:00〜）の3コースに、鑑賞エリアのバウチャー付き。','riverbelle'],
+['カフェ・オーリンズ','大人 $64／子ども $36','ニューオーリンズ風の3コース（例：モンテクリストサンド、クレームブリュレタルト）。一部の料理は追加$10。ランチ11:00〜／ディナー16:00〜。','cafeorleans'],
+['ランチョ・デル・ゾカロ','大人 $39／子ども $28','メキシコ料理の3コース（例：シュリンプタコス、カルネアサダ）。ランチ11:00〜／ディナー15:30〜。','rancho']];
+$('fdp').innerHTML=fdp.map(x=>`<div class="r"><div class="ph"><img src="img/r/${x[3]}.jpg" alt="${esc(x[0])}" loading="lazy"></div><div class="bd"><span class="where">${x[1]}（税・チップ別）</span><b>${x[0]}</b><p>${x[2]}</p></div></div>`).join('');
+
+/* ---- characters ---- */
+const ch=[
+{n:'ディズニーランド・パーク',a:[
+['メインストリート／タウンスクエア','ミッキー、ミニー、プルート、グーフィー、デイジー、ドナルド、チップ、デール、クララベル・カウ','70周年のコスチューム。ミッキーとミニーは日によって朝8:00〜夜23:00ごろ'],
+['ミッキーのトゥーンタウン','マックス、ピート、ホーレス・ホースカラー','朝8:00〜8:30ごろや夜22:00以降、ミッキーの家の前に「出勤ミッキー」が特別なコスチュームで登場することも'],
+['プリンセス','ラプンツェル、ベル、シンデレラ、オーロラ姫、アリエル、ジャスミン','10:00〜17:00ごろ。時間・日によって入れ替わり'],
+['フロンティアランド','ミゲル・リヴェラ、ミラベル・マドリガル','10:00〜15:00ごろ。トイ・ストーリーの仲間やマドリガル家が登場する日も'],
+['ニューオーリンズ・スクエア','キャプテン・ジャック・スパロウ、ティアナ','10:00〜17:00ごろ'],
+['くまのプーさんエリア','プーさん、ティガー、イーヨー','10:00〜16:00ごろ'],
+['スター・ウォーズ：ギャラクシーズ・エッジ','チューバッカ、レイ、ルーク・スカイウォーカー、レイア姫、ハン・ソロ、アソーカ・タノ、マンダロリアン、ダース・ベイダー、ストームトルーパー','日付や時間帯によって変わります']]},
+{n:'カリフォルニア・アドベンチャー',a:[
+['ブエナ・ビスタ・ストリート','オズワルド・ザ・ラッキー・ラビット','10:00〜16:00ごろ'],
+['25周年コスチューム','ミッキー、ミニー、ドナルド、デイジー、チップ、デール、グーフィー、プルート','開園〜閉園まで登場することが多い。ミッキーとミニー以外はブエナ・ビスタ・ストリートの衣装'],
+['アナと雪の女王','アナ、エルサ','9:00〜16:00ごろ'],
+['スパイダーマン','スパイダーマン','8:30〜20:30ごろ'],
+['アベンジャーズ・キャンパス','ブラックパンサー、ブラック・ウィドウ、キャプテン・アメリカ、キャプテン・マーベル、ドクター・ストレンジ、ロキ、マイティ・ソー、シャン・チー、ワスプ、アイアンマン','日によって大きく変わるので、アプリで確認を'],
+['ベイマックス','ベイマックス、ヒロ・ハマダ','11:00〜15:00ごろ'],
+['カーズ','メーター、ライトニング・マックィーン','開園〜夕方ごろ'],
+['ピクサー','ヨロコビ、カナシミ、イカリ、ルカ、レックス、バズ、ジェシー、ウッディ、ボー・ピープ、Mr.インクレディブル、イラスティガール、エドナ・モード','日によっては『マイ・エレメント』のキャラクターも']]}];
+tabs('ctabs','cpanel',ch,c=>c.a.map(x=>`<div class="card"><span class="tag">${esc(x[0])}</span><h3>${esc(x[1])}</h3><p class="mute" style="margin:0">${esc(x[2])}</p></div>`).join(''));
+
+/* ---- immigration ---- */
+const imm=[['What is the purpose of your visit?','訪問の目的は？','Sightseeing.（観光です）'],['How long will you be staying?','滞在期間は？','For 5 days.（5日間です）※帰りの航空券に合わせて'],['Where will you be staying?','どこに滞在しますか？','At the ○○ Hotel in Anaheim.（ホテル名）'],['Who are you traveling with?','誰と旅行していますか？','With my family.（家族と一緒です）'],['What is your occupation?','職業は？','I\'m an office worker.（会社員です）など'],['Do you have a return ticket?','帰りの航空券はありますか？','Yes, here it is.（はい、こちらです）'],['Is this your first time in the US?','アメリカは初めてですか？','Yes. / No.（事実どおりに）']];
+$('imm').innerHTML=imm.map(r=>`<tr><td data-l="質問"><b>${esc(r[0])}</b></td><td data-l="意味">${esc(r[1])}</td><td data-l="答え方">${esc(r[2])}</td></tr>`).join('');
+
+/* ---- checklist ---- */
+const cl=[
+['必ず持っていくもの',['パスポート','ESTAの承認画面（念のため印刷かスクショ）','航空券（eチケット控え）','クレジットカード（2枚以上あると安心）',['海外旅行保険の証書','必ず加入を。クレジットカード付帯の保険だけでは不十分なことが多いです'],'少額の現金（ドル）']],
+['スマホ・電気',['スマートフォンと充電器','モバイルバッテリー（必需品）','eSIMの設定','カメラ・予備バッテリー',['変換プラグ','アメリカのコンセントは日本と同じ形（Aタイプ・120V）。多くのスマホ充電器はそのまま使えます']]],
+['服装',['歩きやすい靴','持ち運べる上着（朝晩と屋内はかなり冷えます）','サングラス（とてもまぶしいです）','帽子']],
+['ホテル用品',['スリッパ・パジャマ（基本的にホテルにありません）','歯ブラシ・歯磨き粉']],
+['あると便利',['日焼け止め',['水やお茶','水分代の節約に。荷物の空きに入れて、帰りに飲み切るとちょうどよいです'],'着圧ソックス（歩き疲れた夜の回復に重宝）','常備薬','ジップ付きの袋','お祝いの方はイヤーハットや缶バッジ']]];
+let saved={};try{saved=JSON.parse(localStorage.getItem('pts-dlr-ck')||'{}')}catch(e){}
+$('cl').innerHTML=cl.map((g,gi)=>`<div class="grp"><h3>${g[0]}</h3><ul class="chk">${g[1].map((x,i)=>{const id=`d${gi}-${i}`;const [t,n]=Array.isArray(x)?x:[x,''];return`<li><label><input type="checkbox" id="${id}" ${saved[id]?'checked':''}><span>${t}${n?`<small>${n}</small>`:''}</span></label></li>`}).join('')}</ul></div>`).join('');
+$('cl').addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('pts-dlr-ck',JSON.stringify(saved))}catch(err){}});
+
+/* ---- local tips ---- */
+const lc=[
+['時差','日本より<b>17時間遅い</b>（サマータイム期間は16時間）。日本の夜22時が、現地の朝6時ごろです。'],
+['お金','表示価格は<b>税抜き</b>で、会計時に消費税が加わります。ほとんどの場所でクレジットカードやスマホ決済が使えます。チップ用に少額の現金があると便利です。'],
+['2つのパークは徒歩で','ディズニーランド・パークとカリフォルニア・アドベンチャーは、広場をはさんで<b>向かい合わせ</b>。パークホッパーなら、歩いてすぐ行き来できます。'],
+['モバイルオーダー','カウンターサービスのお店は、アプリで事前に注文しておくと、並ばずに受け取れます。'],
+['お水','カウンターサービスのお店では、氷の入ったお水（Ice Water）を無料でもらえます。乾燥しているので、こまめに水分補給を。'],
+['ショーとバーチャルキュー','夜のショーやパレードは、アプリのバーチャルキューで鑑賞エリアを取る場合があります。<a href="#fantasmic">ファンタズミックのページ</a>をご覧ください。']];
+$('localgrid').innerHTML=lc.map(x=>`<div class="card"><h3>${x[0]}</h3><p style="font-size:15px;margin:0">${x[1]}</p></div>`).join('');
+
+const tip=[['レストラン（席で注文）','食事代の18〜22%（カードで支払い可）'],['カウンターで受け取るお店','基本は不要'],['ホテルの客室清掃','毎日1人1ドルほど（お部屋に置いておく）'],['荷物を運んでもらったとき','荷物1つにつき1ドルほど（手渡し）'],['タクシー・Uber','15〜20%']];
+$('tip').innerHTML=tip.map(r=>`<tr><td data-l="場面">${r[0]}</td><td data-l="目安"><b>${r[1]}</b></td></tr>`).join('');
+
+/* ---- FAQ ---- */
+const fq=[
+['お祝いの缶バッジはもらえますか？','パークのゲストリレーションでもらえます。「Birthday」「1st Visit」「I\'m celebrating〜」などいろいろな種類があるので、何のお祝いかを伝えて、ぴったりの缶バッジをもらいましょう（英語では缶バッジを「button」と呼びます）。'],
+['お誕生日やハネムーンだと、何かありますか？','ゲストリレーションで缶バッジがもらえます。テーブルサービスのレストランは予約時にお祝いを書く欄があり、お祝いしてもらえることもあります（何もない場合もあります）。ハネムーンの方は新郎新婦のイヤーハットでアピールすると、お祝いされる機会が増えるはず！有料で、一部の予約可能なレストランでは大きなミッキーのチョコレートムースケーキも予約できます。<b>弊社で予約代行する場合、お祝いのメッセージやケーキはお申し込み時にお知らせください</b>（あとからだと予約の取り直しになります）。'],
+['パーク予約は必要ですか？','はい、カリフォルニアのディズニーランド・リゾートでは<b>入園にパーク予約が必須</b>です。予約番号をアプリにリンクしたら、続けてパーク予約も済ませてください。'],
+['チケットはいつ届きますか？','ホテル＋チケットのパッケージの場合、<b>ホテルチェックイン日の2日前</b>に、ご登録のメールアドレスへディズニーからチケット（バーコード）が届きます。入園時はバーコードをかざすだけ。アプリにリンクしておくと便利です。'],
+['複数日のチケットはいつまで使えますか？','複数日チケットは、利用開始日から決まった日数のうちに使う必要があります（例：2日間チケットは初回利用日から13日以内）。詳しくはご予約完了メールをご確認ください。']];
+$('faqs').innerHTML=fq.map(x=>`<details><summary>${x[0]}</summary><div><p>${x[1]}</p></div></details>`).join('');
+}
+</script>
+</body>
+</html>
